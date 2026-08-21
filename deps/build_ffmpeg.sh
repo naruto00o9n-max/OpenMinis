@@ -113,26 +113,49 @@ check_prerequisites() {
 # ============================================================================
 fetch_ffmpeg_source() {
     local version="6.1.2"
-    local tarball="ffmpeg-${version}.tar.xz"
-    local url="https://ffmpeg.org/releases/${tarball}"
     local tmp
     tmp="$(mktemp -d)"
 
+    # Keep the canonical ffmpeg.org release first, but do not make CI depend on
+    # that single host being reachable. GitHub-hosted release/tag archives are
+    # equivalent source snapshots and are often reachable from runners when
+    # ffmpeg.org is temporarily blocked, slow, or unavailable.
+    local -a sources=(
+        "https://ffmpeg.org/releases/ffmpeg-${version}.tar.xz|ffmpeg-${version}"
+        "https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n${version}.tar.gz|FFmpeg-n${version}"
+        "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/refs/tags/n${version}|FFmpeg-n${version}"
+    )
+
     log_info "FFmpeg source not present — downloading ${version}..."
-    if ! curl -fL# "$url" -o "$tmp/$tarball"; then
-        rm -rf "$tmp"
-        log_error "Failed to download $url — check your network, or place the source at $FFMPEG_DIR manually."
-    fi
+    local source url root archive
+    for source in "${sources[@]}"; do
+        url="${source%%|*}"
+        root="${source##*|}"
+        archive="$tmp/$(basename "$url")"
+        if [ "$archive" = "$tmp/${version}" ]; then
+            archive="$tmp/ffmpeg-${version}.tar.gz"
+        fi
 
-    log_info "Extracting..."
-    if ! tar -xf "$tmp/$tarball" -C "$tmp"; then
-        rm -rf "$tmp"
-        log_error "Failed to extract $tarball"
-    fi
+        log_info "Downloading $url"
+        if curl --fail --location --retry 5 --retry-delay 3 --retry-all-errors \
+                --connect-timeout 30 --max-time 300 --progress-bar \
+                "$url" -o "$archive"; then
+            log_info "Extracting..."
+            if tar -xf "$archive" -C "$tmp" && [ -d "$tmp/$root" ]; then
+                mv "$tmp/$root" "$FFMPEG_DIR"
+                rm -rf "$tmp"
+                log_success "FFmpeg ${version} source ready at $FFMPEG_DIR"
+                return
+            fi
+            log_warning "Downloaded $url but extraction did not produce $root; trying next source..."
+            rm -rf "$tmp/$root"
+        else
+            log_warning "Failed to download $url; trying next source..."
+        fi
+    done
 
-    mv "$tmp/ffmpeg-${version}" "$FFMPEG_DIR"
     rm -rf "$tmp"
-    log_success "FFmpeg ${version} source ready at $FFMPEG_DIR"
+    log_error "Failed to download FFmpeg ${version} from all known sources — check your network, or place the source at $FFMPEG_DIR manually."
 }
 
 # ============================================================================
