@@ -8212,6 +8212,12 @@
     },
     "Ask Minis" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسأل Minis"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -28008,6 +28014,12 @@
     },
     "Follow Up Session" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متابعة الجلسة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -29346,6 +29358,12 @@
     },
     "Get Session Status" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض حالة الجلسة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -36370,6 +36388,12 @@
     },
     "List Sessions" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الجلسات"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -41368,6 +41392,12 @@
     },
     "Model Groups" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجموعات النماذج"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48118,6 +48148,12 @@
     },
     "Open Session" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح جلسة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -51277,6 +51313,12 @@
     },
     "Play or Pause Narration" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تشغيل السرد أو إيقافه مؤقتًا"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -53057,6 +53099,12 @@
     },
     "Quick Task" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مهمة سريعة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -58476,6 +58524,12 @@
     },
     "Retry Run" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تشغيل المهمة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -61369,6 +61423,12 @@
     },
     "Send Prompt" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرسال طلب"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -62016,6 +62076,12 @@
     },
     "Session Status" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حالة الجلسة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
