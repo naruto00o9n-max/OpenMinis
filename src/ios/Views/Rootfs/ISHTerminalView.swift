@@ -93,6 +93,7 @@ struct ISHTerminalView: View {
             )
         }
         .background(Color.black)
+        .environment(\.layoutDirection, .leftToRight)
         .navigationTitle("Minis Shell")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
