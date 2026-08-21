@@ -1,15 +1,9 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
-    "—" : {
-
-    },
-    "." : {
-
-    },
+    "" : {},
+    "—" : {},
+    "." : {},
     "… %lld chars …" : {
       "comment" : "Compact voice buffered char count",
       "localizations" : {
@@ -63,9 +57,7 @@
         }
       }
     },
-    "·" : {
-
-    },
+    "·" : {},
     "· Migration backlog" : {
       "localizations" : {
         "en" : {
@@ -115,9 +107,7 @@
         }
       }
     },
-    "“%@” already exists" : {
-
-    },
+    "“%@” already exists" : {},
     "\"%@\" already has a value. Replace it with \"%@\"?" : {
       "localizations" : {
         "de" : {
@@ -332,9 +322,7 @@
         }
       }
     },
-    "(%@)" : {
-
-    },
+    "(%@)" : {},
     "(empty reply)" : {
       "localizations" : {
         "en" : {
@@ -367,12 +355,8 @@
         }
       }
     },
-    "/" : {
-
-    },
-    "/%@" : {
-
-    },
+    "/" : {},
+    "/%@" : {},
     "/var/minis/mounts/%@" : {
       "localizations" : {
         "de" : {
@@ -494,9 +478,7 @@
         }
       }
     },
-    "%@" : {
-
-    },
+    "%@" : {},
     "%@\n%@ → %@" : {
       "localizations" : {
         "en" : {
@@ -1130,9 +1112,7 @@
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld / %lld" : {
       "localizations" : {
         "de" : {
@@ -2467,9 +2447,7 @@
         }
       }
     },
-    "%lld%%" : {
-
-    },
+    "%lld%%" : {},
     "%lld×%lld" : {
       "localizations" : {
         "en" : {
@@ -2480,9 +2458,7 @@
         }
       }
     },
-    "%lldK" : {
-
-    },
+    "%lldK" : {},
     "%lldms" : {
       "localizations" : {
         "de" : {
@@ -2535,9 +2511,7 @@
         }
       }
     },
-    "•" : {
-
-    },
+    "•" : {},
     "• Reset: Delete everything\n• Backup: Save /root directory\n• Restore: Recover saved data" : {
       "localizations" : {
         "de" : {
@@ -2642,9 +2616,7 @@
         }
       }
     },
-    "×" : {
-
-    },
+    "×" : {},
     "<1 min" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2731,9 +2703,7 @@
         }
       }
     },
-    "⚠️ %@" : {
-
-    },
+    "⚠️ %@" : {},
     "⚠️ Live sync warning: this is a V2 zone that this device may currently be writing to. Any in-flight backup, new chat data, or attachment upload could fail or appear corrupted on this device and its peers until the next full sync rebuilds state." : {
       "localizations" : {
         "de" : {
@@ -3099,9 +3069,7 @@
         }
       }
     },
-    "$$%@" : {
-
-    },
+    "$$%@" : {},
     "0 chars" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -3239,9 +3207,7 @@
         }
       }
     },
-    "1 MB" : {
-
-    },
+    "1 MB" : {},
     "1 minute" : {
       "localizations" : {
         "de" : {
@@ -3398,15 +3364,9 @@
         }
       }
     },
-    "1. Open the verification page\n2. Enter this code to authorize Minis" : {
-
-    },
-    "4 MB" : {
-
-    },
-    "5 MB" : {
-
-    },
+    "1. Open the verification page\n2. Enter this code to authorize Minis" : {},
+    "4 MB" : {},
+    "5 MB" : {},
     "5 minutes" : {
       "localizations" : {
         "de" : {
@@ -3459,9 +3419,7 @@
         }
       }
     },
-    "10 MB" : {
-
-    },
+    "10 MB" : {},
     "10 minutes" : {
       "localizations" : {
         "de" : {
@@ -3566,9 +3524,7 @@
         }
       }
     },
-    "16 MB" : {
-
-    },
+    "16 MB" : {},
     "30 seconds" : {
       "localizations" : {
         "de" : {
@@ -3624,12 +3580,8 @@
     "32K" : {
       "extractionState" : "manual"
     },
-    "50 MB" : {
-
-    },
-    "64 MB" : {
-
-    },
+    "50 MB" : {},
+    "64 MB" : {},
     "64K" : {
       "extractionState" : "manual"
     },
@@ -3639,27 +3591,17 @@
     "200K" : {
       "extractionState" : "manual"
     },
-    "256 KB" : {
-
-    },
+    "256 KB" : {},
     "256K" : {
       "extractionState" : "manual"
     },
     "400K" : {
       "extractionState" : "manual"
     },
-    "512 KB" : {
-
-    },
-    "128000" : {
-
-    },
-    "A" : {
-
-    },
-    "A group named “%@” already exists. Choose a different name, or move this group's chats into it." : {
-
-    },
+    "512 KB" : {},
+    "128000" : {},
+    "A" : {},
+    "A group named “%@” already exists. Choose a different name, or move this group's chats into it." : {},
     "A mount with this name already exists." : {
       "localizations" : {
         "de" : {
@@ -4553,6 +4495,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة"
           }
         }
       }
@@ -5461,6 +5409,12 @@
             "state" : "translated",
             "value" : "添加變量"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة متغير"
+          }
         }
       }
     },
@@ -5512,6 +5466,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加 API Key 或令牌等變量，它們將在 Shell 環境中可用。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أضف متغيرات مثل مفاتيح API أو الرموز لتكون متاحة في بيئة الطرفية."
           }
         }
       }
@@ -6644,6 +6604,12 @@
             "state" : "translated",
             "value" : "允許 minis-config"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السماح بـ minis-config"
+          }
         }
       }
     },
@@ -6695,6 +6661,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "允許寫入"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السماح بالكتابة"
           }
         }
       }
@@ -6870,6 +6842,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "始終"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دائمًا"
           }
         }
       }
@@ -7096,9 +7074,7 @@
         }
       }
     },
-    "An http(s) Redirect URI must use localhost, e.g. %@." : {
-
-    },
+    "An http(s) Redirect URI must use localhost, e.g. %@." : {},
     "An unknown error occurred while deleting iCloud data." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -7789,6 +7765,12 @@
             "state" : "translated",
             "value" : "應用程式鎖定逾時"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مهلة قفل التطبيق"
+          }
         }
       }
     },
@@ -8020,6 +8002,12 @@
             "state" : "translated",
             "value" : "您完全確定嗎？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل أنت متأكد تمامًا؟"
+          }
         }
       }
     },
@@ -8179,9 +8167,7 @@
         }
       }
     },
-    "Arguments truncated in transit — result may be incomplete" : {
-
-    },
+    "Arguments truncated in transit — result may be incomplete" : {},
     "Ascending" : {
       "localizations" : {
         "de" : {
@@ -8507,9 +8493,7 @@
         }
       }
     },
-    "audio" : {
-
-    },
+    "audio" : {},
     "Audio" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -8961,24 +8945,12 @@
         }
       }
     },
-    "Authorization" : {
-
-    },
-    "Authorization Endpoint (https://…/authorize)" : {
-
-    },
-    "Authorization Endpoint must be a valid https URL." : {
-
-    },
-    "Authorization failed: %@" : {
-
-    },
-    "Authorization was cancelled." : {
-
-    },
-    "Authorize…" : {
-
-    },
+    "Authorization" : {},
+    "Authorization Endpoint (https://…/authorize)" : {},
+    "Authorization Endpoint must be a valid https URL." : {},
+    "Authorization failed: %@" : {},
+    "Authorization was cancelled." : {},
+    "Authorize…" : {},
     "Authorized" : {
       "localizations" : {
         "de" : {
@@ -9767,9 +9739,7 @@
         }
       }
     },
-    "Backfilling pre-v2 history into v2's shared zone. Already-uploaded records stay on iCloud if you cancel.\n\nIf migration is stuck and retrying doesn't help, Reset Migration Progress clears the local progress so it can start over. Your iCloud data is not deleted." : {
-
-    },
+    "Backfilling pre-v2 history into v2's shared zone. Already-uploaded records stay on iCloud if you cancel.\n\nIf migration is stuck and retrying doesn't help, Reset Migration Progress clears the local progress so it can start over. Your iCloud data is not deleted." : {},
     "Background" : {
       "localizations" : {
         "de" : {
@@ -9818,6 +9788,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "後臺"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الخلفية"
           }
         }
       }
@@ -9870,6 +9846,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "後臺朗讀"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النطق في الخلفية"
           }
         }
       }
@@ -10436,9 +10418,7 @@
         }
       }
     },
-    "Blocked: arguments were truncated in transit" : {
-
-    },
+    "Blocked: arguments were truncated in transit" : {},
     "Boolean toggle" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -10677,6 +10657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "瀏覽文件"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصفح الملفات"
           }
         }
       }
@@ -12290,6 +12276,12 @@
             "state" : "translated",
             "value" : "對話數據庫"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قاعدة بيانات المحادثات"
+          }
         }
       }
     },
@@ -12400,6 +12392,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "聊天工作階段"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جلسات المحادثة"
           }
         }
       }
@@ -12609,6 +12607,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "中文"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الصينية"
           }
         }
       }
@@ -13419,6 +13423,12 @@
             "state" : "translated",
             "value" : "清除"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح"
+          }
         }
       }
     },
@@ -13523,6 +13533,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全部清除"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح الكل"
           }
         }
       }
@@ -13942,6 +13958,12 @@
             "state" : "translated",
             "value" : "清除已收集資料"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح البيانات المجمّعة"
+          }
         }
       }
     },
@@ -13994,6 +14016,12 @@
             "state" : "translated",
             "value" : "清除會話文件"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح ملفات الجلسة"
+          }
         }
       }
     },
@@ -14045,6 +14073,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清除會話文件？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح ملفات الجلسة؟"
           }
         }
       }
@@ -14255,21 +14289,19 @@
             "state" : "translated",
             "value" : "清除中…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ المسح…"
+          }
         }
       }
     },
-    "Clears this device's migration progress so it can start over — the phase, the pushed-record ledger and the backfill position.\n\nYour iCloud data is NOT deleted and the v1 zone is untouched. Records already uploaded may be re-sent, which iCloud absorbs harmlessly. Use this when migration is stuck and retrying doesn't help." : {
-
-    },
-    "Client ID" : {
-
-    },
-    "Client ID is required." : {
-
-    },
-    "Client Secret (optional)" : {
-
-    },
+    "Clears this device's migration progress so it can start over — the phase, the pushed-record ledger and the backfill position.\n\nYour iCloud data is NOT deleted and the v1 zone is untouched. Records already uploaded may be re-sent, which iCloud absorbs harmlessly. Use this when migration is stuck and retrying doesn't help." : {},
+    "Client ID" : {},
+    "Client ID is required." : {},
+    "Client Secret (optional)" : {},
     "Clipboard" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14647,6 +14679,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "收集語音糾錯資料"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جمع بيانات تصحيح الصوت"
           }
         }
       }
@@ -15238,6 +15276,12 @@
             "state" : "translated",
             "value" : "設定變更"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تغييرات الإعدادات"
+          }
         }
       }
     },
@@ -15289,6 +15333,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定工具"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أداة التهيئة"
           }
         }
       }
@@ -15721,9 +15771,7 @@
         }
       }
     },
-    "Contacting Kimi…" : {
-
-    },
+    "Contacting Kimi…" : {},
     "Contacts" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -17679,6 +17727,12 @@
             "state" : "translated",
             "value" : "複製到本裝置"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ إلى جهازي"
+          }
         }
       }
     },
@@ -17995,12 +18049,16 @@
             "state" : "translated",
             "value" : "無法訪問所選文件夾。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر الوصول إلى المجلد المحدد."
+          }
         }
       }
     },
-    "Could not build the authorization URL." : {
-
-    },
+    "Could not build the authorization URL." : {},
     "Could not import this provider configuration." : {
       "localizations" : {
         "de" : {
@@ -18105,9 +18163,7 @@
         }
       }
     },
-    "Could not present the authorization page." : {
-
-    },
+    "Could not present the authorization page." : {},
     "Could not read file" : {
       "localizations" : {
         "de" : {
@@ -18365,6 +18421,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "當機報告"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تقارير الأعطال"
           }
         }
       }
@@ -19283,6 +19345,12 @@
             "state" : "translated",
             "value" : "危險區域"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "منطقة الخطر"
+          }
         }
       }
     },
@@ -20192,6 +20260,12 @@
             "state" : "translated",
             "value" : "全部刪除"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف الكل"
+          }
         }
       }
     },
@@ -20244,6 +20318,12 @@
             "state" : "translated",
             "value" : "刪除所有日誌"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف كل السجلات"
+          }
         }
       }
     },
@@ -20295,6 +20375,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除所有日誌？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف كل السجلات؟"
           }
         }
       }
@@ -20400,6 +20486,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除失敗"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل الحذف"
           }
         }
       }
@@ -20610,6 +20702,12 @@
             "state" : "translated",
             "value" : "刪除 iCloud 數據"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف بيانات iCloud"
+          }
         }
       }
     },
@@ -20661,6 +20759,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除 iCloud 數據？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف بيانات iCloud؟"
           }
         }
       }
@@ -20974,6 +21078,12 @@
             "state" : "translated",
             "value" : "刪除此變量？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد حذف هذا المتغير؟"
+          }
         }
       }
     },
@@ -21071,6 +21181,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除變量"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف المتغير"
           }
         }
       }
@@ -21268,6 +21384,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已拒絕"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرفوض"
           }
         }
       }
@@ -21477,6 +21599,12 @@
             "state" : "translated",
             "value" : "描述你想要的 Agent 人格與語氣風格"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صِف الشخصية والنبرة اللتين تريدهما للوكيل"
+          }
         }
       }
     },
@@ -21528,6 +21656,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "描述此變數的用途（選填）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صِف الغرض من هذا المتغير (اختياري)"
           }
         }
       }
@@ -21865,6 +21999,12 @@
             "state" : "translated",
             "value" : "设备名称"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم الجهاز"
+          }
         }
       }
     },
@@ -21881,6 +22021,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "设备名称"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم الجهاز"
           }
         }
       }
@@ -23256,6 +23402,12 @@
             "state" : "translated",
             "value" : "編輯掛載"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعديل الربط"
+          }
         }
       }
     },
@@ -23480,6 +23632,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編輯變量"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعديل المتغير"
           }
         }
       }
@@ -24281,6 +24439,12 @@
             "state" : "translated",
             "value" : "啟用 iCloud 同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تفعيل مزامنة iCloud"
+          }
         }
       }
     },
@@ -24332,6 +24496,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "啓用日誌"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تفعيل التسجيل"
           }
         }
       }
@@ -24709,6 +24879,12 @@
             "state" : "translated",
             "value" : "英語語音"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الصوت الإنجليزي"
+          }
         }
       }
     },
@@ -24762,6 +24938,12 @@
             "state" : "translated",
             "value" : "增強"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محسّن"
+          }
         }
       }
     },
@@ -24813,6 +24995,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "增強後臺運行"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تنفيذ محسّن في الخلفية"
           }
         }
       }
@@ -25448,6 +25636,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "環境變數"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البيئات"
           }
         }
       }
@@ -26479,6 +26673,12 @@
             "state" : "translated",
             "value" : "長時間存活（音訊）"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممتد (الصوت)"
+          }
         }
       }
     },
@@ -26532,6 +26732,12 @@
             "state" : "translated",
             "value" : "長時間存活（位置 + 音訊）"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممتد (الموقع + الصوت)"
+          }
         }
       }
     },
@@ -26584,6 +26790,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "長時間存活（位置）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممتد (الموقع)"
           }
         }
       }
@@ -26980,9 +27192,7 @@
         }
       }
     },
-    "FB" : {
-
-    },
+    "FB" : {},
     "Feedback" : {
       "localizations" : {
         "ar" : {
@@ -27647,6 +27857,12 @@
             "state" : "translated",
             "value" : "“文件”App"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيق الملفات"
+          }
         }
       }
     },
@@ -27803,6 +28019,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按名稱篩選"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصفية حسب الاسم"
           }
         }
       }
@@ -27961,6 +28183,12 @@
             "state" : "translated",
             "value" : "文件夾詳情"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تفاصيل المجلد"
+          }
         }
       }
     },
@@ -28012,6 +28240,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "文件夾"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المجلدات"
           }
         }
       }
@@ -28644,6 +28878,12 @@
             "state" : "translated",
             "value" : "強制完整同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فرض مزامنة كاملة"
+          }
         }
       }
     },
@@ -28696,6 +28936,12 @@
             "state" : "translated",
             "value" : "強制完整同步？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فرض مزامنة كاملة؟"
+          }
         }
       }
     },
@@ -28747,6 +28993,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "強制 iCloud 同步"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فرض مزامنة iCloud"
           }
         }
       }
@@ -29030,6 +29282,12 @@
             "state" : "translated",
             "value" : "分支"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ متفرّع"
+          }
         }
       }
     },
@@ -29081,6 +29339,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分叉會話"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنشاء نسخة متفرّعة من الجلسة"
           }
         }
       }
@@ -29255,6 +29519,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在你其他 Minis 设备上显示的友好名称。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم مألوف يظهر لأجهزة Minis الأخرى لديك."
           }
         }
       }
@@ -29628,6 +29898,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "GitHub 倉庫"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستودع GitHub"
           }
         }
       }
@@ -30628,6 +30904,12 @@
             "state" : "translated",
             "value" : "您好，這是語音預覽。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحبًا، هذه معاينة للصوت."
+          }
         }
       }
     },
@@ -30680,6 +30962,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隱藏"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مخفي"
           }
         }
       }
@@ -31401,12 +31689,8 @@
         }
       }
     },
-    "HTTP" : {
-
-    },
-    "https://…" : {
-
-    },
+    "HTTP" : {},
+    "https://…" : {},
     "I Understand & Agree" : {
       "localizations" : {
         "de" : {
@@ -31949,6 +32233,12 @@
             "state" : "translated",
             "value" : "標識"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الهوية"
+          }
         }
       }
     },
@@ -32114,9 +32404,7 @@
         }
       }
     },
-    "image" : {
-
-    },
+    "image" : {},
     "Image" : {
       "localizations" : {
         "en" : {
@@ -34687,12 +34975,16 @@
             "state" : "translated",
             "value" : "剛剛"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الآن"
+          }
         }
       }
     },
-    "Keep Current Progress" : {
-
-    },
+    "Keep Current Progress" : {},
     "Keep Editing" : {
       "localizations" : {
         "de" : {
@@ -34957,6 +35249,12 @@
             "state" : "translated",
             "value" : "保活狀態"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إبقاء التشغيل"
+          }
         }
       }
     },
@@ -35013,9 +35311,7 @@
         }
       }
     },
-    "Kimi Code Login" : {
-
-    },
+    "Kimi Code Login" : {},
     "Kind" : {
       "localizations" : {
         "de" : {
@@ -35593,6 +35889,12 @@
             "state" : "translated",
             "value" : "上次同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "آخر مزامنة"
+          }
         }
       }
     },
@@ -35706,9 +36008,7 @@
         }
       }
     },
-    "LB" : {
-
-    },
+    "LB" : {},
     "Leave Context Window empty to use auto-detected value. Leave Max Output Tokens empty to follow the provider default." : {
       "localizations" : {
         "de" : {
@@ -36450,6 +36750,12 @@
             "state" : "translated",
             "value" : "鏈接"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الروابط"
+          }
         }
       }
     },
@@ -36727,6 +37033,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "即時動態"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النشاط المباشر"
           }
         }
       }
@@ -37434,6 +37746,12 @@
             "state" : "translated",
             "value" : "本機工作階段"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجلسات المحلية"
+          }
         }
       }
     },
@@ -37539,6 +37857,12 @@
             "state" : "translated",
             "value" : "定位權限"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إذن الموقع"
+          }
         }
       }
     },
@@ -37591,6 +37915,12 @@
             "state" : "translated",
             "value" : "位置追蹤"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتبع الموقع"
+          }
         }
       }
     },
@@ -37642,6 +37972,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "鎖定應用程式"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفل التطبيق"
           }
         }
       }
@@ -37746,6 +38082,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "鎖定會話"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفل الجلسات"
           }
         }
       }
@@ -37868,6 +38210,12 @@
             "state" : "translated",
             "value" : "已鎖定"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مقفلة"
+          }
         }
       }
     },
@@ -37920,6 +38268,12 @@
             "state" : "translated",
             "value" : "已鎖定的會話"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجلسات المقفلة"
+          }
         }
       }
     },
@@ -37971,6 +38325,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "日誌文件"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملفات السجل"
           }
         }
       }
@@ -38092,6 +38452,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在清單中長按會話即可鎖定。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مطولًا على جلسة في القائمة لقفلها."
           }
         }
       }
@@ -38927,6 +39293,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每個檔案最大大小"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحد الأقصى لحجم الملف الواحد"
           }
         }
       }
@@ -40481,6 +40853,12 @@
             "state" : "translated",
             "value" : "Minis 文件"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملفات Minis"
+          }
         }
       }
     },
@@ -40638,6 +41016,12 @@
             "state" : "translated",
             "value" : "Minis 已鎖定"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minis مقفل"
+          }
         }
       }
     },
@@ -40742,6 +41126,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minis 是您完全本機、完全私密的裝置端代理。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minis وكيلك المحلي والخاص بالكامل على جهازك."
           }
         }
       }
@@ -42357,6 +42747,12 @@
             "state" : "translated",
             "value" : "掛載"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ربط"
+          }
         }
       }
     },
@@ -42408,6 +42804,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "掛載外部文件夾"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ربط مجلدات خارجية"
           }
         }
       }
@@ -42571,6 +42973,12 @@
             "state" : "translated",
             "value" : "已達到掛載數量上限。請先移除一個已有掛載再添加新的。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم بلوغ حد الربط. أزل ربطًا موجودًا قبل إضافة ربط جديد."
+          }
         }
       }
     },
@@ -42622,6 +43030,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "掛載名稱"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم الربط"
           }
         }
       }
@@ -42675,6 +43089,12 @@
             "state" : "translated",
             "value" : "掛載名稱無效。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم الربط غير صالح."
+          }
         }
       }
     },
@@ -42727,6 +43147,12 @@
             "state" : "translated",
             "value" : "掛載名稱不能爲空，不能包含 '/'，也不能爲 '.' 或 '..'。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجب ألا يكون اسم الربط فارغًا، أو يحتوي على '/'، أو يكون '.' أو '..'."
+          }
         }
       }
     },
@@ -42778,6 +43204,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已掛載文件夾"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المجلدات المربوطة"
           }
         }
       }
@@ -43224,6 +43656,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "必須以字母開頭，且只能包含字母、數字和下劃線。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجب أن يبدأ بحرف وأن يحتوي فقط على أحرف وأرقام وشرطات سفلية."
           }
         }
       }
@@ -44036,6 +44474,12 @@
             "state" : "translated",
             "value" : "新建掛載"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ربط جديد"
+          }
         }
       }
     },
@@ -44652,6 +45096,12 @@
             "state" : "translated",
             "value" : "未启用任何类别"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد فئات مفعّلة"
+          }
         }
       }
     },
@@ -44703,6 +45153,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚未記錄任何設定變更。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم تُسجّل أي تغييرات إعدادات بعد."
           }
         }
       }
@@ -44923,6 +45379,12 @@
             "state" : "translated",
             "value" : "無環境變量"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد متغيرات بيئة"
+          }
         }
       }
     },
@@ -45078,6 +45540,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無日誌文件"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد ملفات سجل"
           }
         }
       }
@@ -45548,6 +46016,12 @@
             "state" : "translated",
             "value" : "無 Minis 文件"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد ملفات Minis"
+          }
         }
       }
     },
@@ -45928,6 +46402,12 @@
             "state" : "translated",
             "value" : "沒有已掛載的文件夾"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد مجلدات مربوطة"
+          }
         }
       }
     },
@@ -46152,6 +46632,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無會話"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد جلسات"
           }
         }
       }
@@ -46499,6 +46985,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚無同步事件。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد أحداث مزامنة بعد."
           }
         }
       }
@@ -46973,9 +47465,7 @@
         }
       }
     },
-    "Not authorized" : {
-
-    },
+    "Not authorized" : {},
     "not installed" : {
       "comment" : "voice pack not downloaded"
     },
@@ -47133,6 +47623,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未請求"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يُطلب"
           }
         }
       }
@@ -47395,6 +47891,12 @@
             "state" : "translated",
             "value" : "不同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير متزامن"
+          }
         }
       }
     },
@@ -47446,6 +47948,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "備註"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة"
           }
         }
       }
@@ -47502,9 +48010,7 @@
         }
       }
     },
-    "npx" : {
-
-    },
+    "npx" : {},
     "OAuth" : {
       "localizations" : {
         "de" : {
@@ -47657,6 +48163,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關閉"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيقاف"
           }
         }
       }
@@ -47831,6 +48343,12 @@
             "state" : "translated",
             "value" : "好"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "موافق"
+          }
         }
       }
     },
@@ -47886,9 +48404,7 @@
         }
       }
     },
-    "On" : {
-
-    },
+    "On" : {},
     "On it — opening Minis." : {
       "localizations" : {
         "de" : {
@@ -48477,9 +48993,7 @@
         }
       }
     },
-    "Open verification page" : {
-
-    },
+    "Open verification page" : {},
     "OpenAI / Compatible API" : {
       "localizations" : {
         "de" : {
@@ -48927,6 +49441,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "其他设备"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أجهزة أخرى"
           }
         }
       }
@@ -49618,6 +50138,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "概覽"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
           }
         }
       }
@@ -50372,9 +50898,7 @@
         }
       }
     },
-    "Paused — reopen Minis to continue" : {
-
-    },
+    "Paused — reopen Minis to continue" : {},
     "PDF input" : {
       "localizations" : {
         "de" : {
@@ -50733,6 +51257,12 @@
             "state" : "translated",
             "value" : "永久從 iCloud 中刪除所有 Minis 數據。本設備上的本地數據不受影響。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف جميع بيانات Minis من iCloud نهائيًا. لن تتأثر البيانات المحلية على هذا الجهاز."
+          }
         }
       }
     },
@@ -50999,6 +51529,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "人格提示詞"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "موجه الشخصية"
           }
         }
       }
@@ -51377,6 +51913,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "音調"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طبقة الصوت"
           }
         }
       }
@@ -51768,6 +52310,12 @@
             "state" : "translated",
             "value" : "高級"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممتاز"
+          }
         }
       }
     },
@@ -51981,6 +52529,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預覽"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "معاينة"
           }
         }
       }
@@ -52370,6 +52924,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隱私模式"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وضع الخصوصية"
           }
         }
       }
@@ -53170,6 +53730,12 @@
             "state" : "translated",
             "value" : "已排入佇列"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "في قائمة الانتظار"
+          }
         }
       }
     },
@@ -53557,6 +54123,12 @@
             "state" : "translated",
             "value" : "語速"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السرعة"
+          }
         }
       }
     },
@@ -53576,9 +54148,7 @@
         }
       }
     },
-    "Re-authorize" : {
-
-    },
+    "Re-authorize" : {},
     "Re-import from File…" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -53680,6 +54250,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "閒置後重新鎖定"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة القفل بعد الخمول"
           }
         }
       }
@@ -54281,6 +54857,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "只讀"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "للقراءة فقط"
           }
         }
       }
@@ -54971,9 +55553,7 @@
         }
       }
     },
-    "Redirect URI is invalid." : {
-
-    },
+    "Redirect URI is invalid." : {},
     "Refresh" : {
       "localizations" : {
         "de" : {
@@ -55078,9 +55658,7 @@
         }
       }
     },
-    "Refresh Tools" : {
-
-    },
+    "Refresh Tools" : {},
     "Regenerate Title" : {
       "localizations" : {
         "de" : {
@@ -55547,6 +56125,12 @@
             "state" : "translated",
             "value" : "移除"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة"
+          }
         }
       }
     },
@@ -55651,6 +56235,12 @@
             "state" : "translated",
             "value" : "移除所有鎖"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة كل الأقفال"
+          }
         }
       }
     },
@@ -55702,6 +56292,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移除所有會話鎖"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة أقفال كل الجلسات"
           }
         }
       }
@@ -56107,6 +56703,12 @@
             "state" : "translated",
             "value" : "取代"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استبدال"
+          }
         }
       }
     },
@@ -56158,6 +56760,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取代現有值？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استبدال القيمة الحالية؟"
           }
         }
       }
@@ -56321,6 +56929,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "報告問題"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإبلاغ عن مشكلة"
           }
         }
       }
@@ -56774,6 +57388,12 @@
             "state" : "translated",
             "value" : "需要解鎖"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طلب فتح القفل"
+          }
         }
       }
     },
@@ -57090,12 +57710,8 @@
         }
       }
     },
-    "Reset Migration Progress" : {
-
-    },
-    "Reset Migration Progress?" : {
-
-    },
+    "Reset Migration Progress" : {},
+    "Reset Migration Progress?" : {},
     "Reset Model Settings" : {
       "localizations" : {
         "de" : {
@@ -57148,9 +57764,7 @@
         }
       }
     },
-    "Reset Progress" : {
-
-    },
+    "Reset Progress" : {},
     "Reset Rootfs" : {
       "localizations" : {
         "de" : {
@@ -57938,6 +58552,12 @@
             "state" : "translated",
             "value" : "恢復預設"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة الافتراضي"
+          }
         }
       }
     },
@@ -58253,6 +58873,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "受限"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مقيّد"
           }
         }
       }
@@ -59083,6 +59709,12 @@
             "state" : "translated",
             "value" : "還原"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تراجع"
+          }
         }
       }
     },
@@ -59188,6 +59820,12 @@
             "state" : "translated",
             "value" : "撤銷失敗"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل التراجع"
+          }
         }
       }
     },
@@ -59239,6 +59877,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "要撤銷此變更嗎？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التراجع عن هذا التغيير؟"
           }
         }
       }
@@ -59343,6 +59987,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已還原"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم التراجع"
           }
         }
       }
@@ -59754,9 +60404,7 @@
         }
       }
     },
-    "Run ${task} in Minis" : {
-
-    },
+    "Run ${task} in Minis" : {},
     "Run a quick test matching this model's main capability." : {
       "localizations" : {
         "de" : {
@@ -60390,6 +61038,12 @@
             "state" : "translated",
             "value" : "已保存"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الحفظ"
+          }
         }
       }
     },
@@ -60607,9 +61261,7 @@
         }
       }
     },
-    "Scopes (space-separated)" : {
-
-    },
+    "Scopes (space-separated)" : {},
     "Screenshot" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -61516,12 +62168,8 @@
         }
       }
     },
-    "Send ${prompt} to ${session}" : {
-
-    },
-    "Send ${prompt} to Minis" : {
-
-    },
+    "Send ${prompt} to ${session}" : {},
+    "Send ${prompt} to Minis" : {},
     "Send a value when thinking is off" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -62119,6 +62767,12 @@
             "state" : "translated",
             "value" : "會話文件"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملفات الجلسة"
+          }
         }
       }
     },
@@ -62170,6 +62824,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "工作階段已分支"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم تفريع الجلسة"
           }
         }
       }
@@ -62274,6 +62934,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "會話鎖定逾時"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مهلة قفل الجلسة"
           }
         }
       }
@@ -62548,6 +63214,12 @@
             "state" : "translated",
             "value" : "工作階段與檔案"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجلسات والملفات"
+          }
         }
       }
     },
@@ -62757,6 +63429,12 @@
             "state" : "translated",
             "value" : "全部自動允許"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تجاوز الكل"
+          }
         }
       }
     },
@@ -62861,6 +63539,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定已恢復。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت استعادة الإعداد."
           }
         }
       }
@@ -63296,6 +63980,12 @@
             "state" : "translated",
             "value" : "共享文件夾"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المجلدات المشتركة"
+          }
         }
       }
     },
@@ -63407,6 +64097,12 @@
             "state" : "translated",
             "value" : "Shell 容器"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حاوية الطرفية"
+          }
         }
       }
     },
@@ -63516,6 +64212,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "短暫存活（約 30 秒）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قصير المدة (نحو 30 ثانية)"
           }
         }
       }
@@ -64156,6 +64858,12 @@
             "state" : "translated",
             "value" : "在“文件”App 中顯示"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار في تطبيق الملفات"
+          }
         }
       }
     },
@@ -64614,9 +65322,7 @@
         }
       }
     },
-    "Sign in with Kimi Code" : {
-
-    },
+    "Sign in with Kimi Code" : {},
     "Sign in with OpenAI" : {
       "localizations" : {
         "de" : {
@@ -64769,12 +65475,8 @@
         }
       }
     },
-    "Sign in with your Kimi Code / Coding Plan subscription" : {
-
-    },
-    "Sign in with your Kimi Code / Coding Plan subscription." : {
-
-    },
+    "Sign in with your Kimi Code / Coding Plan subscription" : {},
+    "Sign in with your Kimi Code / Coding Plan subscription." : {},
     "Sign in with your OpenRouter account" : {
       "localizations" : {
         "en" : {
@@ -64859,9 +65561,7 @@
         }
       }
     },
-    "Signed in to Kimi Code" : {
-
-    },
+    "Signed in to Kimi Code" : {},
     "Size" : {
       "localizations" : {
         "de" : {
@@ -65705,6 +66405,12 @@
             "state" : "translated",
             "value" : "源路徑"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسار المصدر"
+          }
         }
       }
     },
@@ -65860,6 +66566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "語音"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الصوت"
           }
         }
       }
@@ -66509,9 +67221,7 @@
         }
       }
     },
-    "Standard OAuth Authorization Code + PKCE with your own app credentials. Register %@ as the Redirect URI in your OAuth client (Google: create a \"Web application\" or \"Desktop\" client — localhost redirects are accepted). Client Secret and tokens are stored in the device Keychain only — they never sync to iCloud, so other devices authorize separately." : {
-
-    },
+    "Standard OAuth Authorization Code + PKCE with your own app credentials. Register %@ as the Redirect URI in your OAuth client (Google: create a \"Web application\" or \"Desktop\" client — localhost redirects are accepted). Client Secret and tokens are stored in the device Keychain only — they never sync to iCloud, so other devices authorize separately." : {},
     "Standard OpenAI Chat Completions shape." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -66723,6 +67433,12 @@
             "state" : "translated",
             "value" : "启动中"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ البدء"
+          }
         }
       }
     },
@@ -66862,9 +67578,7 @@
         }
       }
     },
-    "State mismatch in the OAuth callback." : {
-
-    },
+    "State mismatch in the OAuth callback." : {},
     "Status" : {
       "localizations" : {
         "de" : {
@@ -66914,12 +67628,16 @@
             "state" : "translated",
             "value" : "狀態"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحالة"
+          }
         }
       }
     },
-    "STDIO" : {
-
-    },
+    "STDIO" : {},
     "Steps, heart rate, sleep, and other health records" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -67311,6 +68029,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "風格"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النمط"
           }
         }
       }
@@ -67868,6 +68592,12 @@
             "state" : "translated",
             "value" : "立即同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "زامن الآن"
+          }
         }
       }
     },
@@ -68184,6 +68914,12 @@
             "state" : "translated",
             "value" : "正在同步…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ المزامنة..."
+          }
         }
       }
     },
@@ -68342,6 +69078,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "系統默認"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتراضي النظام"
           }
         }
       }
@@ -69312,6 +70054,12 @@
             "state" : "translated",
             "value" : "任務通知"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إشعارات المهام"
+          }
         }
       }
     },
@@ -69467,6 +70215,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "任務狀態隱私模式"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خصوصية حالة المهمة"
           }
         }
       }
@@ -71001,9 +71755,7 @@
         }
       }
     },
-    "The terminal engine isn't running yet. Open a chat or the terminal once, then retry." : {
-
-    },
+    "The terminal engine isn't running yet. Open a chat or the terminal once, then retry." : {},
     "The thinking fields this rule adds to a request at the High level." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -74338,18 +75090,10 @@
         }
       }
     },
-    "Token Endpoint (https://…/token)" : {
-
-    },
-    "Token Endpoint must be a valid https URL." : {
-
-    },
-    "Token endpoint returned no access_token." : {
-
-    },
-    "Token exchange failed: %@" : {
-
-    },
+    "Token Endpoint (https://…/token)" : {},
+    "Token Endpoint must be a valid https URL." : {},
+    "Token endpoint returned no access_token." : {},
+    "Token exchange failed: %@" : {},
     "Token Usage" : {
       "localizations" : {
         "ar" : {
@@ -74663,9 +75407,7 @@
         }
       }
     },
-    "Tools" : {
-
-    },
+    "Tools" : {},
     "Total Input (incl. Cache)" : {
       "localizations" : {
         "de" : {
@@ -75565,9 +76307,7 @@
         }
       }
     },
-    "Unexpected CLI output (no JSON result). Check the server's connectivity." : {
-
-    },
+    "Unexpected CLI output (no JSON result). Check the server's connectivity." : {},
     "Unknown" : {
       "comment" : "Location permission status",
       "localizations" : {
@@ -75617,6 +76357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未知"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير معروف"
           }
         }
       }
@@ -77530,9 +78276,7 @@
         }
       }
     },
-    "v%@" : {
-
-    },
+    "v%@" : {},
     "v1 records are deleted in batches of 100 as their v2 counterparts are confirmed saved, so iCloud usage doesn't double-up during migration." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -78227,9 +78971,7 @@
         }
       }
     },
-    "video" : {
-
-    },
+    "video" : {},
     "Video generation" : {
       "localizations" : {
         "de" : {
@@ -79253,9 +79995,7 @@
         }
       }
     },
-    "Waiting for authorization…" : {
-
-    },
+    "Waiting for authorization…" : {},
     "Waiting for other tasks to complete..." : {
       "localizations" : {
         "de" : {
@@ -82055,6 +82795,66 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設置鬧鐘"
+          }
+        }
+      }
+    },
+    "Confirm clearing correction data" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تأكيد مسح بيانات التصحيح"
+          }
+        }
+      }
+    },
+    "Documents" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المستندات"
+          }
+        }
+      }
+    },
+    "File Provider Storage" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تخزين مزوّد الملفات"
+          }
+        }
+      }
+    },
+    "Keep-alive tier" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستوى إبقاء التشغيل"
+          }
+        }
+      }
+    },
+    "Location permission status" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حالة إذن الموقع"
+          }
+        }
+      }
+    },
+    "Speech voice quality" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جودة صوت النطق"
           }
         }
       }

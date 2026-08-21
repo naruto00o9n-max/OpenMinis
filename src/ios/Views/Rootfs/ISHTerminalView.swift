@@ -93,6 +93,9 @@ struct ISHTerminalView: View {
             )
         }
         .background(Color.black)
+        // Keep the shell UI left-to-right even when the app language is RTL.
+        // Terminal commands, prompts, and control keys are LTR by convention.
+        .environment(\.layoutDirection, .leftToRight)
         .navigationTitle("Minis Shell")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

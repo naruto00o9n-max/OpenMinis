@@ -242,6 +242,7 @@ final class TerminalScrollContainerView: UIView {
 
         // Configure scroll view
         scrollView.backgroundColor = .black
+        scrollView.semanticContentAttribute = .forceLeftToRight
         scrollView.delegate = coordinator
         scrollView.alwaysBounceVertical = true
         scrollView.showsVerticalScrollIndicator = true
@@ -255,6 +256,9 @@ final class TerminalScrollContainerView: UIView {
         // Configure text view
         textView.isEditable = false
         textView.isSelectable = true
+        textView.semanticContentAttribute = .forceLeftToRight
+        textView.textAlignment = .left
+        textView.baseWritingDirection = .leftToRight
         textView.isScrollEnabled = false  // Outer scrollView handles scrolling
         textView.backgroundColor = .black
         // Use a visible selection highlight on dark background
