@@ -995,6 +995,12 @@
     },
     "%@ Protection" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حماية %@"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4077,6 +4083,12 @@
     },
     "About Minis" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حول Minis"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4599,6 +4611,12 @@
     },
     "Add a Provider" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة موفّر"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5696,6 +5714,12 @@
     },
     "Agent Runtime" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بيئة تشغيل الوكيل"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8323,6 +8347,12 @@
     },
     "Associated Files" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملفات المرتبطة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10812,6 +10842,12 @@
     },
     "Browser Settings" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعدادات المتصفح"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12891,6 +12927,12 @@
     },
     "Choose the models you want to use" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر النماذج التي تريد استخدامها"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14447,6 +14489,12 @@
     "Collapse Group" : {
       "comment" : "Accessibility label for the floating mini-bar that collapses the expanded group",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طيّ المجموعة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14969,6 +15017,12 @@
     },
     "Complete step 1 first" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أكمل الخطوة الأولى أولًا"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15021,6 +15075,12 @@
     },
     "Complete step 2 first" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أكمل الخطوة الثانية أولًا"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15287,6 +15347,12 @@
     },
     "Configure an API key or sign in with OAuth" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أعِدّ مفتاح API أو سجّل الدخول باستخدام OAuth"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15391,6 +15457,12 @@
     },
     "Configure which models the agent uses, manage API keys & OAuth for each provider, and create model groups for fallback or load balancing." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضبط النماذج التي يستخدمها الوكيل، وأدِر مفاتيح API وتسجيل الدخول عبر OAuth لكل موفّر، وأنشئ مجموعات نماذج للاحتياط أو موازنة الحمل."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25272,6 +25344,12 @@
     },
     "Environment Variables" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متغيرات البيئة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26033,6 +26111,12 @@
     },
     "Export" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصدير"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26541,6 +26625,12 @@
     "Face ID Protection" : {
       "extractionState" : "stale",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حماية Face ID"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26895,6 +26985,12 @@
     },
     "Feedback" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملاحظات"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26947,6 +27043,12 @@
     },
     "Feedback (Email)" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرسال ملاحظات (البريد الإلكتروني)"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26999,6 +27101,12 @@
     },
     "Feedback (Telegram)" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرسال ملاحظات (Telegram)"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -28853,6 +28961,12 @@
     },
     "Force Sync" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فرض المزامنة"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -30094,6 +30208,12 @@
     },
     "Groups" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المجموعات"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -36613,6 +36733,12 @@
     },
     "LLM Providers" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "موفّرو نماذج اللغة الكبيرة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -37851,6 +37977,12 @@
     },
     "Logs" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السجلات"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -38176,6 +38308,12 @@
     },
     "Manage Providers" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدارة الموفّرين"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -38817,6 +38955,12 @@
     },
     "MCP Integrations" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكاملات MCP"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42270,6 +42414,12 @@
     },
     "Mount External Folders" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ربط المجلدات الخارجية"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42634,6 +42784,12 @@
     },
     "Move" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نقل"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -44553,6 +44709,12 @@
     },
     "No Conversation Selected" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم تحديد محادثة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48044,6 +48206,12 @@
     },
     "Open Browser" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح المتصفح"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50622,6 +50790,12 @@
     },
     "Permissions" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأذونات"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -52202,6 +52376,12 @@
     },
     "Privacy Policy" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سياسة الخصوصية"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -56037,6 +56217,12 @@
     },
     "Report a Bug (GitHub)" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإبلاغ عن خطأ (GitHub)"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -59320,6 +59506,12 @@
     },
     "Rootfs Management" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدارة Rootfs"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -60838,6 +61030,12 @@
     },
     "Select a conversation or start a new one" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حدّد محادثة أو ابدأ محادثة جديدة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -61046,6 +61244,12 @@
     },
     "Select Models" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختيار النماذج"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63097,6 +63301,12 @@
     },
     "Shared Folders" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المجلدات المشتركة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63202,6 +63412,12 @@
     },
     "Shell Terminal" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طرفية Shell"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -65332,6 +65548,12 @@
     },
     "Soul" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الهوية"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -66362,6 +66584,12 @@
     },
     "Start a Conversation" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بدء محادثة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -66927,6 +67155,12 @@
     },
     "Storage" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التخزين"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67639,6 +67873,12 @@
     },
     "Sync paused" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة متوقفة مؤقتًا"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -68696,6 +68936,12 @@
     },
     "Tap the button below to begin" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط الزر أدناه للبدء"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -74106,6 +74352,12 @@
     },
     "Token Usage" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استخدام الرموز"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -75923,6 +76175,12 @@
     },
     "Up to date" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محدَّث"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78975,6 +79233,12 @@
     },
     "Waiting" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قيد الانتظار"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -79150,6 +79414,12 @@
     },
     "Welcome to Minis" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحبًا بك في Minis"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -81106,6 +81376,12 @@
     },
     "Your first On-Device Agent is almost ready." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وكيلك الأول على الجهاز جاهز تقريبًا."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
