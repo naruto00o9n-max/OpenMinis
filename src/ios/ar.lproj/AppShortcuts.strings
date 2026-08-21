@@ -1,0 +1,19 @@
+/* Siri invocation phrases (Arabic). Keys must remain the English phrases used
+   in code; `${applicationName}` is substituted by App Intents at runtime. */
+
+"Ask ${applicationName}" = "اسأل ${applicationName}";
+"Ask ${applicationName} a question" = "اسأل ${applicationName} سؤالاً";
+"Talk to ${applicationName}" = "تحدث إلى ${applicationName}";
+"New ${applicationName} chat" = "محادثة جديدة في ${applicationName}";
+"Run a ${applicationName} quick task" = "شغّل مهمة سريعة في ${applicationName}";
+"Use ${applicationName} quick task" = "استخدم المهمة السريعة في ${applicationName}";
+"Send a prompt to ${applicationName}" = "أرسل مطالبة إلى ${applicationName}";
+"Ask ${applicationName} something" = "اسأل ${applicationName} عن شيء";
+"Start a ${applicationName} task" = "ابدأ مهمة في ${applicationName}";
+"Get ${applicationName} session status" = "اعرض حالة جلسة ${applicationName}";
+"Check ${applicationName} task" = "تحقق من مهمة ${applicationName}";
+"List ${applicationName} sessions" = "اعرض جلسات ${applicationName}";
+"Show ${applicationName} chats" = "اعرض محادثات ${applicationName}";
+"Follow up a ${applicationName} session" = "تابع جلسة ${applicationName}";
+"Continue a ${applicationName} session" = "واصل جلسة ${applicationName}";
+"Open a ${applicationName} session" = "افتح جلسة ${applicationName}";
