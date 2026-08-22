@@ -31,6 +31,7 @@ struct TerminalInputView: UIViewRepresentable {
     func makeUIView(context: Context) -> TerminalKeyInputView {
         let view = TerminalKeyInputView()
         view.onInput = onInput
+        view.semanticContentAttribute = .forceLeftToRight
         view.applicationCursorKeys = applicationCursorKeys
         view.ctrlActive = ctrlActive
         view.onCtrlConsumed = { ctrlActive = false }

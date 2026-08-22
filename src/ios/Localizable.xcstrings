@@ -2925,7 +2925,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "• إعادة التعيين: حذف كل شيء\n• النسخ الاحتياطي: حفظ دليل ‎/root‎\n• الاستعادة: استرجاع البيانات المحفوظة"
           }
         }
       }
@@ -3834,7 +3834,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "1. افتح صفحة التحقق\n2. أدخل هذا الرمز لتفويض Minis"
+            "value": "1. افتح صفحة التحقق\n2. أدخل هذا الرمز لتفويض ZEUS Agent"
           }
         }
       }
@@ -4440,55 +4440,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ein an Minis gesendeter Kurzbefehl wurde möglicherweise nicht abgeschlossen. Öffne die Sitzung, um dies zu prüfen."
+            "value": "Ein an ZEUS Agent gesendeter Kurzbefehl wurde möglicherweise nicht abgeschlossen. Öffne die Sitzung, um dies zu prüfen."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "A Shortcut sent to Minis may not have finished. Open the session to check."
+            "value": "A Shortcut sent to ZEUS Agent may not have finished. Open the session to check."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un raccourci envoyé à Minis n’est peut-être pas terminé. Ouvre la session pour vérifier."
+            "value": "Un raccourci envoyé à ZEUS Agent n’est peut-être pas terminé. Ouvre la session pour vérifier."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis に送信されたショートカットが完了していない可能性があります。セッションを開いて確認してください。"
+            "value": "ZEUS Agent に送信されたショートカットが完了していない可能性があります。セッションを開いて確認してください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis로 보낸 단축어가 완료되지 않았을 수 있습니다. 세션을 열어 확인하세요."
+            "value": "ZEUS Agent로 보낸 단축어가 완료되지 않았을 수 있습니다. 세션을 열어 확인하세요."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрая команда, отправленная в Minis, возможно, не завершилась. Откройте сессию, чтобы проверить."
+            "value": "Быстрая команда, отправленная в ZEUS Agent, возможно, не завершилась. Откройте сессию, чтобы проверить."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "发送给 Minis 的快捷指令可能尚未完成。请打开会话查看。"
+            "value": "发送给 ZEUS Agent 的快捷指令可能尚未完成。请打开会话查看。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "傳送給 Minis 的捷徑可能尚未完成。請開啟工作階段查看。"
+            "value": "傳送給 ZEUS Agent 的捷徑可能尚未完成。請開啟工作階段查看。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ربما لم يكتمل اختصار أُرسل إلى Minis. افتح الجلسة للتحقق."
+            "value": "ربما لم يكتمل اختصار أُرسل إلى ZEUS Agent. افتح الجلسة للتحقق."
           }
         }
       }
@@ -4718,55 +4718,55 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حول Minis"
+            "value": "حول ZEUS Agent"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Über Minis"
+            "value": "Über ZEUS Agent"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Minis"
+            "value": "About ZEUS Agent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "À propos de Minis"
+            "value": "À propos de ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis について"
+            "value": "ZEUS Agent について"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 정보"
+            "value": "ZEUS Agent 정보"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "О Minis"
+            "value": "О ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "关于 Minis"
+            "value": "关于 ZEUS Agent"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "關於 Minis"
+            "value": "關於 ZEUS Agent"
           }
         }
       }
@@ -6368,19 +6368,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Advanced: write a value at a dotted field path. Not validated by Minis."
+            "value": "Advanced: write a value at a dotted field path. Not validated by ZEUS Agent."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "高级：向指定的点分字段路径写入值。Minis 不会校验其正确性。"
+            "value": "高级：向指定的点分字段路径写入值。ZEUS Agent 不会校验其正确性。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "متقدم: اكتب قيمة في مسار حقل منقّط. لا يتحقق Minis منها."
+            "value": "متقدم: اكتب قيمة في مسار حقل منقّط. لا يتحقق ZEUS Agent منها."
           }
         }
       }
@@ -7265,55 +7265,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alle Minis-Daten wurden aus iCloud entfernt. Dieses Gerät lädt jetzt seinen lokalen Inhalt in eine neue iCloud-Zone hoch."
+            "value": "Alle ZEUS Agent-Daten wurden aus iCloud entfernt. Dieses Gerät lädt jetzt seinen lokalen Inhalt in eine neue iCloud-Zone hoch."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "All Minis data has been removed from iCloud. This device is now re-uploading its local content to a fresh iCloud zone."
+            "value": "All ZEUS Agent data has been removed from iCloud. This device is now re-uploading its local content to a fresh iCloud zone."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toutes les données Minis ont été supprimées d'iCloud. Cet appareil téléverse maintenant son contenu local dans une nouvelle zone iCloud."
+            "value": "Toutes les données ZEUS Agent ont été supprimées d'iCloud. Cet appareil téléverse maintenant son contenu local dans une nouvelle zone iCloud."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "すべての Minis データを iCloud から削除しました。このデバイスは、ローカルのコンテンツを新しい iCloud ゾーンに再アップロードしています。"
+            "value": "すべての ZEUS Agent データを iCloud から削除しました。このデバイスは、ローカルのコンテンツを新しい iCloud ゾーンに再アップロードしています。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "모든 Minis 데이터가 iCloud에서 제거되었습니다. 이 기기는 이제 로컬 콘텐츠를 새로운 iCloud 영역에 다시 업로드하고 있습니다."
+            "value": "모든 ZEUS Agent 데이터가 iCloud에서 제거되었습니다. 이 기기는 이제 로컬 콘텐츠를 새로운 iCloud 영역에 다시 업로드하고 있습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все данные Minis удалены из iCloud. Это устройство сейчас повторно загружает своё локальное содержимое в новую зону iCloud."
+            "value": "Все данные ZEUS Agent удалены из iCloud. Это устройство сейчас повторно загружает своё локальное содержимое в новую зону iCloud."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "所有 Minis 数据已从 iCloud 中移除。本设备正在将其本地内容重新上传到新的 iCloud 区域。"
+            "value": "所有 ZEUS Agent 数据已从 iCloud 中移除。本设备正在将其本地内容重新上传到新的 iCloud 区域。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "所有 Minis 數據已從 iCloud 中移除。本設備正在將其本地內容重新上傳到新的 iCloud 區域。"
+            "value": "所有 ZEUS Agent 數據已從 iCloud 中移除。本設備正在將其本地內容重新上傳到新的 iCloud 區域。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تمت إزالة جميع بيانات Minis من iCloud. يعيد هذا الجهاز الآن رفع محتواه المحلي إلى منطقة iCloud جديدة."
+            "value": "تمت إزالة جميع بيانات ZEUS Agent من iCloud. يعيد هذا الجهاز الآن رفع محتواه المحلي إلى منطقة iCloud جديدة."
           }
         }
       }
@@ -9337,55 +9337,55 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اسأل Minis"
+            "value": "اسأل ZEUS Agent"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis fragen"
+            "value": "ZEUS Agent fragen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Minis"
+            "value": "Ask ZEUS Agent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Demander à Minis"
+            "value": "Demander à ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis に聞く"
+            "value": "ZEUS Agent に聞く"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis에게 묻기"
+            "value": "ZEUS Agent에게 묻기"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Спросить Minis"
+            "value": "Спросить ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "询问 Minis"
+            "value": "询问 ZEUS Agent"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "詢問 Minis"
+            "value": "詢問 ZEUS Agent"
           }
         }
       }
@@ -15944,55 +15944,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Das Löschen der Cookies meldet Sie von allen Websites im Minis-Browser ab."
+            "value": "Das Löschen der Cookies meldet Sie von allen Websites im ZEUS Agent-Browser ab."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clearing cookies will sign you out of all websites in the Minis browser."
+            "value": "Clearing cookies will sign you out of all websites in the ZEUS Agent browser."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "La suppression des cookies vous déconnectera de tous les sites dans le navigateur Minis."
+            "value": "La suppression des cookies vous déconnectera de tous les sites dans le navigateur ZEUS Agent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cookie をクリアすると、Minis ブラウザのすべてのウェブサイトからログアウトされます。"
+            "value": "Cookie をクリアすると、ZEUS Agent ブラウザのすべてのウェブサイトからログアウトされます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "쿠키를 지우면 Minis 브라우저의 모든 웹사이트에서 로그아웃됩니다."
+            "value": "쿠키를 지우면 ZEUS Agent 브라우저의 모든 웹사이트에서 로그아웃됩니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаление файлов cookie приведёт к выходу из всех сайтов в браузере Minis."
+            "value": "Удаление файлов cookie приведёт к выходу из всех сайтов в браузере ZEUS Agent."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "清除 Cookie 将退出 Minis 浏览器中所有网站的登录。"
+            "value": "清除 Cookie 将退出 ZEUS Agent 浏览器中所有网站的登录。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "清除 Cookie 將退出 Minis 瀏覽器中所有網站的登錄。"
+            "value": "清除 Cookie 將退出 ZEUS Agent 瀏覽器中所有網站的登錄。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سيؤدي مسح ملفات تعريف الارتباط إلى تسجيل خروجك من كل المواقع في متصفح Minis."
+            "value": "سيؤدي مسح ملفات تعريف الارتباط إلى تسجيل خروجك من كل المواقع في متصفح ZEUS Agent."
           }
         }
       }
@@ -16217,55 +16217,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrierte CloudKit-Zone. Wird von Minis nicht verwendet."
+            "value": "Integrierte CloudKit-Zone. Wird von ZEUS Agent nicht verwendet."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "CloudKit built-in zone. Not used by Minis."
+            "value": "CloudKit built-in zone. Not used by ZEUS Agent."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zone intégrée CloudKit. Non utilisée par Minis."
+            "value": "Zone intégrée CloudKit. Non utilisée par ZEUS Agent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "CloudKit の組み込みゾーン。Minis では使用されません。"
+            "value": "CloudKit の組み込みゾーン。ZEUS Agent では使用されません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "CloudKit 기본 제공 영역. Minis에서 사용하지 않음."
+            "value": "CloudKit 기본 제공 영역. ZEUS Agent에서 사용하지 않음."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Встроенная зона CloudKit. Minis не использует."
+            "value": "Встроенная зона CloudKit. ZEUS Agent не использует."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "CloudKit 内置区域。Minis 未使用。"
+            "value": "CloudKit 内置区域。ZEUS Agent 未使用。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "CloudKit 內建區域。Minis 未使用。"
+            "value": "CloudKit 內建區域。ZEUS Agent 未使用。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "منطقة CloudKit مدمجة. لا يستخدمها Minis."
+            "value": "منطقة CloudKit مدمجة. لا يستخدمها ZEUS Agent."
           }
         }
       }
@@ -27403,7 +27403,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "enable_thinking + budget (root & extra_body)"
           }
         }
       }
@@ -28801,55 +28801,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jede Zone, die Minis in deiner privaten iCloud-Datenbank erstellt hat. **V2** enthält die Daten der aktuellen Sync-Engine; **V1** enthält ältere gerätebezogene Backups aus früheren Builds. Das Löschen einer Zone ist endgültig und entfernt alles darin (Datensätze + Assets). Nutze dies, um nach Abschluss der Migration Speicher freizugeben."
+            "value": "Jede Zone, die ZEUS Agent in deiner privaten iCloud-Datenbank erstellt hat. **V2** enthält die Daten der aktuellen Sync-Engine; **V1** enthält ältere gerätebezogene Backups aus früheren Builds. Das Löschen einer Zone ist endgültig und entfernt alles darin (Datensätze + Assets). Nutze dies, um nach Abschluss der Migration Speicher freizugeben."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Every zone Minis has created in your iCloud private database. **V2** holds the current sync engine's data; **V1** holds legacy per-device backups from older builds. Deleting a zone is permanent and removes everything inside (records + assets). Use this to reclaim space after migration completes."
+            "value": "Every zone ZEUS Agent has created in your iCloud private database. **V2** holds the current sync engine's data; **V1** holds legacy per-device backups from older builds. Deleting a zone is permanent and removes everything inside (records + assets). Use this to reclaim space after migration completes."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chaque zone créée par Minis dans ta base de données privée iCloud. **V2** contient les données du moteur de synchronisation actuel ; **V1** contient les anciennes sauvegardes par appareil des versions antérieures. La suppression d’une zone est définitive et supprime tout ce qu’elle contient (enregistrements + ressources). Utilise ceci pour récupérer de l’espace une fois la migration terminée."
+            "value": "Chaque zone créée par ZEUS Agent dans ta base de données privée iCloud. **V2** contient les données du moteur de synchronisation actuel ; **V1** contient les anciennes sauvegardes par appareil des versions antérieures. La suppression d’une zone est définitive et supprime tout ce qu’elle contient (enregistrements + ressources). Utilise ceci pour récupérer de l’espace une fois la migration terminée."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis が iCloud プライベートデータベースに作成したすべてのゾーン。**V2** は現在の同期エンジンのデータを保持し、**V1** は古いビルドのデバイスごとのレガシーバックアップを保持します。ゾーンの削除は取り消せず、その中のすべて（レコード + アセット）が削除されます。移行完了後に容量を取り戻すために使用します。"
+            "value": "ZEUS Agent が iCloud プライベートデータベースに作成したすべてのゾーン。**V2** は現在の同期エンジンのデータを保持し、**V1** は古いビルドのデバイスごとのレガシーバックアップを保持します。ゾーンの削除は取り消せず、その中のすべて（レコード + アセット）が削除されます。移行完了後に容量を取り戻すために使用します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 iCloud 개인 데이터베이스에 만든 모든 영역입니다. **V2**는 현재 동기화 엔진의 데이터를, **V1**은 이전 빌드의 기기별 레거시 백업을 담고 있습니다. 영역 삭제는 영구적이며 내부의 모든 것(레코드 + 자산)을 제거합니다. 마이그레이션 완료 후 공간을 확보하는 데 사용하세요."
+            "value": "ZEUS Agent가 iCloud 개인 데이터베이스에 만든 모든 영역입니다. **V2**는 현재 동기화 엔진의 데이터를, **V1**은 이전 빌드의 기기별 레거시 백업을 담고 있습니다. 영역 삭제는 영구적이며 내부의 모든 것(레코드 + 자산)을 제거합니다. 마이그레이션 완료 후 공간을 확보하는 데 사용하세요."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Каждая зона, созданная Minis в вашей приватной базе данных iCloud. **V2** содержит данные текущего движка синхронизации; **V1** содержит устаревшие резервные копии по устройствам из старых сборок. Удаление зоны необратимо и удаляет всё внутри (записи + объекты). Используйте это, чтобы освободить место после завершения миграции."
+            "value": "Каждая зона, созданная ZEUS Agent в вашей приватной базе данных iCloud. **V2** содержит данные текущего движка синхронизации; **V1** содержит устаревшие резервные копии по устройствам из старых сборок. Удаление зоны необратимо и удаляет всё внутри (записи + объекты). Используйте это, чтобы освободить место после завершения миграции."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 在你的 iCloud 私有数据库中创建的所有区域。**V2** 保存当前同步引擎的数据；**V1** 保存旧版本按设备的遗留备份。删除区域是永久操作，会移除其中的所有内容（记录 + 资源）。可在迁移完成后用它来释放空间。"
+            "value": "ZEUS Agent 在你的 iCloud 私有数据库中创建的所有区域。**V2** 保存当前同步引擎的数据；**V1** 保存旧版本按设备的遗留备份。删除区域是永久操作，会移除其中的所有内容（记录 + 资源）。可在迁移完成后用它来释放空间。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 在你的 iCloud 私人資料庫中建立的所有區域。**V2** 保存目前同步引擎的資料；**V1** 保存舊版本按裝置的舊備份。刪除區域是永久操作，會移除其中的所有內容（記錄 + 資源）。可在遷移完成後用它來釋放空間。"
+            "value": "ZEUS Agent 在你的 iCloud 私人資料庫中建立的所有區域。**V2** 保存目前同步引擎的資料；**V1** 保存舊版本按裝置的舊備份。刪除區域是永久操作，會移除其中的所有內容（記錄 + 資源）。可在遷移完成後用它來釋放空間。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "كل منطقة أنشأها Minis في قاعدة بيانات iCloud الخاصة بك. تحتوي **V2** على بيانات محرك المزامنة الحالي؛ وتحتوي **V1** على نسخ احتياطية قديمة لكل جهاز من الإصدارات السابقة. حذف أي منطقة دائم ويزيل كل ما بداخلها (السجلات + الأصول). استخدم ذلك لاستعادة المساحة بعد اكتمال الترحيل."
+            "value": "كل منطقة أنشأها ZEUS Agent في قاعدة بيانات iCloud الخاصة بك. تحتوي **V2** على بيانات محرك المزامنة الحالي؛ وتحتوي **V1** على نسخ احتياطية قديمة لكل جهاز من الإصدارات السابقة. حذف أي منطقة دائم ويزيل كل ما بداخلها (السجلات + الأصول). استخدم ذلك لاستعادة المساحة بعد اكتمال الترحيل."
           }
         }
       }
@@ -31771,7 +31771,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لخطط البرمجة التابعة لجهات خارجية (مثل MiniMax وKimi) أو نقاط نهاية الوكيل المتوافقة، أدخل عنوان API الأساسي ورمز الحامل يدويًا."
           }
         }
       }
@@ -32721,19 +32721,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Friendly name shown to your other Minis devices."
+            "value": "Friendly name shown to your other ZEUS Agent devices."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在你其他 Minis 设备上显示的友好名称。"
+            "value": "在你其他 ZEUS Agent 设备上显示的友好名称。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اسم ودي يظهر لأجهزة Minis الأخرى لديك."
+            "value": "اسم ودي يظهر لأجهزة ZEUS Agent الأخرى لديك."
           }
         }
       }
@@ -33036,55 +33036,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruft den aktuellen Status einer Minis-Sitzung ab, einschließlich ob der Agent noch läuft, die letzte Nachricht und den letzten Tool-Aufruf."
+            "value": "Ruft den aktuellen Status einer ZEUS Agent-Sitzung ab, einschließlich ob der Agent noch läuft, die letzte Nachricht und den letzten Tool-Aufruf."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gets the current status of a Minis session, including whether the agent is still running, the latest message, and last tool call."
+            "value": "Gets the current status of a ZEUS Agent session, including whether the agent is still running, the latest message, and last tool call."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obtient l'état actuel d'une session Minis, y compris si l'agent est encore en cours d'exécution, le dernier message et le dernier appel d'outil."
+            "value": "Obtient l'état actuel d'une session ZEUS Agent, y compris si l'agent est encore en cours d'exécution, le dernier message et le dernier appel d'outil."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis セッションの現在の状態を取得します。エージェントがまだ実行中か、最新のメッセージ、最後のツール呼び出しを含みます。"
+            "value": "ZEUS Agent セッションの現在の状態を取得します。エージェントがまだ実行中か、最新のメッセージ、最後のツール呼び出しを含みます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 세션의 현재 상태를 가져옵니다. 에이전트 실행 여부, 최신 메시지, 마지막 도구 호출 포함."
+            "value": "ZEUS Agent 세션의 현재 상태를 가져옵니다. 에이전트 실행 여부, 최신 메시지, 마지막 도구 호출 포함."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Получает текущий статус сессии Minis, включая то, выполняется ли ещё Agent, последнее сообщение и последний вызов инструмента."
+            "value": "Получает текущий статус сессии ZEUS Agent, включая то, выполняется ли ещё Agent, последнее сообщение и последний вызов инструмента."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "获取 Minis 会话的当前状态，包括代理是否仍在运行、最新消息和最后的工具调用。"
+            "value": "获取 ZEUS Agent 会话的当前状态，包括代理是否仍在运行、最新消息和最后的工具调用。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "獲取 Minis 會話的當前狀態，包括代理是否仍在運行、最新消息和最後的工具調用。"
+            "value": "獲取 ZEUS Agent 會話的當前狀態，包括代理是否仍在運行、最新消息和最後的工具調用。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يجلب الحالة الحالية لجلسة Minis، بما في ذلك ما إذا كان الوكيل لا يزال يعمل، وآخر رسالة، وآخر استدعاء أداة."
+            "value": "يجلب الحالة الحالية لجلسة ZEUS Agent، بما في ذلك ما إذا كان الوكيل لا يزال يعمل، وآخر رسالة، وآخر استدعاء أداة."
           }
         }
       }
@@ -33258,7 +33258,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "github.com/user/repo/blob/main/SKILL.md"
           }
         }
       }
@@ -33462,7 +33462,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "نماذج GPT وسلسلة o (openai.com)"
           }
         }
       }
@@ -34997,55 +34997,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wie lange auf das erste Initialisieren dieses Servers gewartet wird. Für langsam startende Server (z. B. uvx) erhöhen. Leer lassen für den Standard (60 s). Minis-Einstellung, nicht Teil des MCP-Protokolls."
+            "value": "Wie lange auf das erste Initialisieren dieses Servers gewartet wird. Für langsam startende Server (z. B. uvx) erhöhen. Leer lassen für den Standard (60 s). ZEUS Agent-Einstellung, nicht Teil des MCP-Protokolls."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "How long to wait for this server's first initialize. Raise it for slow-starting servers (e.g. uvx). Leave blank for the default (60s). Minis setting, not part of the MCP protocol."
+            "value": "How long to wait for this server's first initialize. Raise it for slow-starting servers (e.g. uvx). Leave blank for the default (60s). ZEUS Agent setting, not part of the MCP protocol."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durée d'attente de la première initialisation de ce serveur. Augmentez-la pour les serveurs lents à démarrer (p. ex. uvx). Laissez vide pour la valeur par défaut (60 s). Réglage Minis, ne fait pas partie du protocole MCP."
+            "value": "Durée d'attente de la première initialisation de ce serveur. Augmentez-la pour les serveurs lents à démarrer (p. ex. uvx). Laissez vide pour la valeur par défaut (60 s). Réglage ZEUS Agent, ne fait pas partie du protocole MCP."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "このサーバーの初回初期化を待つ時間。起動の遅いサーバー（例: uvx）では長くしてください。空欄でデフォルト（60秒）。Minis の設定であり、MCP プロトコルの一部ではありません。"
+            "value": "このサーバーの初回初期化を待つ時間。起動の遅いサーバー（例: uvx）では長くしてください。空欄でデフォルト（60秒）。ZEUS Agent の設定であり、MCP プロトコルの一部ではありません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 서버의 첫 초기화를 기다리는 시간입니다. 시작이 느린 서버(예: uvx)는 값을 늘리세요. 비워 두면 기본값(60초). Minis 설정이며 MCP 프로토콜의 일부가 아닙니다."
+            "value": "이 서버의 첫 초기화를 기다리는 시간입니다. 시작이 느린 서버(예: uvx)는 값을 늘리세요. 비워 두면 기본값(60초). ZEUS Agent 설정이며 MCP 프로토콜의 일부가 아닙니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сколько ждать первой инициализации этого сервера. Увеличьте для медленно запускающихся серверов (например, uvx). Оставьте пустым для значения по умолчанию (60 с). Настройка Minis, не часть протокола MCP."
+            "value": "Сколько ждать первой инициализации этого сервера. Увеличьте для медленно запускающихся серверов (например, uvx). Оставьте пустым для значения по умолчанию (60 с). Настройка ZEUS Agent, не часть протокола MCP."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "等待该服务器首次 initialize 的时长。启动较慢的服务器（如 uvx）可调大。留空则用默认值（60 秒）。这是 Minis 配置，并非 MCP 协议的一部分。"
+            "value": "等待该服务器首次 initialize 的时长。启动较慢的服务器（如 uvx）可调大。留空则用默认值（60 秒）。这是 ZEUS Agent 配置，并非 MCP 协议的一部分。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "等待此伺服器首次 initialize 的時間。啟動較慢的伺服器（如 uvx）可調大。留空則用預設值（60 秒）。這是 Minis 設定，並非 MCP 協定的一部分。"
+            "value": "等待此伺服器首次 initialize 的時間。啟動較慢的伺服器（如 uvx）可調大。留空則用預設值（60 秒）。這是 ZEUS Agent 設定，並非 MCP 協定的一部分。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مدة انتظار التهيئة الأولى لهذا الخادم. زدها للخوادم البطيئة عند البدء (مثل uvx). اتركها فارغة للقيمة الافتراضية (60 ثانية). هذا إعداد لـ ZEUS Agent وليس جزءًا من بروتوكول MCP."
           }
         }
       }
@@ -36529,7 +36529,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "صور أو فيديوهات أو ملفات لإرفاقها بالمطالبة. يقبل مخرجات إجراءات «الاختصارات» السابقة (مثل الصور أو المستندات المُرشّحة)."
           }
         }
       }
@@ -36587,7 +36587,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "صور أو فيديوهات أو ملفات لإرفاقها بالمهمة. يقبل مخرجات إجراءات «الاختصارات» السابقة (مثل الصور أو المستندات المُرشّحة)."
           }
         }
       }
@@ -36645,7 +36645,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "صور أو فيديوهات أو ملفات لاستبدال المرفقات الحالية. يقبل مخرجات إجراءات «الاختصارات» السابقة. إن تُرك فارغًا، تُحفظ المرفقات الأصلية."
           }
         }
       }
@@ -39423,7 +39423,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "الفرصة الأخيرة. يؤدي حذف هذه المنطقة نهائيًا إلى إزالة كل سجل وأصل تحتفظ به Apple لها. لا يمكن الاسترداد، ولا تستطيع Apple نفسها استعادة هذه البيانات."
           }
         }
       }
@@ -40348,7 +40348,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يسمح للوكيل بمتابعة العمل في الخلفية ويحافظ على تحديث «النشاط المباشر» للمهمة فورًا. يستخدم موقعًا تقريبيًا منخفض الدقة كنبضةٍ للخلفية فقط، ولا يتتبع موقعك الدقيق أو يخزّنه."
           }
         }
       }
@@ -40901,55 +40901,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Listet alle Minis-Chatsitzungen mit Titeln und IDs auf."
+            "value": "Listet alle ZEUS Agent-Chatsitzungen mit Titeln und IDs auf."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists all Minis chat sessions with their titles and IDs."
+            "value": "Lists all ZEUS Agent chat sessions with their titles and IDs."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste toutes les sessions de chat Minis avec leurs titres et identifiants."
+            "value": "Liste toutes les sessions de chat ZEUS Agent avec leurs titres et identifiants."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "すべての Minis チャットセッションとそのタイトル・IDを一覧表示します。"
+            "value": "すべての ZEUS Agent チャットセッションとそのタイトル・IDを一覧表示します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "모든 Minis 채팅 세션과 제목 및 ID를 나열합니다."
+            "value": "모든 ZEUS Agent 채팅 세션과 제목 및 ID를 나열합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перечисляет все сессии чата Minis с их названиями и ID."
+            "value": "Перечисляет все сессии чата ZEUS Agent с их названиями и ID."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "列出所有 Minis 聊天会话及其标题和 ID。"
+            "value": "列出所有 ZEUS Agent 聊天会话及其标题和 ID。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "列出所有 Minis 聊天會話及其標題和 ID。"
+            "value": "列出所有 ZEUS Agent 聊天會話及其標題和 ID。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يعرض كل جلسات محادثة Minis بعناوينها ومعرّفاتها."
+            "value": "يعرض كل جلسات محادثة ZEUS Agent بعناوينها ومعرّفاتها."
           }
         }
       }
@@ -41472,7 +41472,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُحمَّل في مطالبة النظام عند بداية كل دور للوكيل."
           }
         }
       }
@@ -41762,7 +41762,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لا تُرفع المحادثات والملفات المحلية المنشأة قبل هذا الإصدار إلى iCloud تلقائيًا. اضغط أعلاه لرفعها؛ لا يلزم ذلك إلا مرة واحدة لكل جهاز. تُتخطى السجلات المرفوعة سابقًا، لذا يمكن تشغيله مجددًا بأمان."
           }
         }
       }
@@ -44244,55 +44244,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nachricht an Minis"
+            "value": "Nachricht an ZEUS Agent"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message Minis"
+            "value": "Message ZEUS Agent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message à Minis"
+            "value": "Message à ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis にメッセージ"
+            "value": "ZEUS Agent にメッセージ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis에게 메시지 보내기"
+            "value": "ZEUS Agent에게 메시지 보내기"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Написать Minis"
+            "value": "Написать ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "向 Minis 发消息"
+            "value": "向 ZEUS Agent 发消息"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "向 Minis 發消息"
+            "value": "向 ZEUS Agent 發消息"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مراسلة Minis"
+            "value": "مراسلة ZEUS Agent"
           }
         }
       }
@@ -44661,49 +44661,49 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis"
+            "value": "ZEUS Agent"
           }
         },
         "ar": {
@@ -44720,55 +44720,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis kann Ihre Transkript-Korrekturen (Original → korrigiert) und angenommene KI-Korrekturen in einer lokalen Datenbank auf dem Gerät speichern, um künftige Sprachkorrekturen zu verbessern. Es wird nichts hochgeladen. Sie können dies jederzeit unter Einstellungen → Berechtigungen ändern oder die Daten löschen."
+            "value": "ZEUS Agent kann Ihre Transkript-Korrekturen (Original → korrigiert) und angenommene KI-Korrekturen in einer lokalen Datenbank auf dem Gerät speichern, um künftige Sprachkorrekturen zu verbessern. Es wird nichts hochgeladen. Sie können dies jederzeit unter Einstellungen → Berechtigungen ändern oder die Daten löschen."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis can store your transcript fixes (original → corrected pairs) and accepted AI corrections in a local on-device database to make future voice corrections smarter. Nothing is uploaded. You can change this or clear the data anytime in Settings → Permissions."
+            "value": "ZEUS Agent can store your transcript fixes (original → corrected pairs) and accepted AI corrections in a local on-device database to make future voice corrections smarter. Nothing is uploaded. You can change this or clear the data anytime in Settings → Permissions."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis peut enregistrer vos corrections de transcription (paires original → corrigé) et les corrections IA acceptées dans une base de données locale sur l'appareil afin d'améliorer les futures corrections vocales. Rien n'est envoyé en ligne. Vous pouvez modifier ce réglage ou effacer les données à tout moment dans Réglages → Autorisations."
+            "value": "ZEUS Agent peut enregistrer vos corrections de transcription (paires original → corrigé) et les corrections IA acceptées dans une base de données locale sur l'appareil afin d'améliorer les futures corrections vocales. Rien n'est envoyé en ligne. Vous pouvez modifier ce réglage ou effacer les données à tout moment dans Réglages → Autorisations."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis は文字起こしの修正内容(修正前→修正後のペア)と採用された AI 修正を端末内のローカルデータベースに保存し、今後の音声修正の精度向上に役立てることができます。データはアップロードされません。設定 → 権限からいつでも変更・消去できます。"
+            "value": "ZEUS Agent は文字起こしの修正内容(修正前→修正後のペア)と採用された AI 修正を端末内のローカルデータベースに保存し、今後の音声修正の精度向上に役立てることができます。データはアップロードされません。設定 → 権限からいつでも変更・消去できます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis는 음성 인식 수정 내용(원본 → 수정 쌍)과 채택된 AI 교정을 기기 내 로컬 데이터베이스에 저장하여 향후 음성 교정을 더 똑똑하게 만들 수 있습니다. 어떤 데이터도 업로드되지 않습니다. 설정 → 권한에서 언제든지 변경하거나 데이터를 지울 수 있습니다."
+            "value": "ZEUS Agent는 음성 인식 수정 내용(원본 → 수정 쌍)과 채택된 AI 교정을 기기 내 로컬 데이터베이스에 저장하여 향후 음성 교정을 더 똑똑하게 만들 수 있습니다. 어떤 데이터도 업로드되지 않습니다. 설정 → 권한에서 언제든지 변경하거나 데이터를 지울 수 있습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis может сохранять ваши правки транскрипции (пары «оригинал → исправлено») и принятые ИИ-коррекции в локальной базе данных на устройстве, чтобы улучшать будущие голосовые коррекции. Ничего не загружается в сеть. Изменить настройку или удалить данные можно в любой момент в «Настройки → Разрешения»."
+            "value": "ZEUS Agent может сохранять ваши правки транскрипции (пары «оригинал → исправлено») и принятые ИИ-коррекции в локальной базе данных на устройстве, чтобы улучшать будущие голосовые коррекции. Ничего не загружается в сеть. Изменить настройку или удалить данные можно в любой момент в «Настройки → Разрешения»."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 可以将你对语音转录的修改(原文 → 修正对)以及被采纳的 AI 纠错保存到设备本地数据库,用于让后续语音纠错更聪明。数据不会上传。你可以随时在 设置 → 权限 中更改或清除这些数据。"
+            "value": "ZEUS Agent 可以将你对语音转录的修改(原文 → 修正对)以及被采纳的 AI 纠错保存到设备本地数据库,用于让后续语音纠错更聪明。数据不会上传。你可以随时在 设置 → 权限 中更改或清除这些数据。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 可以將你對語音轉錄的修改(原文 → 修正對)以及被採納的 AI 糾錯儲存到裝置本機資料庫,用於讓後續語音糾錯更聰明。資料不會上傳。你可以隨時在 設定 → 權限 中更改或清除這些資料。"
+            "value": "ZEUS Agent 可以將你對語音轉錄的修改(原文 → 修正對)以及被採納的 AI 糾錯儲存到裝置本機資料庫,用於讓後續語音糾錯更聰明。資料不會上傳。你可以隨時在 設定 → 權限 中更改或清除這些資料。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يمكن لـ ZEUS Agent حفظ تصحيحات النصوص المنطوقة (الأصل ← المصحح) وتصحيحات الذكاء الاصطناعي المقبولة في قاعدة بيانات محلية على الجهاز لتحسين التصحيحات الصوتية لاحقًا. لا يُرفع شيء. يمكنك تغيير ذلك أو مسح البيانات في أي وقت من الإعدادات ← الأذونات."
           }
         }
       }
@@ -44778,55 +44778,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis kann die Seite nicht öffnen, da keine Verbindung zum Server hergestellt werden kann."
+            "value": "ZEUS Agent kann die Seite nicht öffnen, da keine Verbindung zum Server hergestellt werden kann."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis can’t open the page because it can’t connect to the server."
+            "value": "ZEUS Agent can’t open the page because it can’t connect to the server."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ne peut pas ouvrir la page car il ne parvient pas à se connecter au serveur."
+            "value": "ZEUS Agent ne peut pas ouvrir la page car il ne parvient pas à se connecter au serveur."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "サーバーに接続できないため、Minis はページを開けません。"
+            "value": "サーバーに接続できないため、ZEUS Agent はページを開けません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "서버에 연결할 수 없어 Minis가 페이지를 열 수 없습니다."
+            "value": "서버에 연결할 수 없어 ZEUS Agent가 페이지를 열 수 없습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis не может открыть страницу, так как не удаётся подключиться к серверу."
+            "value": "ZEUS Agent не может открыть страницу, так как не удаётся подключиться к серверу."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 无法打开该页面，因为无法连接到服务器。"
+            "value": "ZEUS Agent 无法打开该页面，因为无法连接到服务器。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 無法開啟該頁面，因為無法連線到伺服器。"
+            "value": "ZEUS Agent 無法開啟該頁面，因為無法連線到伺服器。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا يستطيع Minis فتح الصفحة لأنه لا يمكنه الاتصال بالخادم."
+            "value": "لا يستطيع ZEUS Agent فتح الصفحة لأنه لا يمكنه الاتصال بالخادم."
           }
         }
       }
@@ -44836,55 +44836,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis kann die Seite nicht öffnen, da der Server „%@“ nicht gefunden werden kann."
+            "value": "ZEUS Agent kann die Seite nicht öffnen, da der Server „%@“ nicht gefunden werden kann."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis can’t open the page because it can’t find the server “%@”."
+            "value": "ZEUS Agent can’t open the page because it can’t find the server “%@”."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ne peut pas ouvrir la page car il ne trouve pas le serveur « %@ »."
+            "value": "ZEUS Agent ne peut pas ouvrir la page car il ne trouve pas le serveur « %@ »."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "サーバー「%@」が見つからないため、Minis はページを開けません。"
+            "value": "サーバー「%@」が見つからないため、ZEUS Agent はページを開けません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "서버 “%@”을(를) 찾을 수 없어 Minis가 페이지를 열 수 없습니다."
+            "value": "서버 “%@”을(를) 찾을 수 없어 ZEUS Agent가 페이지를 열 수 없습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis не может открыть страницу, так как не удаётся найти сервер «%@»."
+            "value": "ZEUS Agent не может открыть страницу, так как не удаётся найти сервер «%@»."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 无法打开该页面，因为找不到服务器“%@”。"
+            "value": "ZEUS Agent 无法打开该页面，因为找不到服务器“%@”。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 無法開啟該頁面，因為找不到伺服器「%@」。"
+            "value": "ZEUS Agent 無法開啟該頁面，因為找不到伺服器「%@」。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا يستطيع Minis فتح الصفحة لأنه لا يمكنه العثور على الخادم “%@”."
+            "value": "لا يستطيع ZEUS Agent فتح الصفحة لأنه لا يمكنه العثور على الخادم “%@”."
           }
         }
       }
@@ -44894,55 +44894,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis kann die Seite nicht öffnen, da der Server nicht gefunden werden kann."
+            "value": "ZEUS Agent kann die Seite nicht öffnen, da der Server nicht gefunden werden kann."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis can’t open the page because it can’t find the server."
+            "value": "ZEUS Agent can’t open the page because it can’t find the server."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ne peut pas ouvrir la page car il ne trouve pas le serveur."
+            "value": "ZEUS Agent ne peut pas ouvrir la page car il ne trouve pas le serveur."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "サーバーが見つからないため、Minis はページを開けません。"
+            "value": "サーバーが見つからないため、ZEUS Agent はページを開けません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "서버를 찾을 수 없어 Minis가 페이지를 열 수 없습니다."
+            "value": "서버를 찾을 수 없어 ZEUS Agent가 페이지를 열 수 없습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis не может открыть страницу, так как не удаётся найти сервер."
+            "value": "ZEUS Agent не может открыть страницу, так как не удаётся найти сервер."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 无法打开该页面，因为找不到服务器。"
+            "value": "ZEUS Agent 无法打开该页面，因为找不到服务器。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 無法開啟該頁面，因為找不到伺服器。"
+            "value": "ZEUS Agent 無法開啟該頁面，因為找不到伺服器。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا يستطيع Minis فتح الصفحة لأنه لا يمكنه العثور على الخادم."
+            "value": "لا يستطيع ZEUS Agent فتح الصفحة لأنه لا يمكنه العثور على الخادم."
           }
         }
       }
@@ -44952,55 +44952,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis kann die Identität des Servers „%@“ nicht überprüfen."
+            "value": "ZEUS Agent kann die Identität des Servers „%@“ nicht überprüfen."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis can’t verify the identity of the server “%@”."
+            "value": "ZEUS Agent can’t verify the identity of the server “%@”."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ne peut pas vérifier l’identité du serveur « %@ »."
+            "value": "ZEUS Agent ne peut pas vérifier l’identité du serveur « %@ »."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はサーバー「%@」の識別情報を確認できません。"
+            "value": "ZEUS Agent はサーバー「%@」の識別情報を確認できません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 서버 “%@”의 신원을 확인할 수 없습니다."
+            "value": "ZEUS Agent가 서버 “%@”의 신원을 확인할 수 없습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis не может проверить подлинность сервера «%@»."
+            "value": "ZEUS Agent не может проверить подлинность сервера «%@»."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 无法验证服务器“%@”的身份。"
+            "value": "ZEUS Agent 无法验证服务器“%@”的身份。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 無法驗證伺服器「%@」的身分。"
+            "value": "ZEUS Agent 無法驗證伺服器「%@」的身分。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا يستطيع Minis التحقق من هوية الخادم “%@”."
+            "value": "لا يستطيع ZEUS Agent التحقق من هوية الخادم “%@”."
           }
         }
       }
@@ -45010,55 +45010,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis kann die Identität des Servers nicht überprüfen."
+            "value": "ZEUS Agent kann die Identität des Servers nicht überprüfen."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis can’t verify the identity of the server."
+            "value": "ZEUS Agent can’t verify the identity of the server."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ne peut pas vérifier l’identité du serveur."
+            "value": "ZEUS Agent ne peut pas vérifier l’identité du serveur."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はサーバーの識別情報を確認できません。"
+            "value": "ZEUS Agent はサーバーの識別情報を確認できません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 서버의 신원을 확인할 수 없습니다."
+            "value": "ZEUS Agent가 서버의 신원을 확인할 수 없습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis не может проверить подлинность сервера."
+            "value": "ZEUS Agent не может проверить подлинность сервера."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 无法验证服务器的身份。"
+            "value": "ZEUS Agent 无法验证服务器的身份。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 無法驗證伺服器的身分。"
+            "value": "ZEUS Agent 無法驗證伺服器的身分。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا يستطيع Minis التحقق من هوية الخادم."
+            "value": "لا يستطيع ZEUS Agent التحقق من هوية الخادم."
           }
         }
       }
@@ -45068,55 +45068,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Computer"
+            "value": "ZEUS Agent Computer"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Computer"
+            "value": "ZEUS Agent Computer"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Computer"
+            "value": "ZEUS Agent Computer"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis コンピュータ"
+            "value": "ZEUS Agent コンピュータ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 컴퓨터"
+            "value": "ZEUS Agent 컴퓨터"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Computer"
+            "value": "ZEUS Agent Computer"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 电脑"
+            "value": "ZEUS Agent 电脑"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 電腦"
+            "value": "ZEUS Agent 電腦"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حاسوب Minis"
+            "value": "حاسوب ZEUS Agent"
           }
         }
       }
@@ -45126,55 +45126,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis betreibt keinen Server und erhebt, speichert oder verarbeitet keine Ihrer persönlichen Daten. Alle Daten verbleiben auf Ihrem Gerät."
+            "value": "ZEUS Agent betreibt keinen Server und erhebt, speichert oder verarbeitet keine Ihrer persönlichen Daten. Alle Daten verbleiben auf Ihrem Gerät."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis does not operate any server and does not collect, store, or process any of your personal data. All data stays on your device."
+            "value": "ZEUS Agent does not operate any server and does not collect, store, or process any of your personal data. All data stays on your device."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis n'exploite aucun serveur et ne collecte, stocke ou traite aucune de vos données personnelles. Toutes les données restent sur votre appareil."
+            "value": "ZEUS Agent n'exploite aucun serveur et ne collecte, stocke ou traite aucune de vos données personnelles. Toutes les données restent sur votre appareil."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はサーバーを運営しておらず、個人データの収集、保存、処理を一切行いません。すべてのデータはお使いのデバイスに保存されます。"
+            "value": "ZEUS Agent はサーバーを運営しておらず、個人データの収集、保存、処理を一切行いません。すべてのデータはお使いのデバイスに保存されます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis는 서버를 운영하지 않으며 개인 데이터를 수집, 저장 또는 처리하지 않습니다. 모든 데이터는 기기에 보관됩니다."
+            "value": "ZEUS Agent는 서버를 운영하지 않으며 개인 데이터를 수집, 저장 또는 처리하지 않습니다. 모든 데이터는 기기에 보관됩니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis не использует серверы и не собирает, не хранит и не обрабатывает ваши личные данные. Все данные остаются на вашем устройстве."
+            "value": "ZEUS Agent не использует серверы и не собирает, не хранит и не обрабатывает ваши личные данные. Все данные остаются на вашем устройстве."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 不运营任何服务器，不会收集、存储或处理您的任何个人数据。所有数据都保存在您的设备上。"
+            "value": "ZEUS Agent 不运营任何服务器，不会收集、存储或处理您的任何个人数据。所有数据都保存在您的设备上。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 不運營任何服務器，不會收集、存儲或處理您的任何個人數據。所有數據都保存在您的設備上。"
+            "value": "ZEUS Agent 不運營任何服務器，不會收集、存儲或處理您的任何個人數據。所有數據都保存在您的設備上。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا يشغّل Minis أي خادم ولا يجمع أو يخزن أو يعالج أيًا من بياناتك الشخصية. تبقى جميع البيانات على جهازك."
+            "value": "لا يشغّل ZEUS Agent أي خادم ولا يجمع أو يخزن أو يعالج أيًا من بياناتك الشخصية. تبقى جميع البيانات على جهازك."
           }
         }
       }
@@ -45184,55 +45184,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis-Dateien"
+            "value": "ZEUS Agent-Dateien"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Files"
+            "value": "ZEUS Agent Files"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fichiers Minis"
+            "value": "Fichiers ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ファイル"
+            "value": "ZEUS Agent ファイル"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 파일"
+            "value": "ZEUS Agent 파일"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файлы Minis"
+            "value": "Файлы ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 文件"
+            "value": "ZEUS Agent 文件"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 文件"
+            "value": "ZEUS Agent 文件"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ملفات Minis"
+            "value": "ملفات ZEUS Agent"
           }
         }
       }
@@ -45242,55 +45242,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis durchsucht das Web"
+            "value": "ZEUS Agent durchsucht das Web"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis is browsing"
+            "value": "ZEUS Agent is browsing"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis navigue"
+            "value": "ZEUS Agent navigue"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis がブラウジング中"
+            "value": "ZEUS Agent がブラウジング中"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 탐색 중"
+            "value": "ZEUS Agent가 탐색 중"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis просматривает"
+            "value": "ZEUS Agent просматривает"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 正在浏览"
+            "value": "ZEUS Agent 正在浏览"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 正在瀏覽"
+            "value": "ZEUS Agent 正在瀏覽"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis يتصفح"
+            "value": "ZEUS Agent يتصفح"
           }
         }
       }
@@ -45301,55 +45301,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis basiert auf diesen Open-Source-Projekten. Vielen Dank an alle Mitwirkenden."
+            "value": "ZEUS Agent basiert auf diesen Open-Source-Projekten. Vielen Dank an alle Mitwirkenden."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis is built on the shoulders of these open source projects. Thank you to all contributors."
+            "value": "ZEUS Agent is built on the shoulders of these open source projects. Thank you to all contributors."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis est construit grâce à ces projets open source. Merci à tous les contributeurs."
+            "value": "ZEUS Agent est construit grâce à ces projets open source. Merci à tous les contributeurs."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はこれらのオープンソースプロジェクトを基盤としています。すべての貢献者に感謝します。"
+            "value": "ZEUS Agent はこれらのオープンソースプロジェクトを基盤としています。すべての貢献者に感謝します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis는 이러한 오픈 소스 프로젝트를 기반으로 합니다. 모든 기여자에게 감사드립니다."
+            "value": "ZEUS Agent는 이러한 오픈 소스 프로젝트를 기반으로 합니다. 모든 기여자에게 감사드립니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis построен на основе этих проектов с открытым исходным кодом. Спасибо всем участникам."
+            "value": "ZEUS Agent построен на основе этих проектов с открытым исходным кодом. Спасибо всем участникам."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 构建于这些开源项目之上。感谢所有贡献者。"
+            "value": "ZEUS Agent 构建于这些开源项目之上。感谢所有贡献者。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 構建於這些開源項目之上。感謝所有貢獻者。"
+            "value": "ZEUS Agent 構建於這些開源項目之上。感謝所有貢獻者。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "بُني Minis بفضل هذه المشاريع مفتوحة المصدر. شكرًا لكل المساهمين."
+            "value": "بُني ZEUS Agent بفضل هذه المشاريع مفتوحة المصدر. شكرًا لكل المساهمين."
           }
         }
       }
@@ -45359,55 +45359,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ist gesperrt"
+            "value": "ZEUS Agent ist gesperrt"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis is Locked"
+            "value": "ZEUS Agent is Locked"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis est verrouillé"
+            "value": "ZEUS Agent est verrouillé"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はロックされています"
+            "value": "ZEUS Agent はロックされています"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 잠김"
+            "value": "ZEUS Agent가 잠김"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis заблокирован"
+            "value": "ZEUS Agent заблокирован"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 已锁定"
+            "value": "ZEUS Agent 已锁定"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 已鎖定"
+            "value": "ZEUS Agent 已鎖定"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis مقفل"
+            "value": "ZEUS Agent مقفل"
           }
         }
       }
@@ -45418,55 +45418,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis denkt nach"
+            "value": "ZEUS Agent denkt nach"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis is thinking"
+            "value": "ZEUS Agent is thinking"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis réfléchit"
+            "value": "ZEUS Agent réfléchit"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis が考えています"
+            "value": "ZEUS Agent が考えています"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 생각하는 중"
+            "value": "ZEUS Agent가 생각하는 중"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis думает"
+            "value": "ZEUS Agent думает"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 正在思考"
+            "value": "ZEUS Agent 正在思考"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 正在思考"
+            "value": "ZEUS Agent 正在思考"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis يفكر"
+            "value": "ZEUS Agent يفكر"
           }
         }
       }
@@ -45476,55 +45476,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ist Ihr vollständig lokaler, vollständig privater Agent auf dem Gerät."
+            "value": "ZEUS Agent ist Ihr vollständig lokaler, vollständig privater Agent auf dem Gerät."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis is Your Fully Local, Fully Private On-Device Agent."
+            "value": "ZEUS Agent is Your Fully Local, Fully Private On-Device Agent."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis est votre agent embarqué, entièrement local et entièrement privé."
+            "value": "ZEUS Agent est votre agent embarqué, entièrement local et entièrement privé."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis は、完全にローカルで完全にプライベートなオンデバイスエージェントです。"
+            "value": "ZEUS Agent は、完全にローカルで完全にプライベートなオンデバイスエージェントです。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis는 완전히 로컬이고 완전히 비공개인 온디바이스 에이전트입니다."
+            "value": "ZEUS Agent는 완전히 로컬이고 완전히 비공개인 온디바이스 에이전트입니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis — это полностью локальный, полностью приватный агент на вашем устройстве."
+            "value": "ZEUS Agent — это полностью локальный, полностью приватный агент на вашем устройстве."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 是您完全本地、完全私密的设备端代理。"
+            "value": "ZEUS Agent 是您完全本地、完全私密的设备端代理。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 是您完全本機、完全私密的裝置端代理。"
+            "value": "ZEUS Agent 是您完全本機、完全私密的裝置端代理。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis هو وكيلك المحلي بالكامل والخاص بالكامل على جهازك."
+            "value": "ZEUS Agent هو وكيلك المحلي بالكامل والخاص بالكامل على جهازك."
           }
         }
       }
@@ -45534,55 +45534,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Shell"
+            "value": "ZEUS Agent Shell"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "طرفية Minis"
+            "value": "طرفية ZEUS Agent"
           }
         }
       }
@@ -45592,55 +45592,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis-Fähigkeiten"
+            "value": "ZEUS Agent-Fähigkeiten"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Skills"
+            "value": "ZEUS Agent Skills"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compétences Minis"
+            "value": "Compétences ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis スキル"
+            "value": "ZEUS Agent スキル"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 스킬"
+            "value": "ZEUS Agent 스킬"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Навыки Minis"
+            "value": "Навыки ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 技能"
+            "value": "ZEUS Agent 技能"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 技能"
+            "value": "ZEUS Agent 技能"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مهارات Minis"
+            "value": "مهارات ZEUS Agent"
           }
         }
       }
@@ -45650,55 +45650,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis-Aufgabe abgeschlossen"
+            "value": "ZEUS Agent-Aufgabe abgeschlossen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Task Completed"
+            "value": "ZEUS Agent Task Completed"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tâche Minis terminée"
+            "value": "Tâche ZEUS Agent terminée"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis タスクが完了しました"
+            "value": "ZEUS Agent タスクが完了しました"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 작업 완료됨"
+            "value": "ZEUS Agent 작업 완료됨"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Задача Minis выполнена"
+            "value": "Задача ZEUS Agent выполнена"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 任务已完成"
+            "value": "ZEUS Agent 任务已完成"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 任務已完成"
+            "value": "ZEUS Agent 任務已完成"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اكتملت مهمة Minis"
+            "value": "اكتملت مهمة ZEUS Agent"
           }
         }
       }
@@ -45708,55 +45708,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis-Aufgabe gestartet"
+            "value": "ZEUS Agent-Aufgabe gestartet"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis Task Started"
+            "value": "ZEUS Agent Task Started"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tâche Minis démarrée"
+            "value": "Tâche ZEUS Agent démarrée"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis タスクを開始しました"
+            "value": "ZEUS Agent タスクを開始しました"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 작업 시작됨"
+            "value": "ZEUS Agent 작업 시작됨"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Задача Minis запущена"
+            "value": "Задача ZEUS Agent запущена"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 任务已开始"
+            "value": "ZEUS Agent 任务已开始"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 任務已開始"
+            "value": "ZEUS Agent 任務已開始"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "بدأت مهمة Minis"
+            "value": "بدأت مهمة ZEUS Agent"
           }
         }
       }
@@ -45767,55 +45767,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis erstellt für diese Unterhaltung folgende Ordner"
+            "value": "ZEUS Agent erstellt für diese Unterhaltung folgende Ordner"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis will create folders for this conversation"
+            "value": "ZEUS Agent will create folders for this conversation"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis créera ces dossiers pour cette conversation"
+            "value": "ZEUS Agent créera ces dossiers pour cette conversation"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はこの会話のために次のフォルダを作成します"
+            "value": "ZEUS Agent はこの会話のために次のフォルダを作成します"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 이 대화를 위해 다음 폴더를 생성합니다"
+            "value": "ZEUS Agent가 이 대화를 위해 다음 폴더를 생성합니다"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis создаст папки для этого разговора"
+            "value": "ZEUS Agent создаст папки для этого разговора"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 会为本次会话创建以下目录"
+            "value": "ZEUS Agent 会为本次会话创建以下目录"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 會為本次會話建立以下目錄"
+            "value": "ZEUS Agent 會為本次會話建立以下目錄"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سينشئ Minis مجلدات لهذه المحادثة"
+            "value": "سينشئ ZEUS Agent مجلدات لهذه المحادثة"
           }
         }
       }
@@ -45826,55 +45826,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis nutzt diese Ordner gemeinsam in allen Unterhaltungen"
+            "value": "ZEUS Agent nutzt diese Ordner gemeinsam in allen Unterhaltungen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis will use shared across all conversations"
+            "value": "ZEUS Agent will use shared across all conversations"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis utilisera ces dossiers partagés dans toutes les conversations"
+            "value": "ZEUS Agent utilisera ces dossiers partagés dans toutes les conversations"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis はすべての会話で次のフォルダを共有して使用します"
+            "value": "ZEUS Agent はすべての会話で次のフォルダを共有して使用します"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis가 모든 대화에서 공유하여 사용하는 폴더"
+            "value": "ZEUS Agent가 모든 대화에서 공유하여 사용하는 폴더"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis будет использовать общие для всех разговоров"
+            "value": "ZEUS Agent будет использовать общие для всех разговоров"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 会在所有会话间共享使用以下目录"
+            "value": "ZEUS Agent 会在所有会话间共享使用以下目录"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 會在所有會話間共用以下目錄"
+            "value": "ZEUS Agent 會在所有會話間共用以下目錄"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سيستخدم Minis المجلد المشترك عبر كل المحادثات"
+            "value": "سيستخدم ZEUS Agent المجلد المشترك عبر كل المحادثات"
           }
         }
       }
@@ -45884,55 +45884,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@"
+            "value": "ZEUS Agent: %@"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@"
+            "value": "ZEUS Agent: %@"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis : %@"
+            "value": "ZEUS Agent : %@"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：%@"
+            "value": "ZEUS Agent：%@"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@"
+            "value": "ZEUS Agent: %@"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@"
+            "value": "ZEUS Agent: %@"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：%@"
+            "value": "ZEUS Agent：%@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：%@"
+            "value": "ZEUS Agent：%@"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@"
+            "value": "ZEUS Agent: %@"
           }
         }
       }
@@ -45942,55 +45942,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@ abgeschlossen"
+            "value": "ZEUS Agent: %@ abgeschlossen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@ Done"
+            "value": "ZEUS Agent: %@ Done"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis : %@ terminé"
+            "value": "ZEUS Agent : %@ terminé"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：%@ が完了"
+            "value": "ZEUS Agent：%@ が完了"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@ 완료"
+            "value": "ZEUS Agent: %@ 완료"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: %@ — готово"
+            "value": "ZEUS Agent: %@ — готово"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：%@ 已完成"
+            "value": "ZEUS Agent：%@ 已完成"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：%@ 已完成"
+            "value": "ZEUS Agent：%@ 已完成"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: اكتمل %@"
+            "value": "ZEUS Agent: اكتمل %@"
           }
         }
       }
@@ -46000,55 +46000,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Nachfrage abgeschlossen"
+            "value": "ZEUS Agent: Nachfrage abgeschlossen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Follow-up Done"
+            "value": "ZEUS Agent: Follow-up Done"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis : relance terminée"
+            "value": "ZEUS Agent : relance terminée"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：追加の質問が完了"
+            "value": "ZEUS Agent：追加の質問が完了"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: 후속 질문 완료"
+            "value": "ZEUS Agent: 후속 질문 완료"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: уточнение завершено"
+            "value": "ZEUS Agent: уточнение завершено"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：追问已完成"
+            "value": "ZEUS Agent：追问已完成"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：追問已完成"
+            "value": "ZEUS Agent：追問已完成"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: اكتملت المتابعة"
+            "value": "ZEUS Agent: اكتملت المتابعة"
           }
         }
       }
@@ -46058,55 +46058,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Nachfrage gesendet"
+            "value": "ZEUS Agent: Nachfrage gesendet"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Follow-up Sent"
+            "value": "ZEUS Agent: Follow-up Sent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis : relance envoyée"
+            "value": "ZEUS Agent : relance envoyée"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：追加の質問を送信しました"
+            "value": "ZEUS Agent：追加の質問を送信しました"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: 후속 질문 전송됨"
+            "value": "ZEUS Agent: 후속 질문 전송됨"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: уточнение отправлено"
+            "value": "ZEUS Agent: уточнение отправлено"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：追问已发送"
+            "value": "ZEUS Agent：追问已发送"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：追問已傳送"
+            "value": "ZEUS Agent：追問已傳送"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: أُرسلت المتابعة"
+            "value": "ZEUS Agent: أُرسلت المتابعة"
           }
         }
       }
@@ -46116,55 +46116,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Wiederholung abgeschlossen"
+            "value": "ZEUS Agent: Wiederholung abgeschlossen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Retry Done"
+            "value": "ZEUS Agent: Retry Done"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis : nouvelle tentative terminée"
+            "value": "ZEUS Agent : nouvelle tentative terminée"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：再実行が完了"
+            "value": "ZEUS Agent：再実行が完了"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: 다시 시도 완료"
+            "value": "ZEUS Agent: 다시 시도 완료"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: повтор завершён"
+            "value": "ZEUS Agent: повтор завершён"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：重试已完成"
+            "value": "ZEUS Agent：重试已完成"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：重試已完成"
+            "value": "ZEUS Agent：重試已完成"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: اكتملت إعادة المحاولة"
+            "value": "ZEUS Agent: اكتملت إعادة المحاولة"
           }
         }
       }
@@ -46174,55 +46174,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Wird wiederholt"
+            "value": "ZEUS Agent: Wird wiederholt"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: Retrying"
+            "value": "ZEUS Agent: Retrying"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis : nouvelle tentative"
+            "value": "ZEUS Agent : nouvelle tentative"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：再実行中"
+            "value": "ZEUS Agent：再実行中"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: 다시 시도 중"
+            "value": "ZEUS Agent: 다시 시도 중"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: повтор"
+            "value": "ZEUS Agent: повтор"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：正在重试"
+            "value": "ZEUS Agent：正在重试"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis：正在重試"
+            "value": "ZEUS Agent：正在重試"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis: جارٍ إعادة المحاولة"
+            "value": "ZEUS Agent: جارٍ إعادة المحاولة"
           }
         }
       }
@@ -48154,7 +48154,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "توجيه متعدد المزوّدين (openrouter.ai)"
           }
         }
       }
@@ -50039,55 +50039,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Es werden keine Daten mit Minis oder anderen Parteien außer dem von Ihnen gewählten KI-Anbieter geteilt"
+            "value": "Es werden keine Daten mit ZEUS Agent oder anderen Parteien außer dem von Ihnen gewählten KI-Anbieter geteilt"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No data is shared with Minis or any other party beyond the provider you select"
+            "value": "No data is shared with ZEUS Agent or any other party beyond the provider you select"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune donnée n'est partagée avec Minis ou toute autre partie au-delà du fournisseur AI que vous sélectionnez"
+            "value": "Aucune donnée n'est partagée avec ZEUS Agent ou toute autre partie au-delà du fournisseur AI que vous sélectionnez"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis や選択したAIプロバイダー以外の第三者とデータが共有されることはありません"
+            "value": "ZEUS Agent や選択したAIプロバイダー以外の第三者とデータが共有されることはありません"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "선택한 AI 공급자 외에 Minis나 다른 당사자와 데이터가 공유되지 않습니다"
+            "value": "선택한 AI 공급자 외에 ZEUS Agent나 다른 당사자와 데이터가 공유되지 않습니다"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никакие данные не передаются Minis или другим сторонам, кроме выбранного вами провайдера"
+            "value": "Никакие данные не передаются ZEUS Agent или другим сторонам, кроме выбранного вами провайдера"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "除您选择的 AI 服务商外，数据不会与 Minis 或任何其他方共享"
+            "value": "除您选择的 AI 服务商外，数据不会与 ZEUS Agent 或任何其他方共享"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "除您選擇的 AI 服務商外，數據不會與 Minis 或任何其他方共享"
+            "value": "除您選擇的 AI 服務商外，數據不會與 ZEUS Agent 或任何其他方共享"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا تُشارك أي بيانات مع Minis أو أي جهة أخرى غير المزوّد الذي تختاره"
+            "value": "لا تُشارك أي بيانات مع ZEUS Agent أو أي جهة أخرى غير المزوّد الذي تختاره"
           }
         }
       }
@@ -50805,7 +50805,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keine Minis-Dateien"
+            "value": "Keine ZEUS Agent-Dateien"
           }
         },
         "en": {
@@ -50817,19 +50817,19 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun fichier Minis"
+            "value": "Aucun fichier ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ファイルなし"
+            "value": "ZEUS Agent ファイルなし"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 파일 없음"
+            "value": "ZEUS Agent 파일 없음"
           }
         },
         "ru": {
@@ -50841,19 +50841,19 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无 Minis 文件"
+            "value": "无 ZEUS Agent 文件"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "無 Minis 文件"
+            "value": "無 ZEUS Agent 文件"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا توجد ملفات Minis"
+            "value": "لا توجد ملفات ZEUS Agent"
           }
         }
       }
@@ -53518,55 +53518,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Erledige ich – Minis wird geöffnet."
+            "value": "Erledige ich – ZEUS Agent wird geöffnet."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "On it — opening Minis."
+            "value": "On it — opening ZEUS Agent."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "C’est parti — ouverture de Minis."
+            "value": "C’est parti — ouverture de ZEUS Agent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "了解しました — Minis を開きます。"
+            "value": "了解しました — ZEUS Agent を開きます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "알겠습니다 — Minis를 엽니다."
+            "value": "알겠습니다 — ZEUS Agent를 엽니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выполняю — открываю Minis."
+            "value": "Выполняю — открываю ZEUS Agent."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "好的 — 正在打开 Minis。"
+            "value": "好的 — 正在打开 ZEUS Agent。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "好的 — 正在開啟 Minis。"
+            "value": "好的 — 正在開啟 ZEUS Agent。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تم — جارٍ فتح Minis."
+            "value": "تم — جارٍ فتح ZEUS Agent."
           }
         }
       }
@@ -53625,7 +53625,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لا تُدرج إلا نماذج التحويل من الكلام إلى النص المخصصة، أي التي يكون إدخالها الوحيد صوتًا (مثل Whisper). لا تظهر نماذج الدردشة متعددة الوسائط التي يمكنها استقبال الصوت أيضًا."
           }
         }
       }
@@ -53684,7 +53684,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لا تُدرج إلا نماذج التحويل من النص إلى الكلام المخصصة، أي التي يكون خرجها الوحيد صوتًا (مثل أصوات TTS). لا تظهر نماذج الدردشة متعددة الوسائط."
           }
         }
       }
@@ -53742,7 +53742,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لا يمكن إضافة إلى الشاشة الرئيسية إلا الملفات الموجودة داخل جلسة أو المجلد المشترك أو مجلد مركّب."
           }
         }
       }
@@ -53800,7 +53800,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "انتقل إلى النموذج التالي فقط عند أخطاء مستوى المزوّد، مثل تجاوز الحد أو مفتاح API غير صالح أو رفض المزوّد. تُعاد محاولة أخطاء الشبكة والخادم على النموذج الحالي أولًا."
           }
         }
       }
@@ -54276,7 +54276,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يعمل OpenAI وAnthropic أيضًا مع نقاط نهاية تابعة لجهات خارجية متوافقة؛ عيّن عنوان API أساسيًا مخصصًا بعد اختيار البروتوكول المطابق."
           }
         }
       }
@@ -54299,7 +54299,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "بنية OpenAI Responses / OpenRouter."
           }
         }
       }
@@ -54309,55 +54309,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Öffnet eine Minis-Chatsitzung in der App."
+            "value": "Öffnet eine ZEUS Agent-Chatsitzung in der App."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opens a Minis chat session in the app."
+            "value": "Opens a ZEUS Agent chat session in the app."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvre une session de chat Minis dans l'application."
+            "value": "Ouvre une session de chat ZEUS Agent dans l'application."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アプリで Minis チャットセッションを開きます。"
+            "value": "アプリで ZEUS Agent チャットセッションを開きます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "앱에서 Minis 채팅 세션을 엽니다."
+            "value": "앱에서 ZEUS Agent 채팅 세션을 엽니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открывает сессию чата Minis в приложении."
+            "value": "Открывает сессию чата ZEUS Agent в приложении."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在应用中打开一个 Minis 聊天会话。"
+            "value": "在应用中打开一个 ZEUS Agent 聊天会话。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "在應用中打開一個 Minis 聊天會話。"
+            "value": "在應用中打開一個 ZEUS Agent 聊天會話。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يفتح جلسة محادثة Minis في التطبيق."
+            "value": "يفتح جلسة محادثة ZEUS Agent في التطبيق."
           }
         }
       }
@@ -54367,55 +54367,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Öffnet Minis, sendet deine Eingabe und zeigt die Unterhaltung an. Startet eine neue Sitzung oder setzt eine bestehende fort, wenn du eine Sitzung auswählst."
+            "value": "Öffnet ZEUS Agent, sendet deine Eingabe und zeigt die Unterhaltung an. Startet eine neue Sitzung oder setzt eine bestehende fort, wenn du eine Sitzung auswählst."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opens Minis, sends your prompt, and shows the conversation. Starts a new session, or continues an existing one when you pick a session."
+            "value": "Opens ZEUS Agent, sends your prompt, and shows the conversation. Starts a new session, or continues an existing one when you pick a session."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvre Minis, envoie ton invite et affiche la conversation. Démarre une nouvelle session, ou en poursuit une existante si tu choisis une session."
+            "value": "Ouvre ZEUS Agent, envoie ton invite et affiche la conversation. Démarre une nouvelle session, ou en poursuit une existante si tu choisis une session."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis を開いてプロンプトを送信し、会話を表示します。新しいセッションを開始するか、セッションを選ぶと既存のものを続行します。"
+            "value": "ZEUS Agent を開いてプロンプトを送信し、会話を表示します。新しいセッションを開始するか、セッションを選ぶと既存のものを続行します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis를 열어 프롬프트를 보내고 대화를 표시합니다. 새 세션을 시작하거나, 세션을 선택하면 기존 세션을 이어갑니다."
+            "value": "ZEUS Agent를 열어 프롬프트를 보내고 대화를 표시합니다. 새 세션을 시작하거나, 세션을 선택하면 기존 세션을 이어갑니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открывает Minis, отправляет ваш запрос и показывает диалог. Начинает новую сессию или продолжает существующую, если вы выберете сессию."
+            "value": "Открывает ZEUS Agent, отправляет ваш запрос и показывает диалог. Начинает новую сессию или продолжает существующую, если вы выберете сессию."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开 Minis，发送你的提示词并显示对话。开始新会话，或在你选择某个会话时继续该会话。"
+            "value": "打开 ZEUS Agent，发送你的提示词并显示对话。开始新会话，或在你选择某个会话时继续该会话。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "開啟 Minis，傳送你的提示詞並顯示對話。開始新工作階段，或在你選擇某個工作階段時繼續該工作階段。"
+            "value": "開啟 ZEUS Agent，傳送你的提示詞並顯示對話。開始新工作階段，或在你選擇某個工作階段時繼續該工作階段。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يفتح ZEUS Agent ويرسل مطالبتك ويعرض المحادثة. يبدأ جلسة جديدة أو يتابع جلسة موجودة عند اختيارك لها."
           }
         }
       }
@@ -55322,55 +55322,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Überschreibe den an diesen Endpunkt gesendeten User-Agent-Header. Leer lassen, um den Minis-Standard zu verwenden. Nützlich für Relays, die nur bestimmte Clients akzeptieren (z. B. „claude-cli/1.0“)."
+            "value": "Überschreibe den an diesen Endpunkt gesendeten User-Agent-Header. Leer lassen, um den ZEUS Agent-Standard zu verwenden. Nützlich für Relays, die nur bestimmte Clients akzeptieren (z. B. „claude-cli/1.0“)."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Override the User-Agent header sent to this endpoint. Leave empty to use the Minis default. Useful for relays that only accept specific clients (e.g. \"claude-cli/1.0\")."
+            "value": "Override the User-Agent header sent to this endpoint. Leave empty to use the ZEUS Agent default. Useful for relays that only accept specific clients (e.g. \"claude-cli/1.0\")."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remplace l’en-tête User-Agent envoyé à ce point de terminaison. Laisse vide pour utiliser la valeur par défaut de Minis. Utile pour les relais qui n’acceptent que certains clients (par ex. « claude-cli/1.0 »)."
+            "value": "Remplace l’en-tête User-Agent envoyé à ce point de terminaison. Laisse vide pour utiliser la valeur par défaut de ZEUS Agent. Utile pour les relais qui n’acceptent que certains clients (par ex. « claude-cli/1.0 »)."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "このエンドポイントに送信される User-Agent ヘッダーを上書きします。空欄にすると Minis のデフォルトを使用します。特定のクライアントのみを受け付けるリレー（例：「claude-cli/1.0」）に便利です。"
+            "value": "このエンドポイントに送信される User-Agent ヘッダーを上書きします。空欄にすると ZEUS Agent のデフォルトを使用します。特定のクライアントのみを受け付けるリレー（例：「claude-cli/1.0」）に便利です。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 엔드포인트로 전송되는 User-Agent 헤더를 재정의합니다. 비워 두면 Minis 기본값을 사용합니다. 특정 클라이언트만 허용하는 릴레이(예: \"claude-cli/1.0\")에 유용합니다."
+            "value": "이 엔드포인트로 전송되는 User-Agent 헤더를 재정의합니다. 비워 두면 ZEUS Agent 기본값을 사용합니다. 특정 클라이언트만 허용하는 릴레이(예: \"claude-cli/1.0\")에 유용합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переопределяет заголовок User-Agent, отправляемый на этот эндпойнт. Оставьте пустым, чтобы использовать значение Minis по умолчанию. Полезно для реле, принимающих только определённых клиентов (напр. «claude-cli/1.0»)."
+            "value": "Переопределяет заголовок User-Agent, отправляемый на этот эндпойнт. Оставьте пустым, чтобы использовать значение ZEUS Agent по умолчанию. Полезно для реле, принимающих только определённых клиентов (напр. «claude-cli/1.0»)."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "覆盖发送到此接口的 User-Agent 头。留空则使用 Minis 默认值。适用于仅接受特定客户端的中继（例如“claude-cli/1.0”）。"
+            "value": "覆盖发送到此接口的 User-Agent 头。留空则使用 ZEUS Agent 默认值。适用于仅接受特定客户端的中继（例如“claude-cli/1.0”）。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "覆寫傳送到此端點的 User-Agent 標頭。留空則使用 Minis 預設值。適用於僅接受特定用戶端的中繼（例如「claude-cli/1.0」）。"
+            "value": "覆寫傳送到此端點的 User-Agent 標頭。留空則使用 ZEUS Agent 預設值。適用於僅接受特定用戶端的中繼（例如「claude-cli/1.0」）。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تجاوز ترويسة User-Agent المرسلة إلى نقطة النهاية هذه. اتركها فارغة لاستخدام القيمة الافتراضية لـ ZEUS Agent. يفيد ذلك مع المرحّلات التي تقبل عملاء محددين فقط (مثل \"claude-cli/1.0\")."
           }
         }
       }
@@ -55486,7 +55486,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "ستظهر هنا الصفحات التي تزورها لمدة 7 أيام."
           }
         }
       }
@@ -56129,7 +56129,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "الصق رمز الحامل. ستُحذف المسافات والأسطر الجديدة تلقائيًا."
           }
         }
       }
@@ -56278,7 +56278,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "متوقف مؤقتًا — أعد فتح ZEUS Agent للمتابعة"
           }
         }
       }
@@ -56417,7 +56417,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تُحفظ التغييرات المعلّقة محليًا وتُرفع عند انتهاء الإيقاف المؤقت."
           }
         }
       }
@@ -56645,55 +56645,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alle Minis-Daten dauerhaft aus iCloud löschen. Lokale Daten auf diesem Gerät sind nicht betroffen."
+            "value": "Alle ZEUS Agent-Daten dauerhaft aus iCloud löschen. Lokale Daten auf diesem Gerät sind nicht betroffen."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permanently erase all Minis data from iCloud. Local data on this device is not affected."
+            "value": "Permanently erase all ZEUS Agent data from iCloud. Local data on this device is not affected."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Effacer définitivement toutes les données Minis d'iCloud. Les données locales sur cet appareil ne sont pas affectées."
+            "value": "Effacer définitivement toutes les données ZEUS Agent d'iCloud. Les données locales sur cet appareil ne sont pas affectées."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis のすべてのデータを iCloud から完全に削除します。このデバイスのローカルデータは影響を受けません。"
+            "value": "ZEUS Agent のすべてのデータを iCloud から完全に削除します。このデバイスのローカルデータは影響を受けません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "iCloud의 모든 Minis 데이터를 영구적으로 삭제합니다. 이 기기의 로컬 데이터에는 영향을 미치지 않습니다."
+            "value": "iCloud의 모든 ZEUS Agent 데이터를 영구적으로 삭제합니다. 이 기기의 로컬 데이터에는 영향을 미치지 않습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Безвозвратно удалить все данные Minis из iCloud. Локальные данные на этом устройстве не затрагиваются."
+            "value": "Безвозвратно удалить все данные ZEUS Agent из iCloud. Локальные данные на этом устройстве не затрагиваются."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "永久从 iCloud 中删除所有 Minis 数据。本设备上的本地数据不受影响。"
+            "value": "永久从 iCloud 中删除所有 ZEUS Agent 数据。本设备上的本地数据不受影响。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "永久從 iCloud 中刪除所有 Minis 數據。本設備上的本地數據不受影響。"
+            "value": "永久從 iCloud 中刪除所有 ZEUS Agent 數據。本設備上的本地數據不受影響。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "امسح نهائيًا جميع بيانات ZEUS Agent من iCloud. لا تتأثر البيانات المحلية على هذا الجهاز."
           }
         }
       }
@@ -56867,7 +56867,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تعليمات وتفضيلات دائمة يراها الوكيل في كل جلسة. يمكنك تحريرها هنا أو اطلب من الوكيل تنظيم هذه الذاكرة وتحديثها."
           }
         }
       }
@@ -56926,7 +56926,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "ذاكرة دائمة (GLOBAL.md + السجلات اليومية)"
           }
         }
       }
@@ -57176,7 +57176,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اختر مجموعة تكون نماذجها القادرة على الصوت هي مصدر هذا الاتجاه."
           }
         }
       }
@@ -57204,13 +57204,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "選択したフォルダは /var/minis/mounts/<name> にバインドマウントされます。ファイルブラウザから参照でき、Minis Shell からも /var/minis/shared と同じように読み書きできます。同時に最大 10 個までマウントできます。"
+            "value": "選択したフォルダは /var/minis/mounts/<name> にバインドマウントされます。ファイルブラウザから参照でき、ZEUS Agent Shell からも /var/minis/shared と同じように読み書きできます。同時に最大 10 個までマウントできます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "선택한 폴더는 /var/minis/mounts/<name>에 바인드 마운트됩니다. 파일 브라우저에서 탐색할 수 있고 Minis Shell에서 /var/minis/shared처럼 직접 읽고 쓸 수 있습니다. 동시에 최대 10개의 폴더를 마운트할 수 있습니다."
+            "value": "선택한 폴더는 /var/minis/mounts/<name>에 바인드 마운트됩니다. 파일 브라우저에서 탐색할 수 있고 ZEUS Agent Shell에서 /var/minis/shared처럼 직접 읽고 쓸 수 있습니다. 동시에 최대 10개의 폴더를 마운트할 수 있습니다."
           }
         },
         "ru": {
@@ -57222,19 +57222,19 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "所选文件夹将以 bind 方式挂载到 /var/minis/mounts/<name>。您可以在“浏览文件”中查看，也可以直接在 Minis Shell 中读写，就像 /var/minis/shared 一样。最多可同时挂载 10 个文件夹。"
+            "value": "所选文件夹将以 bind 方式挂载到 /var/minis/mounts/<name>。您可以在“浏览文件”中查看，也可以直接在 ZEUS Agent Shell 中读写，就像 /var/minis/shared 一样。最多可同时挂载 10 个文件夹。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "所選文件夾將以 bind 方式掛載到 /var/minis/mounts/<name>。您可以在“瀏覽文件”中查看，也可以直接在 Minis Shell 中讀寫，就像 /var/minis/shared 一樣。最多可同時掛載 10 個文件夾。"
+            "value": "所選文件夾將以 bind 方式掛載到 /var/minis/mounts/<name>。您可以在“瀏覽文件”中查看，也可以直接在 ZEUS Agent Shell 中讀寫，就像 /var/minis/shared 一樣。最多可同時掛載 10 個文件夾。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تُركّب المجلدات المختارة ربطًا عند ‎/var/minis/mounts/<name>‎. يمكنك استعراضها في «استعراض الملفات» وقراءتها أو الكتابة فيها مباشرةً من صدفة iSH، تمامًا مثل ‎/var/minis/shared‎. يمكن تركيب ما يصل إلى 10 مجلدات في وقت واحد."
           }
         }
       }
@@ -57724,7 +57724,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تبقى الرسائل السابقة للإصدار v2 على هذا الجهاز فقط. يرفع طلب الترحيلها إلى iCloud لكي تتمكن الأجهزة الأخرى من تنزيلها. عند الانتهاء، تُفرَّغ منطقة v1 القديمة لهذا الجهاز."
           }
         }
       }
@@ -58250,7 +58250,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُستخدم الأساسي لمهام الوكيل الرئيسية، ويُستخدم الفرعي للمهام الخفيفة مثل إنشاء العنوان. إذا لم يُعيَّن الفرعي، فإنه يرث الأساسي."
           }
         }
       }
@@ -58309,7 +58309,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُستخدم الأساسي لمهام الوكيل الرئيسية، ويُستخدم الفرعي للمهام الخفيفة مثل إنشاء العنوان. يختار إدخال/إخراج الصوت مجموعة تقود نماذجها القادرة على الصوت التحويل من الكلام إلى النص ومن النص إلى الكلام؛ وإذا لم تُعيَّن مجموعة، يُستخدم صوت النظام المحلي."
           }
         }
       }
@@ -59689,7 +59689,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "Qwen/DashScope: ‏enable_thinking وميزانية رموز، تُرسل في الجذر وضمن extra_body."
           }
         }
       }
@@ -60070,7 +60070,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يعيد تشغيل وكيل الذكاء الاصطناعي من رسالة مستخدم محددة في جلسة. يعرض قائمة برسائل المستخدم لاختيارها ثم يعيد المحاولة من تلك النقطة."
           }
         }
       }
@@ -60685,7 +60685,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "للقراءة فقط من تطبيق «الملفات». يستطيع التطبيق نفسه القراءة والكتابة دائمًا."
           }
         }
       }
@@ -60908,7 +60908,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "reasoning_effort · يُحذف عند الإيقاف"
           }
         }
       }
@@ -62405,7 +62405,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "هل تريد إزالة إدخال الذاكرة هذا من السجل اليومي؟ لا يمكن التراجع عن ذلك."
           }
         }
       }
@@ -62521,7 +62521,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يزيل كل الملفات التي أنشأتها هذه الجلسة. ستُحفظ المحادثة نفسها."
           }
         }
       }
@@ -62666,7 +62666,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "أعد تسميته باسم آخر، أو اضغط لاستخدامه"
           }
         }
       }
@@ -63250,7 +63250,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "فشل الطلب (HTTP 404) — تحقق من عنوان API الأساسي واسم النموذج لدى المزوّد"
           }
         }
       }
@@ -63363,49 +63363,49 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ zum Öffnen von Minis erforderlich."
+            "value": "%@ zum Öffnen von ZEUS Agent erforderlich."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Require %@ to open Minis."
+            "value": "Require %@ to open ZEUS Agent."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exiger %@ pour ouvrir Minis."
+            "value": "Exiger %@ pour ouvrir ZEUS Agent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis を開くのに %@ を要求します。"
+            "value": "ZEUS Agent を開くのに %@ を要求します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis를 열려면 %@가 필요합니다."
+            "value": "ZEUS Agent를 열려면 %@가 필요합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требовать %@ для открытия Minis."
+            "value": "Требовать %@ для открытия ZEUS Agent."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开 Minis 需要 %@。"
+            "value": "打开 ZEUS Agent 需要 %@。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "開啟 Minis 需要 %@。"
+            "value": "開啟 ZEUS Agent 需要 %@。"
           }
         },
         "ar": {
@@ -64488,7 +64488,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "انتهت الاستجابة على نحو غير متوقع (لم يُستلم محتوى)"
           }
         }
       }
@@ -64546,7 +64546,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اقتُطعت الاستجابة (تم بلوغ الحد الأقصى للرموز)"
           }
         }
       }
@@ -64838,7 +64838,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "هل تريد استعادة SOUL.md الافتراضي؟ ستُستبدل شخصيتك الحالية."
           }
         }
       }
@@ -65569,7 +65569,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "أعد محاولة ${session} بدءًا من ${message}"
           }
         }
       }
@@ -65941,7 +65941,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مهارات قابلة لإعادة الاستخدام ومتاحة للوكيل"
           }
         }
       }
@@ -65999,7 +65999,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يمكن التراجع عنه، لكن من المستحسن إلقاء نظرة سريعة."
           }
         }
       }
@@ -66640,7 +66640,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اكتملت إعادة تعيين rootfs. أعد تشغيل التطبيق لإعادة التثبيت."
           }
         }
       }
@@ -66813,7 +66813,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تشغيل ${task} في Minis"
+            "value": "تشغيل ${task} في ZEUS Agent"
           }
         }
       }
@@ -66997,55 +66997,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Führt eine vordefinierte Minis-Aufgabe wie Schlafanalyse, Wettercheck oder Morgenbriefing aus."
+            "value": "Führt eine vordefinierte ZEUS Agent-Aufgabe wie Schlafanalyse, Wettercheck oder Morgenbriefing aus."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs a predefined Minis task like sleep analysis, weather check, or morning briefing."
+            "value": "Runs a predefined ZEUS Agent task like sleep analysis, weather check, or morning briefing."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exécute une tâche Minis prédéfinie comme l'analyse du sommeil, la météo ou le briefing matinal."
+            "value": "Exécute une tâche ZEUS Agent prédéfinie comme l'analyse du sommeil, la météo ou le briefing matinal."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "睡眠分析、天気確認、朝のブリーフィングなど、事前定義された Minis タスクを実行します。"
+            "value": "睡眠分析、天気確認、朝のブリーフィングなど、事前定義された ZEUS Agent タスクを実行します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "수면 분석, 날씨 확인, 아침 브리핑 등 사전 정의된 Minis 작업을 실행합니다."
+            "value": "수면 분석, 날씨 확인, 아침 브리핑 등 사전 정의된 ZEUS Agent 작업을 실행합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запускает предопределённую задачу Minis, например анализ сна, проверку погоды или утреннюю сводку."
+            "value": "Запускает предопределённую задачу ZEUS Agent, например анализ сна, проверку погоды или утреннюю сводку."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "运行预定义的 Minis 任务，如睡眠分析、天气查看或早间简报。"
+            "value": "运行预定义的 ZEUS Agent 任务，如睡眠分析、天气查看或早间简报。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "運行預定義的 Minis 任務，如睡眠分析、天氣查看或早間簡報。"
+            "value": "運行預定義的 ZEUS Agent 任務，如睡眠分析、天氣查看或早間簡報。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يشغّل مهمة Minis محددة مسبقًا مثل تحليل النوم أو فحص الطقس أو موجز الصباح."
+            "value": "يشغّل مهمة ZEUS Agent محددة مسبقًا مثل تحليل النوم أو فحص الطقس أو موجز الصباح."
           }
         }
       }
@@ -67103,7 +67103,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيفتح Safari صفحة المشغّل. اضغط زر المشاركة ← «إضافة إلى الشاشة الرئيسية» لتثبيت الأيقونة."
           }
         }
       }
@@ -68761,7 +68761,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "إرسال ${prompt} إلى Minis"
+            "value": "إرسال ${prompt} إلى ZEUS Agent"
           }
         }
       }
@@ -68956,55 +68956,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sendet einen Folgeprompt an eine bestehende Minis-Sitzung und setzt das Gespräch mit dem KI-Agenten fort."
+            "value": "Sendet einen Folgeprompt an eine bestehende ZEUS Agent-Sitzung und setzt das Gespräch mit dem KI-Agenten fort."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sends a follow-up prompt to an existing Minis session, continuing the conversation with the AI agent."
+            "value": "Sends a follow-up prompt to an existing ZEUS Agent session, continuing the conversation with the AI agent."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoie un prompt de suivi à une session Minis existante, poursuivant la conversation avec l'agent IA."
+            "value": "Envoie un prompt de suivi à une session ZEUS Agent existante, poursuivant la conversation avec l'agent IA."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "既存の Minis セッションにフォローアッププロンプトを送信し、AIエージェントとの会話を続けます。"
+            "value": "既存の ZEUS Agent セッションにフォローアッププロンプトを送信し、AIエージェントとの会話を続けます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기존 Minis 세션에 후속 프롬프트를 보내 AI 에이전트와의 대화를 계속합니다."
+            "value": "기존 ZEUS Agent 세션에 후속 프롬프트를 보내 AI 에이전트와의 대화를 계속합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправляет дополнительный запрос в существующую сессию Minis, продолжая диалог с AI-агентом."
+            "value": "Отправляет дополнительный запрос в существующую сессию ZEUS Agent, продолжая диалог с AI-агентом."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "向现有 Minis 会话发送跟进提示，继续与 AI 代理的对话。"
+            "value": "向现有 ZEUS Agent 会话发送跟进提示，继续与 AI 代理的对话。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "向現有 Minis 會話發送跟進提示，繼續與 AI 代理的對話。"
+            "value": "向現有 ZEUS Agent 會話發送跟進提示，繼續與 AI 代理的對話。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يرسل مطالبة متابعة إلى جلسة ZEUS Agent موجودة، لمواصلة المحادثة مع وكيل الذكاء الاصطناعي."
           }
         }
       }
@@ -69014,55 +69014,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sendet einen Prompt an den Minis-KI-Agenten. Gibt Sitzungsinformationen sofort zurück, während die Aufgabe im Hintergrund läuft."
+            "value": "Sendet einen Prompt an den ZEUS Agent-KI-Agenten. Gibt Sitzungsinformationen sofort zurück, während die Aufgabe im Hintergrund läuft."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sends a prompt to the Minis AI agent. Returns session info immediately while the task runs in the background."
+            "value": "Sends a prompt to the ZEUS Agent AI agent. Returns session info immediately while the task runs in the background."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoie un prompt à l'agent IA Minis. Retourne les informations de session immédiatement pendant que la tâche s'exécute en arrière-plan."
+            "value": "Envoie un prompt à l'agent IA ZEUS Agent. Retourne les informations de session immédiatement pendant que la tâche s'exécute en arrière-plan."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis AI エージェントにプロンプトを送信します。タスクがバックグラウンドで実行される間、セッション情報を即座に返します。"
+            "value": "ZEUS Agent AI エージェントにプロンプトを送信します。タスクがバックグラウンドで実行される間、セッション情報を即座に返します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis AI 에이전트에 프롬프트를 보냅니다. 작업이 백그라운드에서 실행되는 동안 세션 정보를 즉시 반환합니다."
+            "value": "ZEUS Agent AI 에이전트에 프롬프트를 보냅니다. 작업이 백그라운드에서 실행되는 동안 세션 정보를 즉시 반환합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправляет запрос AI-агенту Minis. Сразу возвращает информацию о сессии, пока задача выполняется в фоне."
+            "value": "Отправляет запрос AI-агенту ZEUS Agent. Сразу возвращает информацию о сессии, пока задача выполняется в фоне."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "向 Minis AI 代理发送提示。任务在后台运行时立即返回会话信息。"
+            "value": "向 ZEUS Agent AI 代理发送提示。任务在后台运行时立即返回会话信息。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "向 Minis AI 代理發送提示。任務在後臺運行時立即返回會話信息。"
+            "value": "向 ZEUS Agent AI 代理發送提示。任務在後臺運行時立即返回會話信息。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يرسل مطالبة إلى وكيل ZEUS Agent للذكاء الاصطناعي. يعيد معلومات الجلسة فورًا بينما تعمل المهمة في الخلفية."
           }
         }
       }
@@ -70422,7 +70422,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند إيقافه، تتجاهل الجلسات الجديدة GLOBAL.md والذاكرة اليومية افتراضيًا. تحتفظ الجلسات الموجودة بإعدادها الخاص."
           }
         }
       }
@@ -71414,7 +71414,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اعرض تقدّم مهمة الوكيل على شاشة القفل وفي Dynamic Island. يؤدي إيقاف هذا أيضًا إلى إزالة النشاط المباشر المعروض حاليًا."
           }
         }
       }
@@ -71472,7 +71472,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اعرض تقدّم مهمة الوكيل على شاشة القفل وفي Dynamic Island. يؤدي إيقاف هذا أيضًا إلى إزالة النشاط المباشر المعروض حاليًا. نصيحة: فعّل «تتبّع الموقع» أدناه ليستمر تحديث النشاط المباشر في الخلفية؛ وإلا تتوقف التحديثات بعد نحو 30 ثانية من مغادرة التطبيق."
           }
         }
       }
@@ -71775,7 +71775,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اعرض إشعارات محلية عند بدء مهام الوكيل واكتمالها، بما في ذلك المهام التي تشغّلها «الاختصارات»."
           }
         }
       }
@@ -72437,7 +72437,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سجّل الدخول باشتراك SuperGrok / X Premium+. قد يقيّد xAI وصول API في بعض الخطط؛ إذا ظهر HTTP 403 فانتقل إلى مفتاح API."
           }
         }
       }
@@ -74274,7 +74274,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تنسيق ‎/v1/chat/completions‎ القياسي."
           }
         }
       }
@@ -74332,7 +74332,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تنسيق ‎/v1/chat/completions‎ القياسي، ومتوافق مع معظم الخدمات المتوافقة مع OpenAI."
           }
         }
       }
@@ -74365,7 +74365,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "بنية OpenAI Chat Completions القياسية."
           }
         }
       }
@@ -75687,7 +75687,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "انتقل إلى النموذج التالي عند أي خطأ، بما في ذلك فشل الشبكة أو عدم توفر الخادم، من دون إعادة المحاولة. تُجرَّب كل نماذج المجموعة بالترتيب حتى ينجح أحدها."
           }
         }
       }
@@ -75825,7 +75825,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تُسجّل أحداث المزامنة عند إرسال iCloud للبيانات واستقبالها. يُحتفظ بما يصل إلى 1,000 إدخال."
           }
         }
       }
@@ -76471,7 +76471,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "معلومات النظام التي تسمح بها (التقويم والصحة وجهات الاتصال وغيرها) عند استخدام ميزات الوكيل"
           }
         }
       }
@@ -77055,7 +77055,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "اضغط + لاختيار مجلد من «الملفات» (مثل مخزن Obsidian في iCloud Drive)."
           }
         }
       }
@@ -78156,7 +78156,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "إدخال النص مفعّل دائمًا. اضبط طرائق الإدخال الإضافية التي يدعمها هذا النموذج."
           }
         }
       }
@@ -78214,7 +78214,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "إدخال النص مدعوم دائمًا. عطّل الطرائق التي لا يدعمها النموذج فعليًا لمنع إرسال مرفقات غير مدعومة."
           }
         }
       }
@@ -78935,7 +78935,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "المسار أعلاه هو طريقة iOS لعرض المجلد الذي اخترته. استخدمه لتأكيد التطبيق الذي تنتمي إليه هذه البيانات."
           }
         }
       }
@@ -78993,7 +78993,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لم يصرّح المزوّد بما إذا كان هذا النموذج يدعم التفكير. قد يسبب فرض تفعيله أخطاءً؛ يمكنك تعطيله أو إعادة المحاولة عند الحاجة."
           }
         }
       }
@@ -79051,7 +79051,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يحتوي rootfs على نظام ملفات Alpine Linux. ستؤدي إعادة التعيين إلى حذف كل البيانات واستعادة حالة المصنع."
           }
         }
       }
@@ -79235,55 +79235,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Der an Minis gesendete Kurzbefehl wurde im Hintergrund möglicherweise nicht fertig ausgeführt. Aktiviere „Hintergrund aktiv halten“ in den Einstellungen, damit Automatisierungen zuverlässig abgeschlossen werden können."
+            "value": "Der an ZEUS Agent gesendete Kurzbefehl wurde im Hintergrund möglicherweise nicht fertig ausgeführt. Aktiviere „Hintergrund aktiv halten“ in den Einstellungen, damit Automatisierungen zuverlässig abgeschlossen werden können."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The Shortcut sent to Minis may not have finished running in the background. Turn on Background Keep-Alive in Settings so automations can complete reliably."
+            "value": "The Shortcut sent to ZEUS Agent may not have finished running in the background. Turn on Background Keep-Alive in Settings so automations can complete reliably."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le raccourci envoyé à Minis n’a peut-être pas fini de s’exécuter en arrière-plan. Active « Maintien en arrière-plan » dans Réglages pour que les automatisations puissent se terminer de manière fiable."
+            "value": "Le raccourci envoyé à ZEUS Agent n’a peut-être pas fini de s’exécuter en arrière-plan. Active « Maintien en arrière-plan » dans Réglages pour que les automatisations puissent se terminer de manière fiable."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis に送信されたショートカットがバックグラウンドで完了していない可能性があります。オートメーションを確実に完了させるには、設定で「バックグラウンド動作の維持」をオンにしてください。"
+            "value": "ZEUS Agent に送信されたショートカットがバックグラウンドで完了していない可能性があります。オートメーションを確実に完了させるには、設定で「バックグラウンド動作の維持」をオンにしてください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis로 보낸 단축어가 백그라운드에서 실행을 마치지 못했을 수 있습니다. 자동화가 안정적으로 완료되도록 설정에서 백그라운드 유지를 켜세요."
+            "value": "ZEUS Agent로 보낸 단축어가 백그라운드에서 실행을 마치지 못했을 수 있습니다. 자동화가 안정적으로 완료되도록 설정에서 백그라운드 유지를 켜세요."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрая команда, отправленная в Minis, возможно, не завершила работу в фоне. Включите «Сохранение активности в фоне» в Настройках, чтобы автоматизации надёжно завершались."
+            "value": "Быстрая команда, отправленная в ZEUS Agent, возможно, не завершила работу в фоне. Включите «Сохранение активности в фоне» в Настройках, чтобы автоматизации надёжно завершались."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "发送给 Minis 的快捷指令可能未在后台运行完成。请在“设置”中开启“后台保活”，以便自动化能够可靠地完成。"
+            "value": "发送给 ZEUS Agent 的快捷指令可能未在后台运行完成。请在“设置”中开启“后台保活”，以便自动化能够可靠地完成。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "傳送給 Minis 的捷徑可能未在背景執行完成。請在「設定」中開啟「背景保活」，以便自動化能夠可靠地完成。"
+            "value": "傳送給 ZEUS Agent 的捷徑可能未在背景執行完成。請在「設定」中開啟「背景保活」，以便自動化能夠可靠地完成。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "قد لا يكون الاختصار المرسل إلى ZEUS Agent قد أنهى عمله في الخلفية. فعّل «إبقاء الخلفية نشطة» في الإعدادات لكي تكتمل الأتمتة بثبات."
           }
         }
       }
@@ -79341,7 +79341,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لن يُحذف المجلد المصدر في «الملفات». يمكنك تركيبه مرة أخرى لاحقًا."
           }
         }
       }
@@ -79399,7 +79399,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيُهمل الملخص وتعود الرسائل التي يغطيها نشطةً. قد يدفع ذلك المحادثة خارج نافذة سياق النموذج؛ عند حدوث ذلك اضغط مطولًا رسالة لإعادة الضغط من تلك النقطة."
           }
         }
       }
@@ -79432,7 +79432,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "حقول التفكير التي تضيفها هذه القاعدة إلى الطلب عند مستوى «عالٍ»."
           }
         }
       }
@@ -79490,7 +79490,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُستخدم عنوان URL حرفيًا. أدخل المسار الكامل حتى نقطة النهاية دون تضمينها، مثل ‎\"/chat/completions\"‎."
           }
         }
       }
@@ -79548,7 +79548,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُستخدم عنوان URL حرفيًا. أدخل المسار الكامل حتى نقطة النهاية دون تضمينها."
           }
         }
       }
@@ -79674,55 +79674,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diese Verzeichnisse erscheinen in der iOS-App „Dateien“ unter „Auf meinem iPhone“ → Minis. Tippen Sie auf einen Eintrag, um Details anzuzeigen, zu durchsuchen oder die Sichtbarkeit umzuschalten."
+            "value": "Diese Verzeichnisse erscheinen in der iOS-App „Dateien“ unter „Auf meinem iPhone“ → ZEUS Agent. Tippen Sie auf einen Eintrag, um Details anzuzeigen, zu durchsuchen oder die Sichtbarkeit umzuschalten."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "These directories appear in iOS Files under On My iPhone → Minis. Tap a row to see details, browse, or toggle visibility."
+            "value": "These directories appear in iOS Files under On My iPhone → ZEUS Agent. Tap a row to see details, browse, or toggle visibility."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ces dossiers apparaissent dans l'app Fichiers d'iOS sous Sur mon iPhone → Minis. Touchez une ligne pour voir les détails, parcourir ou activer/désactiver la visibilité."
+            "value": "Ces dossiers apparaissent dans l'app Fichiers d'iOS sous Sur mon iPhone → ZEUS Agent. Touchez une ligne pour voir les détails, parcourir ou activer/désactiver la visibilité."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "これらのディレクトリは iOS の「ファイル」App の「この iPhone 内」→ Minis に表示されます。行をタップすると詳細の確認、ブラウズ、表示/非表示の切り替えができます。"
+            "value": "これらのディレクトリは iOS の「ファイル」App の「この iPhone 内」→ ZEUS Agent に表示されます。行をタップすると詳細の確認、ブラウズ、表示/非表示の切り替えができます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 디렉터리는 iOS 파일 앱의 내 iPhone → Minis에 표시됩니다. 행을 탭하여 세부 정보 보기, 탐색 또는 표시 여부를 전환할 수 있습니다."
+            "value": "이 디렉터리는 iOS 파일 앱의 내 iPhone → ZEUS Agent에 표시됩니다. 행을 탭하여 세부 정보 보기, 탐색 또는 표시 여부를 전환할 수 있습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Эти папки отображаются в «Файлах» iOS в разделе «На моём iPhone» → Minis. Нажмите строку, чтобы посмотреть сведения, просмотреть содержимое или изменить видимость."
+            "value": "Эти папки отображаются в «Файлах» iOS в разделе «На моём iPhone» → ZEUS Agent. Нажмите строку, чтобы посмотреть сведения, просмотреть содержимое или изменить видимость."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "这些目录会显示在 iOS“文件”App 的“我的 iPhone → Minis”下。轻点某一行可查看详情、浏览内容或切换可见性。"
+            "value": "这些目录会显示在 iOS“文件”App 的“我的 iPhone → ZEUS Agent”下。轻点某一行可查看详情、浏览内容或切换可见性。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "這些目錄會顯示在 iOS“文件”App 的“我的 iPhone → Minis”下。輕點某一行可查看詳情、瀏覽內容或切換可見性。"
+            "value": "這些目錄會顯示在 iOS“文件”App 的“我的 iPhone → ZEUS Agent”下。輕點某一行可查看詳情、瀏覽內容或切換可見性。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تظهر هذه الأدلة في تطبيق «الملفات» ضمن «على iPhone الخاص بي» ← ZEUS Agent. اضغط صفًا لعرض التفاصيل أو الاستعراض أو تبديل الظهور."
           }
         }
       }
@@ -79826,7 +79826,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "thinking + reasoning_effort (root siblings)"
           }
         }
       }
@@ -80067,55 +80067,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diese Aktion kann nicht rückgängig gemacht werden. Alle in iCloud gespeicherten Minis-Daten werden sofort gelöscht. Andere Geräte, die mit demselben iCloud-Konto angemeldet sind, verlieren bei der nächsten Synchronisation ihre synchronisierten Kopien.\n\nLokale Daten auf diesem Gerät sind sicher."
+            "value": "Diese Aktion kann nicht rückgängig gemacht werden. Alle in iCloud gespeicherten ZEUS Agent-Daten werden sofort gelöscht. Andere Geräte, die mit demselben iCloud-Konto angemeldet sind, verlieren bei der nächsten Synchronisation ihre synchronisierten Kopien.\n\nLokale Daten auf diesem Gerät sind sicher."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action cannot be undone. All Minis data stored in iCloud will be erased immediately. Other devices signed into the same iCloud account will lose their synced copies on the next sync.\n\nLocal data on this device is safe."
+            "value": "This action cannot be undone. All ZEUS Agent data stored in iCloud will be erased immediately. Other devices signed into the same iCloud account will lose their synced copies on the next sync.\n\nLocal data on this device is safe."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cette action est irréversible. Toutes les données Minis stockées dans iCloud seront effacées immédiatement. Les autres appareils connectés au même compte iCloud perdront leurs copies synchronisées lors de la prochaine synchronisation.\n\nLes données locales sur cet appareil sont en sécurité."
+            "value": "Cette action est irréversible. Toutes les données ZEUS Agent stockées dans iCloud seront effacées immédiatement. Les autres appareils connectés au même compte iCloud perdront leurs copies synchronisées lors de la prochaine synchronisation.\n\nLes données locales sur cet appareil sont en sécurité."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "この操作は取り消せません。iCloud に保存されているすべての Minis データは直ちに削除されます。同じ iCloud アカウントにサインインしている他のデバイスは、次回の同期時に同期されたコピーを失います。\n\nこのデバイスのローカルデータは安全です。"
+            "value": "この操作は取り消せません。iCloud に保存されているすべての ZEUS Agent データは直ちに削除されます。同じ iCloud アカウントにサインインしている他のデバイスは、次回の同期時に同期されたコピーを失います。\n\nこのデバイスのローカルデータは安全です。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 작업은 취소할 수 없습니다. iCloud에 저장된 모든 Minis 데이터가 즉시 삭제됩니다. 동일한 iCloud 계정에 로그인된 다른 기기는 다음 동기화 시 동기화된 복사본을 잃게 됩니다.\n\n이 기기의 로컬 데이터는 안전합니다."
+            "value": "이 작업은 취소할 수 없습니다. iCloud에 저장된 모든 ZEUS Agent 데이터가 즉시 삭제됩니다. 동일한 iCloud 계정에 로그인된 다른 기기는 다음 동기화 시 동기화된 복사본을 잃게 됩니다.\n\n이 기기의 로컬 데이터는 안전합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Это действие нельзя отменить. Все данные Minis, хранящиеся в iCloud, будут немедленно удалены. Другие устройства, выполнившие вход в тот же аккаунт iCloud, потеряют свои синхронизированные копии при следующей синхронизации.\n\nЛокальные данные на этом устройстве в безопасности."
+            "value": "Это действие нельзя отменить. Все данные ZEUS Agent, хранящиеся в iCloud, будут немедленно удалены. Другие устройства, выполнившие вход в тот же аккаунт iCloud, потеряют свои синхронизированные копии при следующей синхронизации.\n\nЛокальные данные на этом устройстве в безопасности."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此操作无法撤销。iCloud 中存储的所有 Minis 数据将立即被删除。登录同一 iCloud 账户的其他设备将在下次同步时失去已同步的副本。\n\n本设备上的本地数据是安全的。"
+            "value": "此操作无法撤销。iCloud 中存储的所有 ZEUS Agent 数据将立即被删除。登录同一 iCloud 账户的其他设备将在下次同步时失去已同步的副本。\n\n本设备上的本地数据是安全的。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "此操作無法撤銷。iCloud 中存儲的所有 Minis 數據將立即被刪除。登錄同一 iCloud 賬戶的其他設備將在下次同步時失去已同步的副本。\n\n本設備上的本地數據是安全的。"
+            "value": "此操作無法撤銷。iCloud 中存儲的所有 ZEUS Agent 數據將立即被刪除。登錄同一 iCloud 賬戶的其他設備將在下次同步時失去已同步的副本。\n\n本設備上的本地數據是安全的。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لا يمكن التراجع عن هذا الإجراء. ستُمسح فورًا كل بيانات ZEUS Agent المخزنة في iCloud. ستفقد الأجهزة الأخرى المسجلة بالحساب نفسه نسخها المتزامنة عند المزامنة التالية.\n\nتظل البيانات المحلية على هذا الجهاز آمنة."
           }
         }
       }
@@ -80231,7 +80231,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يحذف هذا كل سجل وأصل داخل المنطقة. لا يمكن التراجع عنه."
           }
         }
       }
@@ -80289,7 +80289,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "أنشأ هذا الجهاز هذه المنطقة. ستفقد أجهزتك الأخرى التي لم تجلب كل شيء بعد الوصول إلى ما لم تسحبه محليًا."
           }
         }
       }
@@ -80322,55 +80322,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dieser Ordner erscheint in „Dateien“ → „Auf meinem iPhone“ → Minis."
+            "value": "Dieser Ordner erscheint in „Dateien“ → „Auf meinem iPhone“ → ZEUS Agent."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This folder appears in Files → On My iPhone → Minis."
+            "value": "This folder appears in Files → On My iPhone → ZEUS Agent."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce dossier apparaît dans Fichiers → Sur mon iPhone → Minis."
+            "value": "Ce dossier apparaît dans Fichiers → Sur mon iPhone → ZEUS Agent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "このフォルダは「ファイル」→「この iPhone 内」→ Minis に表示されます。"
+            "value": "このフォルダは「ファイル」→「この iPhone 内」→ ZEUS Agent に表示されます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 폴더는 파일 → 내 iPhone → Minis에 표시됩니다."
+            "value": "이 폴더는 파일 → 내 iPhone → ZEUS Agent에 표시됩니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Эта папка отображается в «Файлах» → «На моём iPhone» → Minis."
+            "value": "Эта папка отображается в «Файлах» → «На моём iPhone» → ZEUS Agent."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此文件夹会显示在“文件”→“我的 iPhone”→ Minis 中。"
+            "value": "此文件夹会显示在“文件”→“我的 iPhone”→ ZEUS Agent 中。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "此文件夾會顯示在“文件”→“我的 iPhone”→ Minis 中。"
+            "value": "此文件夾會顯示在“文件”→“我的 iPhone”→ ZEUS Agent 中。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يظهر هذا المجلد في الملفات ← على الـ iPhone الخاص بي ← Minis."
+            "value": "يظهر هذا المجلد في الملفات ← على الـ iPhone الخاص بي ← ZEUS Agent."
           }
         }
       }
@@ -80439,7 +80439,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تصف هذه المجموعة الصور للنماذج التي لا تراها؛ لا تُدرج إلا النماذج التي تقبل إدخال الصور."
           }
         }
       }
@@ -80498,7 +80498,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تقود هذه المجموعة «إدخال الصوت»؛ لا تُدرج إلا النماذج التي تقبل إدخال الصوت."
           }
         }
       }
@@ -80557,7 +80557,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تقود هذه المجموعة «إخراج الصوت»؛ لا تُدرج إلا النماذج القادرة على إخراج الصوت."
           }
         }
       }
@@ -80615,7 +80615,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يبدو ملف JSON هذا إعدادًا مُصدّرًا لمزوّد. هل تريد استيراده كمزوّد جديد أم إضافته إلى الدردشة كمرفق؟"
           }
         }
       }
@@ -80963,7 +80963,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مزوّد هذا النموذج لا يدعم إنشاء الصور عبر الاختبار السريع."
           }
         }
       }
@@ -81080,7 +81080,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُعرض هذا التركيب للقراءة فقط لحمايته من التعديلات غير المقصودة."
           }
         }
       }
@@ -81138,7 +81138,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيُعرض هذا التركيب للقراءة فقط. وهو مفيد للمخازن المرجعية التي لا تريد أن يلمسها الذكاء الاصطناعي."
           }
         }
       }
@@ -81190,7 +81190,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يحذف هذا نهائيًا كل سجلات v1 القديمة من iCloud. لن تبقى النسخة السحابية ولا يمكن التراجع. ستفقد الأجهزة الأخرى التي لم تنه الترحيل بعد الوصول إلى البيانات القديمة التي لم تكن قد سحبتها محليًا.\n\nتابع فقط إذا كان دفع v2 عند 100% وكانت كل أجهزتك قد أنهت الترحيل."
           }
         }
       }
@@ -81243,7 +81243,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يحذف هذا نهائيًا كل سجلات v1 القديمة من منطقة iCloud الخاصة بهذا الجهاز. سترى الأجهزة الأخرى التي لم تنه الترحيل بعد أن جلب v1 التالي فارغًا.\n\nتابع فقط إذا كان دفع v2 عند 100% وكنت تفهم العواقب."
           }
         }
       }
@@ -81276,19 +81276,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider uses an official protocol, so its thinking parameters are maintained by Minis. Custom rules apply to OpenAI-compatible providers on the Chat Completions API."
+            "value": "This provider uses an official protocol, so its thinking parameters are maintained by ZEUS Agent. Custom rules apply to OpenAI-compatible providers on the Chat Completions API."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "该服务商使用官方协议，思考参数由 Minis 内置维护。自定义规则适用于走 Chat Completions 接口的 OpenAI 兼容服务商。"
+            "value": "该服务商使用官方协议，思考参数由 ZEUS Agent 内置维护。自定义规则适用于走 Chat Completions 接口的 OpenAI 兼容服务商。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يستخدم هذا المزوّد بروتوكولًا رسميًا، لذا يحافظ ZEUS Agent على معاملات التفكير الخاصة به. تنطبق القواعد المخصصة على المزوّدين المتوافقين مع OpenAI في واجهة Chat Completions API."
           }
         }
       }
@@ -81338,7 +81338,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "ربما أوقف النظام هذه الأداة مؤقتًا أثناء عملها في الخلفية. فعّل التنفيذ المحسّن في الخلفية لتحسين موثوقية مهام الخلفية."
           }
         }
       }
@@ -81397,7 +81397,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تشارك خدمة الصوت هذه مفتاح API ونقطة النهاية مع مزوّدها. غيّر المزوّد لتعديلهما."
           }
         }
       }
@@ -81514,7 +81514,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سينسخ هذا دليل ‎/root‎ احتياطيًا قبل إعادة التعيين. يمكنك استعادته لاحقًا."
           }
         }
       }
@@ -81572,7 +81572,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سينسخ دليل ‎/root‎ احتياطيًا ثم يعيد تعيين rootfs. يمكنك استعادة النسخة الاحتياطية لاحقًا."
           }
         }
       }
@@ -81630,7 +81630,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيكون هذا اسم المجلد ضمن ‎/var/minis/mounts/‎"
           }
         }
       }
@@ -81688,7 +81688,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيمسح هذا كل التخصيصات، ومنها التفكير المفروض تفعيله، ويستعيد قيم المزوّد الافتراضية."
           }
         }
       }
@@ -81862,7 +81862,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيحذف هذا جميع الرسائل المحلية لهذه الدردشة ويعيد تنزيلها من iCloud. ستُفقد التغييرات المحلية التي لم تُزامن بعد. هل تريد المتابعة؟"
           }
         }
       }
@@ -81920,7 +81920,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيحذف هذا rootfs بالكامل. ستفقد كل البيانات، وسيتعين إعادة تشغيل التطبيق لإعادة التثبيت."
           }
         }
       }
@@ -81978,7 +81978,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيحذف هذا rootfs بالكامل. ستفقد كل البيانات، وسيتعين إعادة تشغيل التطبيق."
           }
         }
       }
@@ -82046,55 +82046,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dadurch werden alle Daten, die Minis in dein iCloud-Konto hochgeladen hat, auf ALLEN deinen Geräten dauerhaft gelöscht:\n\n• Chat-Sitzungen & Nachrichten\n• Sitzungsdateien & Anhänge\n• Skills\n• Anbieter-Konfigurationen\n• Umgebungsvariablen\n\nDie lokalen Daten dieses Geräts werden NICHT gelöscht – nur die Kopie in der Cloud. Nach dem Löschen lädt dieses Gerät seinen lokalen Inhalt in eine neue iCloud-Zone hoch."
+            "value": "Dadurch werden alle Daten, die ZEUS Agent in dein iCloud-Konto hochgeladen hat, auf ALLEN deinen Geräten dauerhaft gelöscht:\n\n• Chat-Sitzungen & Nachrichten\n• Sitzungsdateien & Anhänge\n• Skills\n• Anbieter-Konfigurationen\n• Umgebungsvariablen\n\nDie lokalen Daten dieses Geräts werden NICHT gelöscht – nur die Kopie in der Cloud. Nach dem Löschen lädt dieses Gerät seinen lokalen Inhalt in eine neue iCloud-Zone hoch."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This will permanently delete everything Minis has uploaded to your iCloud account, across ALL of your devices:\n\n• Chat sessions & messages\n• Session files & attachments\n• Skills\n• Provider configurations\n• Environment variables\n\nThis device's local data will NOT be deleted — only the cloud copy. After the wipe, this device will re-upload its local content to a fresh iCloud zone."
+            "value": "This will permanently delete everything ZEUS Agent has uploaded to your iCloud account, across ALL of your devices:\n\n• Chat sessions & messages\n• Session files & attachments\n• Skills\n• Provider configurations\n• Environment variables\n\nThis device's local data will NOT be deleted — only the cloud copy. After the wipe, this device will re-upload its local content to a fresh iCloud zone."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cela supprimera définitivement tout ce que Minis a téléversé vers votre compte iCloud, sur TOUS vos appareils :\n\n• Sessions & messages de chat\n• Fichiers de session & pièces jointes\n• Compétences\n• Configurations de fournisseurs\n• Variables d'environnement\n\nLes données locales de cet appareil ne seront PAS supprimées — seule la copie dans le cloud. Après l'effacement, cet appareil téléversera son contenu local dans une nouvelle zone iCloud."
+            "value": "Cela supprimera définitivement tout ce que ZEUS Agent a téléversé vers votre compte iCloud, sur TOUS vos appareils :\n\n• Sessions & messages de chat\n• Fichiers de session & pièces jointes\n• Compétences\n• Configurations de fournisseurs\n• Variables d'environnement\n\nLes données locales de cet appareil ne seront PAS supprimées — seule la copie dans le cloud. Après l'effacement, cet appareil téléversera son contenu local dans une nouvelle zone iCloud."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "この操作により、Minis が iCloud アカウントにアップロードしたすべてのデータが、すべてのデバイスで永久に削除されます：\n\n• チャットセッションとメッセージ\n• セッションファイルと添付ファイル\n• スキル\n• プロバイダー設定\n• 環境変数\n\nこのデバイスのローカルデータは削除されません。クラウドのコピーのみが削除されます。削除後、このデバイスはローカルのコンテンツを新しい iCloud ゾーンに再アップロードします。"
+            "value": "この操作により、ZEUS Agent が iCloud アカウントにアップロードしたすべてのデータが、すべてのデバイスで永久に削除されます：\n\n• チャットセッションとメッセージ\n• セッションファイルと添付ファイル\n• スキル\n• プロバイダー設定\n• 環境変数\n\nこのデバイスのローカルデータは削除されません。クラウドのコピーのみが削除されます。削除後、このデバイスはローカルのコンテンツを新しい iCloud ゾーンに再アップロードします。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 작업은 Minis가 iCloud 계정에 업로드한 모든 데이터를 모든 기기에서 영구적으로 삭제합니다:\n\n• 채팅 세션 및 메시지\n• 세션 파일 및 첨부파일\n• 스킬\n• 공급자 구성\n• 환경 변수\n\n이 기기의 로컬 데이터는 삭제되지 않으며, 클라우드 복사본만 삭제됩니다. 삭제 후, 이 기기는 로컬 콘텐츠를 새로운 iCloud 영역에 다시 업로드합니다."
+            "value": "이 작업은 ZEUS Agent가 iCloud 계정에 업로드한 모든 데이터를 모든 기기에서 영구적으로 삭제합니다:\n\n• 채팅 세션 및 메시지\n• 세션 파일 및 첨부파일\n• 스킬\n• 공급자 구성\n• 환경 변수\n\n이 기기의 로컬 데이터는 삭제되지 않으며, 클라우드 복사본만 삭제됩니다. 삭제 후, 이 기기는 로컬 콘텐츠를 새로운 iCloud 영역에 다시 업로드합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Это безвозвратно удалит всё, что Minis загрузил в ваш аккаунт iCloud, на ВСЕХ ваших устройствах:\n\n• Сессии чатов и сообщения\n• Файлы и вложения сессий\n• Навыки\n• Конфигурации провайдеров\n• Переменные окружения\n\nЛокальные данные на этом устройстве НЕ будут удалены — только облачная копия. После очистки это устройство заново загрузит своё локальное содержимое в новую зону iCloud."
+            "value": "Это безвозвратно удалит всё, что ZEUS Agent загрузил в ваш аккаунт iCloud, на ВСЕХ ваших устройствах:\n\n• Сессии чатов и сообщения\n• Файлы и вложения сессий\n• Навыки\n• Конфигурации провайдеров\n• Переменные окружения\n\nЛокальные данные на этом устройстве НЕ будут удалены — только облачная копия. После очистки это устройство заново загрузит своё локальное содержимое в новую зону iCloud."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此操作将永久删除 Minis 上传到您 iCloud 账户中的所有内容，跨您所有的设备：\n\n• 聊天会话和消息\n• 会话文件和附件\n• 技能\n• 服务商配置\n• 环境变量\n\n本设备上的本地数据不会被删除 —— 仅删除云端副本。删除后，本设备将把其本地内容重新上传到新的 iCloud 区域。"
+            "value": "此操作将永久删除 ZEUS Agent 上传到您 iCloud 账户中的所有内容，跨您所有的设备：\n\n• 聊天会话和消息\n• 会话文件和附件\n• 技能\n• 服务商配置\n• 环境变量\n\n本设备上的本地数据不会被删除 —— 仅删除云端副本。删除后，本设备将把其本地内容重新上传到新的 iCloud 区域。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "此操作將永久刪除 Minis 上傳到您 iCloud 賬戶中的所有內容，跨您所有的設備：\n\n• 聊天會話和消息\n• 會話文件和附件\n• 技能\n• 服務商配置\n• 環境變量\n\n本設備上的本地數據不會被刪除 —— 僅刪除雲端副本。刪除後，本設備將把其本地內容重新上傳到新的 iCloud 區域。"
+            "value": "此操作將永久刪除 ZEUS Agent 上傳到您 iCloud 賬戶中的所有內容，跨您所有的設備：\n\n• 聊天會話和消息\n• 會話文件和附件\n• 技能\n• 服務商配置\n• 環境變量\n\n本設備上的本地數據不會被刪除 —— 僅刪除雲端副本。刪除後，本設備將把其本地內容重新上傳到新的 iCloud 區域。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيحذف هذا نهائيًا كل ما رفعه ZEUS Agent إلى حسابك على iCloud عبر كل أجهزتك:\n\n• جلسات الدردشة ورسائلها\n• ملفات الجلسات ومرفقاتها\n• المهارات\n• إعدادات المزوّدين\n• متغيرات البيئة\n\nلن تُحذف بيانات هذا الجهاز المحلية، بل النسخة السحابية فقط. بعد المسح، سيعيد الجهاز رفع محتواه المحلي إلى منطقة iCloud جديدة."
           }
         }
       }
@@ -82152,7 +82152,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيعيد هذا تنزيل كل بيانات المزامنة من iCloud، وقد يستغرق 10–30 ثانية ويستهلك قدرًا ملحوظًا من بيانات الشبكة. يوصى بـ Wi‑Fi.\n\nلا تتأثر جلساتك ومهاراتك وملفاتك المحلية."
           }
         }
       }
@@ -82210,7 +82210,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيزيل هذا كل سجل الاستعراض من الأيام السبعة الماضية."
           }
         }
       }
@@ -82220,55 +82220,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dies entfernt alle Cookies und Website-Daten aus dem Minis-Browser."
+            "value": "Dies entfernt alle Cookies und Website-Daten aus dem ZEUS Agent-Browser."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This will remove all cookies and website data from the Minis browser."
+            "value": "This will remove all cookies and website data from the ZEUS Agent browser."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cela supprimera tous les cookies et données de sites web du navigateur Minis."
+            "value": "Cela supprimera tous les cookies et données de sites web du navigateur ZEUS Agent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis ブラウザからすべての Cookie とウェブサイトデータが削除されます。"
+            "value": "ZEUS Agent ブラウザからすべての Cookie とウェブサイトデータが削除されます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 브라우저에서 모든 쿠키와 웹사이트 데이터가 삭제됩니다."
+            "value": "ZEUS Agent 브라우저에서 모든 쿠키와 웹사이트 데이터가 삭제됩니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Это удалит все файлы cookie и данные сайтов из браузера Minis."
+            "value": "Это удалит все файлы cookie и данные сайтов из браузера ZEUS Agent."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "这将从 Minis 浏览器中删除所有 Cookie 和网站数据。"
+            "value": "这将从 ZEUS Agent 浏览器中删除所有 Cookie 和网站数据。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "這將從 Minis 瀏覽器中刪除所有 Cookie 和網站數據。"
+            "value": "這將從 ZEUS Agent 瀏覽器中刪除所有 Cookie 和網站數據。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيزيل هذا كل ملفات تعريف الارتباط وبيانات المواقع من متصفح ZEUS Agent."
           }
         }
       }
@@ -82327,7 +82327,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "سيزيل هذا المجموعة ويلغي تعيين نماذجها. لن تُحذف النماذج نفسها."
           }
         }
       }
@@ -82764,7 +82764,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لتحسين تجربة المزامنة وتقليل تخزين iCloud، رقّينا محرك المزامنة. تُرحَّل البيانات التاريخية تلقائيًا؛ وقد يستهلك ذلك بعض البطارية أو بيانات الجوال. يمكنك إلغاء الترحيل في أي وقت أدناه."
           }
         }
       }
@@ -83021,7 +83021,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تتجاوز المفاتيح تبديل الإعداد الافتراضي للخادم لهذه الجلسة فقط."
           }
         }
       }
@@ -83079,7 +83079,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تتجاوز المفاتيح تبديل الإعداد الافتراضي للمهارة لهذه الجلسة فقط."
           }
         }
       }
@@ -83089,55 +83089,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schaltet die Audio-Erzählung von Minis über die Live-Aktivität zwischen Wiedergabe und Pause um."
+            "value": "Schaltet die Audio-Erzählung von ZEUS Agent über die Live-Aktivität zwischen Wiedergabe und Pause um."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggles play/pause on Minis audio narration from the Live Activity."
+            "value": "Toggles play/pause on ZEUS Agent audio narration from the Live Activity."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active/désactive la lecture/pause de la narration audio de Minis depuis l’activité en direct."
+            "value": "Active/désactive la lecture/pause de la narration audio de ZEUS Agent depuis l’activité en direct."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ライブアクティビティから Minis の音声ナレーションの再生／一時停止を切り替えます。"
+            "value": "ライブアクティビティから ZEUS Agent の音声ナレーションの再生／一時停止を切り替えます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "실시간 활동에서 Minis 오디오 내레이션의 재생/일시정지를 전환합니다."
+            "value": "실시간 활동에서 ZEUS Agent 오디오 내레이션의 재생/일시정지를 전환합니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключает воспроизведение/паузу аудиоозвучивания Minis из Live Activity."
+            "value": "Переключает воспроизведение/паузу аудиоозвучивания ZEUS Agent из Live Activity."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从实时活动切换 Minis 音频朗读的播放/暂停。"
+            "value": "从实时活动切换 ZEUS Agent 音频朗读的播放/暂停。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "從即時動態切換 Minis 音訊朗讀的播放/暫停。"
+            "value": "從即時動態切換 ZEUS Agent 音訊朗讀的播放/暫停。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يشغّل أو يوقف السرد الصوتي لـ ZEUS Agent من «النشاط المباشر»."
           }
         }
       }
@@ -84356,7 +84356,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "أوقفه لإخفاء خدمة الصوت هذه. لا تتأثر نماذج النص لدى المزوّد."
           }
         }
       }
@@ -84593,7 +84593,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "خرج CLI غير متوقع (لا توجد نتيجة JSON). تحقق من اتصال الخادم."
           }
         }
       }
@@ -84801,55 +84801,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis entsperren"
+            "value": "ZEUS Agent entsperren"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlock Minis"
+            "value": "Unlock ZEUS Agent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Déverrouiller Minis"
+            "value": "Déverrouiller ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis のロックを解除"
+            "value": "ZEUS Agent のロックを解除"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 잠금 해제"
+            "value": "ZEUS Agent 잠금 해제"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разблокировать Minis"
+            "value": "Разблокировать ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "解锁 Minis"
+            "value": "解锁 ZEUS Agent"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "解鎖 Minis"
+            "value": "解鎖 ZEUS Agent"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "فتح قفل Minis"
+            "value": "فتح قفل ZEUS Agent"
           }
         }
       }
@@ -84952,7 +84952,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "افتح قفل هذه الجلسة لإزالة حماية Face ID"
           }
         }
       }
@@ -85871,7 +85871,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استخدم تنسيق ‎/v1/responses‎ مع عنوان API أساسي مخصص"
           }
         }
       }
@@ -85929,7 +85929,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استخدم رمز حامل ثابتًا بدلًا من تدفق تسجيل دخول OAuth. يفيد مع نقاط نهاية الوكيل المخصصة."
           }
         }
       }
@@ -85951,7 +85951,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استخدم مفتاح API لنقطة نهاية Responses API"
           }
         }
       }
@@ -86089,7 +86089,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استخدم مصادقة Azure OpenAI (ترويسة api-key). الصق نقطة نهاية Azure كاملةً في «عنوان API الأساسي المخصص» أعلاه، بما في ذلك استعلام ‎?api-version=…‎. يعمل مع تنسيقي API كليهما."
           }
         }
       }
@@ -86228,7 +86228,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استخدم زر الأقواس لإدراج مرجع إلى متغير بيئة التطبيق بصيغة $$NAME. تُملأ قيمته أثناء التشغيل."
           }
         }
       }
@@ -86282,7 +86282,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استخدم المجموعة المهيأة، وإلا فصوت النظام المحلي"
           }
         }
       }
@@ -86399,7 +86399,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "استُعيدت بيانات المستخدم بنجاح"
           }
         }
       }
@@ -86516,7 +86516,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مجلدات خارجية يركبها المستخدم من «الملفات»"
           }
         }
       }
@@ -86574,7 +86574,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يستخدم تنسيق نقطة النهاية ‎/v1/responses‎."
           }
         }
       }
@@ -86632,7 +86632,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يستخدم تنسيق نقطة النهاية ‎/v1/responses‎. مطلوب لبعض الخدمات التي لا تدعم إلا Responses API."
           }
         }
       }
@@ -86691,7 +86691,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يستخدم تحديثات موقع منخفضة الدقة لمنع iOS من تعليق التطبيق أثناء تشغيل مهام الوكيل في الخلفية."
           }
         }
       }
@@ -86840,7 +86840,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تُحذف سجلات v1 على دفعات من 100 بعد تأكيد حفظ نظيراتها من v2، كي لا يتضاعف استخدام iCloud أثناء الترحيل."
           }
         }
       }
@@ -86893,7 +86893,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تُحذف سجلات v1 على دفعات من 100 بعد تأكيد حفظ نظيراتها من v2، كي لا يتضاعف استخدام iCloud أثناء الترحيل.\n\n⚠️ يؤدي الحذف القسري لمنطقة v1 إلى إزالة كل السجلات القديمة فورًا من منطقة iCloud لهذا الجهاز. لا تفعل ذلك إلا بعد تأكيد اكتمال دفع v2 (السجلات المدفوعة = 100%). إذا لم ينه جهاز نظير الترحيل، فسيرى مسار جلب v1 منطقة فارغة وقد يعامل جلساته المحلية كأنها تحتاج رفعًا جديدًا؛ وهو أمر مُربك لكنه قابل للاسترداد."
           }
         }
       }
@@ -86945,7 +86945,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "تُحذف سجلات v1 على دفعات من 100 بعد تأكيد حفظ نظيراتها من v2، كي لا يتضاعف استخدام iCloud أثناء الترحيل.\n\n⚠️ يؤدي الحذف القسري لمنطقة v1 إلى إزالة كل السجلات القديمة نهائيًا من iCloud ولا يمكن التراجع عنه. تختفي النسخة السحابية إلى الأبد. تابع فقط إذا أكدت أن دفع v2 عند 100% وأن جميع أجهزتك الأخرى أنهت الترحيل أيضًا؛ فقد تفقد الأجهزة النظيرة التي لم تنه ذلك الوصول إلى البيانات القديمة التي لم تتلقها محليًا."
           }
         }
       }
@@ -87003,7 +87003,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مزامنة V1 (قديمة) · نسخة احتياطية قبل v2 لجهاز آخر. يمكن حذفها بأمان إذا انتقل ذلك الجهاز إلى V2."
           }
         }
       }
@@ -87061,7 +87061,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مزامنة V1 (قديمة) · نسخة احتياطية لمحادثات هذا الجهاز قبل v2. يمكن حذفها بأمان بعد اكتمال الترحيل إلى V2."
           }
         }
       }
@@ -87171,7 +87171,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مزامنة V2 · جلسات الدردشة والرسائل وعلامات الضغط والمرفقات والمهارات. مشتركة بين جميع أجهزتك."
           }
         }
       }
@@ -87229,7 +87229,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مزامنة V2 · متغيرات البيئة (مفاتيح API وغيرها) التي تستخدمها أدوات الذكاء الاصطناعي لديك."
           }
         }
       }
@@ -87287,7 +87287,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "مزامنة V2 · سجلات حضور لكل جهاز لكي تعرف الأجهزة الأخرى المتصلة."
           }
         }
       }
@@ -88604,7 +88604,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "فشل توليد الصوت؛ قد لا تُقرأ بعض المحتويات بصوت عالٍ."
           }
         }
       }
@@ -88810,7 +88810,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "بانتظار اكتمال المهام الأخرى…"
           }
         }
       }
@@ -88936,55 +88936,55 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مرحبًا بك في Minis"
+            "value": "مرحبًا بك في ZEUS Agent"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Willkommen bei Minis"
+            "value": "Willkommen bei ZEUS Agent"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Minis"
+            "value": "Welcome to ZEUS Agent"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bienvenue dans Minis"
+            "value": "Bienvenue dans ZEUS Agent"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis へようこそ"
+            "value": "ZEUS Agent へようこそ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis에 오신 것을 환영합니다"
+            "value": "ZEUS Agent에 오신 것을 환영합니다"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добро пожаловать в Minis"
+            "value": "Добро пожаловать в ZEUS Agent"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "欢迎使用 Minis"
+            "value": "欢迎使用 ZEUS Agent"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "歡迎使用 Minis"
+            "value": "歡迎使用 ZEUS Agent"
           }
         }
       }
@@ -89042,7 +89042,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "ما رسالة المتابعة التي تريد إرسالها؟"
           }
         }
       }
@@ -89075,55 +89075,55 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Was möchten Sie Minis fragen?"
+            "value": "Was möchten Sie ZEUS Agent fragen?"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "What would you like to ask Minis?"
+            "value": "What would you like to ask ZEUS Agent?"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Que souhaitez-vous demander à Minis ?"
+            "value": "Que souhaitez-vous demander à ZEUS Agent ?"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis に何を聞きたいですか？"
+            "value": "ZEUS Agent に何を聞きたいですか？"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis에게 무엇을 물어보시겠어요?"
+            "value": "ZEUS Agent에게 무엇을 물어보시겠어요?"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "О чём вы хотите спросить Minis?"
+            "value": "О чём вы хотите спросить ZEUS Agent?"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "您想问 Minis 什么？"
+            "value": "您想问 ZEUS Agent 什么？"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "您想問 Minis 什麼？"
+            "value": "您想問 ZEUS Agent 什麼？"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "بماذا تريد أن تسأل ZEUS Agent؟"
           }
         }
       }
@@ -89239,7 +89239,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التعطيل، لا يستطيع الوكيل قراءة أي إعدادات أو تعديلها عبر minis-config. يظل سجل التغييرات في «السجلات ← تغييرات الإعدادات» متاحًا. سيتلقى الوكيل خطأ permission_denied ويمكنه إرشادك عبر الروابط العميقة بدلًا من ذلك."
           }
         }
       }
@@ -89355,7 +89355,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، يُلتقط كل خرج لوحدة التحكم في ملفات سجل يومية."
           }
         }
       }
@@ -89413,7 +89413,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، يُستبدل أي متغير بيئة يظهر في خرج shell-execute بصيغة محجوبة (مثل `sk-1********ajhks`) قبل وصوله إلى النموذج. تصبح القيم الأقصر من 8 أحرف كلها `*`. لا يتغير الخرج الذي تراه في الدردشة."
           }
         }
       }
@@ -89529,7 +89529,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، يرسل إشعار نظام عند بدء المهمة ومرة أخرى عند انتهائها. أوقفه للأتمتة التي تعمل بصمت. يظل إعداد إشعارات المهام العام للتطبيق ساريًا."
           }
         }
       }
@@ -89587,7 +89587,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، ينتظر اكتمال الذكاء الاصطناعي ويعيد الاستجابة الكاملة لاستخدامها في الإجراءات اللاحقة."
           }
         }
       }
@@ -89645,7 +89645,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، ينتظر اكتمال الذكاء الاصطناعي ويعيد الاستجابة الكاملة. استخدمه لتمرير النتيجة إلى إجراءات «الاختصارات» اللاحقة."
           }
         }
       }
@@ -89703,7 +89703,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، تُخزّن إصلاحاتك اليدوية للنصوص الصوتية (الأصل ← المصحح) وتصحيحات الذكاء الاصطناعي المقبولة أو المرفوضة والمصطلحات التي تكتبها كثيرًا في قاعدة بيانات محلية على الجهاز لتحسين التصحيحات الصوتية لاحقًا. لا يُرفع شيء. الإعداد الافتراضي متوقف؛ وتبقى البيانات الموجودة حتى تمسحها."
           }
         }
       }
@@ -89790,13 +89790,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "オフにすると、Minis Shell と AI ツールはこのマウント内のファイルを作成・編集・削除できません。"
+            "value": "オフにすると、ZEUS Agent Shell と AI ツールはこのマウント内のファイルを作成・編集・削除できません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "꺼져 있으면 Minis Shell과 AI 도구는 이 마운트의 파일을 만들거나 편집하거나 삭제할 수 없습니다."
+            "value": "꺼져 있으면 ZEUS Agent Shell과 AI 도구는 이 마운트의 파일을 만들거나 편집하거나 삭제할 수 없습니다."
           }
         },
         "ru": {
@@ -89808,19 +89808,19 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "关闭后，Minis Shell 和 AI 工具将无法在此挂载中创建、编辑或删除文件。"
+            "value": "关闭后，ZEUS Agent Shell 和 AI 工具将无法在此挂载中创建、编辑或删除文件。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "關閉後，Minis Shell 和 AI 工具將無法在此掛載中創建、編輯或刪除文件。"
+            "value": "關閉後，ZEUS Agent Shell 和 AI 工具將無法在此掛載中創建、編輯或刪除文件。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند الإيقاف، لا تستطيع صدفة iSH وأدوات الذكاء الاصطناعي إنشاء ملفات أو تحريرها أو حذفها في هذا التركيب."
           }
         }
       }
@@ -89878,7 +89878,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، تتوسع كتلة تفكير جديدة تلقائيًا أثناء استدلال النموذج وتُطوى عند انتهائه. عند الإيقاف، تبقى كتل التفكير مطوية؛ اضغط إحداها لقراءتها."
           }
         }
       }
@@ -89936,7 +89936,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "عند التفعيل، تظهر لوحة المفاتيح تلقائيًا بعد انتهاء النموذج من الرد لتصبح خانة الإدخال جاهزة للمتابعة. مفعّل افتراضيًا؛ أوقفه إن كنت تفضل قراءة الرد دون ظهور غير متوقع للوحة المفاتيح."
           }
         }
       }
@@ -89994,7 +89994,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "من أي رسالة تريد إعادة المحاولة؟"
           }
         }
       }
@@ -90134,7 +90134,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "ملفات العمل (البرامج النصية والبيانات والإعدادات)"
           }
         }
       }
@@ -90278,7 +90278,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يعمل مع Claude والخدمات المتوافقة مع بروتوكول Anthropic"
           }
         }
       }
@@ -90306,7 +90306,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يعمل مع Codex وDeepSeek وMoonshot وGroq ومزوّدين متوافقين آخرين"
           }
         }
       }
@@ -90334,7 +90334,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يعمل مع سلسلة Gemini وGoogle AI Studio"
           }
         }
       }
@@ -90362,7 +90362,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يعمل مع سلسلة نماذج Grok"
           }
         }
       }
@@ -90408,13 +90408,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 工作目录结构"
+            "value": "ZEUS Agent 工作目录结构"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minis 工作目錄結構"
+            "value": "ZEUS Agent 工作目錄結構"
           }
         },
         "ar": {
@@ -90722,7 +90722,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "أنت غير متصل بالإنترنت"
           }
         }
       }
@@ -90780,7 +90780,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يمكنك إضافة مثيلات متعددة من المزوّد نفسه (مثل حساب العمل والحساب الشخصي)."
           }
         }
       }
@@ -90838,7 +90838,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يمكنك تغيير إذن الكتابة لاحقًا من صفحة تفاصيل التركيب."
           }
         }
       }
@@ -90897,7 +90897,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يمكنك إزالة أي مزوّد وبيانات اعتماده في أي وقت من الإعدادات."
           }
         }
       }
@@ -90955,7 +90955,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "لديك إعدادات مزوّد غير محفوظة."
           }
         }
       }
@@ -91013,7 +91013,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "قد تحتاج إلى إضافة معرّف النموذج يدويًا."
           }
         }
       }
@@ -91072,7 +91072,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "رسائل الدردشة وسجل المحادثة لديك"
           }
         }
       }
@@ -91247,7 +91247,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "وكيل الذكاء الاصطناعي المحلي والأصلي والخاص بالكامل"
           }
         }
       }
@@ -91305,7 +91305,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رسالة توضيحية داخل التطبيق."
+            "value": "يُخزّن مفتاحك بأمان في سلسلة مفاتيح iOS ولا يغادر الجهاز مطلقًا."
           }
         }
       }

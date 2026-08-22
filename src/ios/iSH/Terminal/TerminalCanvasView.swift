@@ -239,9 +239,12 @@ final class TerminalScrollContainerView: UIView {
         super.init(frame: .zero)
 
         backgroundColor = .black
+        // Terminal cells and ANSI output always use the left-to-right grid.
+        semanticContentAttribute = .forceLeftToRight
 
         // Configure scroll view
         scrollView.backgroundColor = .black
+        scrollView.semanticContentAttribute = .forceLeftToRight
         scrollView.delegate = coordinator
         scrollView.alwaysBounceVertical = true
         scrollView.showsVerticalScrollIndicator = true
@@ -254,6 +257,8 @@ final class TerminalScrollContainerView: UIView {
 
         // Configure text view
         textView.isEditable = false
+        textView.semanticContentAttribute = .forceLeftToRight
+        textView.textAlignment = .left
         textView.isSelectable = true
         textView.isScrollEnabled = false  // Outer scrollView handles scrolling
         textView.backgroundColor = .black
@@ -703,6 +708,8 @@ final class TerminalScrollContainerView: UIView {
         let paraStyle = NSMutableParagraphStyle()
         let fontNaturalHeight = regularFont.lineHeight
         paraStyle.lineHeightMultiple = metrics.cellHeight / fontNaturalHeight
+        paraStyle.baseWritingDirection = .leftToRight
+        paraStyle.alignment = .left
         paraStyle.lineSpacing = 0
         paraStyle.paragraphSpacing = 0
         paraStyle.paragraphSpacingBefore = 0
@@ -822,6 +829,8 @@ final class TerminalScrollContainerView: UIView {
         let paraStyle = NSMutableParagraphStyle()
         let fontNaturalHeight = regularFont.lineHeight
         paraStyle.lineHeightMultiple = metrics.cellHeight / fontNaturalHeight
+        paraStyle.baseWritingDirection = .leftToRight
+        paraStyle.alignment = .left
         paraStyle.lineSpacing = 0
         paraStyle.paragraphSpacing = 0
         paraStyle.paragraphSpacingBefore = 0
