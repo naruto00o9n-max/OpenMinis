@@ -7296,6 +7296,19 @@ private struct SettingsSheet: View {
                         }
                     }
                     NavigationLink {
+                        AgentWorkspaceView()
+                    } label: {
+                        Label {
+                            Text("Agent Workspace")
+                        } icon: {
+                            Image(systemName: "square.stack.3d.up.fill")
+                                .font(.system(size: 9))
+                                .foregroundStyle(.white)
+                                .frame(width: 21, height: 21)
+                                .background(.indigo, in: Circle())
+                        }
+                    }
+                    NavigationLink {
                         SoulSettingsView()
                     } label: {
                         Label {
