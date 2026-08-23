@@ -1054,6 +1054,8 @@ struct ContentView: View {
     @State private var forceSyncInFlight = false
     @State private var scrollToId: String?
     @State private var showDeleteConfirm = false
+    @State private var showCreateModeSheet = false
+    @State private var agentRuns: [AgentRun] = []
     @State private var isComputingDelete = false
     @State private var showExportPreview = false
     @State private var isExporting = false
@@ -1914,6 +1916,17 @@ struct ContentView: View {
             selectedSessionId = sid
             deepLink.pendingSessionId = nil
         }
+        .sheet(isPresented: $showCreateModeSheet) {
+            NavigationStack {
+                List {
+                    Button { showCreateModeSheet = false; openSession(Self.makeNewSessionId()) } label: { Label { VStack(alignment: .leading) { Text("Chat"); Text("A direct, quick conversation.").font(.caption).foregroundStyle(.secondary) } } icon: { Image(systemName: "bubble.left.and.text.bubble.right") } }
+                    Button { showCreateModeSheet = false; Task { if let run = try? await AgentRunStore.shared.createRun(task: "") { await MainActor.run { agentRuns.insert(run, at: 0); openSession("agent:" + run.id) } } } } label: { Label { VStack(alignment: .leading) { Text("Agent Workspace"); Text("A multi-step task that can research, plan, build files, and test.").font(.caption).foregroundStyle(.secondary) } } icon: { Image(systemName: "briefcase") } }
+                }
+                .navigationTitle("Create")
+                .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel") { showCreateModeSheet = false } } }
+            }
+            .presentationDetents([.medium])
+        }
         .onChange(of: scenePhase) { phase in
             // [T-ios-scenephase-active-sigkill] Defer ALL .active work off the
             // synchronous callback. Writing @Published (SyncCore.isAppInBackground)
@@ -1996,7 +2009,11 @@ struct ContentView: View {
                     // replacing the top element in place (menu "New Chat" swaps
                     // [current] → [draft]) would otherwise reuse the old view's
                     // @StateObject vm and nothing visibly changes.
-                    if id.hasPrefix("remote:") {
+                    if id.hasPrefix("agent:") {
+                        if let run = agentRuns.first(where: { "agent:" + $0.id == id }) {
+                            AgentWorkspaceView(run: run).id(id)
+                        }
+                    } else if id.hasPrefix("remote:") {
                         let parts = id.split(separator: ":", maxSplits: 2)
                         if parts.count == 3 {
                             AIChatView(sessionId: String(parts[2]), remoteDeviceId: String(parts[1]))
@@ -2039,7 +2056,9 @@ struct ContentView: View {
 
     @ViewBuilder
     private var detailView: some View {
-        if let id = selectedSessionId {
+        if let id = selectedSessionId, id.hasPrefix("agent:"), let run = agentRuns.first(where: { "agent:" + $0.id == id }) {
+            AgentWorkspaceView(run: run).id(id)
+        } else if let id = selectedSessionId {
             // Draft sessions always pass nil — the VM creates a real session internally
             // on first send. The .id() ensures each draft gets its own View lifecycle.
             let isDraft = Self.isNewSessionId(id)
@@ -2643,6 +2662,13 @@ struct ContentView: View {
     private var stackList: some View {
         ScrollViewReader { scrollProxy in
         List {
+            if !agentRuns.isEmpty && !isSelecting {
+                Section("Agent Workspaces") {
+                    ForEach(agentRuns) { run in
+                        NavigationLink(value: "agent:" + run.id) { Label(run.title, systemImage: "briefcase") }
+                    }
+                }
+            }
             // [T-ios-session-list-equatable-jank] id-list projection — see splitList.
             let groups = groupedSessionIDs(filteredSessions)
             ForEach(Array(groups.enumerated()), id: \.offset) { index, group in
@@ -2781,6 +2807,13 @@ struct ContentView: View {
     private var splitList: some View {
         ScrollViewReader { scrollProxy in
         List(selection: $selectedSessionId) {
+            if !agentRuns.isEmpty && !isSelecting {
+                Section("Agent Workspaces") {
+                    ForEach(agentRuns) { run in
+                        Button { openSession("agent:" + run.id) } label: { Label(run.title, systemImage: "briefcase") }
+                    }
+                }
+            }
             // [T-ios-session-list-equatable-jank] Diff a (label, ids) projection
             // so SwiftUI compares a [String] id list, not a [ChatSession] value
             // array. Rows resolve the model via displaySessionsById.
@@ -4223,7 +4256,7 @@ struct ContentView: View {
                 dragOffset: $fabDragOffset,
                 didDrag: $fabDidDrag
             ) {
-                if !fabDidDrag { openSession(Self.makeNewSessionId()) }
+                if !fabDidDrag { showCreateModeSheet = true }
             } label: {
                 fabCircleSurface(
                     tint: Self.newChatGlassTint,
