@@ -6964,7 +6964,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "Alibaba Bailian"
           }
         }
       }
@@ -8422,7 +8422,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "ترخيص Apache 2.0"
           }
         }
       }
@@ -15059,7 +15059,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "نماذج Claude ‏(anthropic.com)"
           }
         }
       }
@@ -25423,7 +25423,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "Doubao ‏(Volcano)"
           }
         }
       }
@@ -27380,7 +27380,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تفعيل التفكير + الميزانية"
           }
         }
       }
@@ -32968,7 +32968,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "نماذج Gemini ‏(google.com)"
           }
         }
       }
@@ -33403,7 +33403,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "GPLv2 / GPLv3"
           }
         }
       }
@@ -35123,7 +35123,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "https://…"
           }
         }
       }
@@ -35857,7 +35857,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "iFlytek ‏(Xunfei)"
           }
         }
       }
@@ -38566,7 +38566,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "iSH (نسخة ARM64 متفرعة)"
           }
         }
       }
@@ -41646,7 +41646,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "جارٍ التحميل…"
           }
         }
       }
@@ -41785,7 +41785,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "السجلات المحلية"
           }
         }
       }
@@ -42018,7 +42018,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تتبّع الموقع"
           }
         }
       }
@@ -42134,7 +42134,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "القفل عند الخروج"
           }
         }
       }
@@ -42273,7 +42273,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "القفل باستخدام Face ID"
           }
         }
       }
@@ -42522,7 +42522,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "اضغط مطولًا للصق"
           }
         }
       }
@@ -42696,7 +42696,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استخدام منخفض"
           }
         }
       }
@@ -42755,7 +42755,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "صوت ذكوري"
           }
         }
       }
@@ -60931,7 +60931,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "reasoning_effort (في الجذر)"
           }
         }
       }
@@ -61013,7 +61013,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "reasoning.effort (متداخل)"
           }
         }
       }
@@ -61137,7 +61137,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استعادة مساحة v1"
           }
         }
       }
@@ -62266,7 +62266,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إزالة أقفال كل الجلسات"
           }
         }
       }
@@ -62289,7 +62289,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إزالة قفل Face ID"
           }
         }
       }
@@ -62347,7 +62347,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إزالة من المجموعة"
           }
         }
       }
@@ -62637,7 +62637,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة تسمية المجموعة"
           }
         }
       }
@@ -62782,7 +62782,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "هل تريد استبدال القيمة الحالية؟"
           }
         }
       }
@@ -63015,7 +63015,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "الإبلاغ عن المحتوى"
           }
         }
       }
@@ -63073,7 +63073,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "طلب موقع سطح المكتب"
           }
         }
       }
@@ -63330,7 +63330,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "طلب موقع الجوال"
           }
         }
       }
@@ -63469,7 +63469,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "طلب إلغاء القفل"
           }
         }
       }
@@ -63527,7 +63527,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة الفحص من القرص"
           }
         }
       }
@@ -63702,7 +63702,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة تعيين ونسخ احتياطي"
           }
         }
       }
@@ -63760,7 +63760,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة تعيين ونسخ بيانات المستخدم احتياطيًا"
           }
         }
       }
@@ -63818,7 +63818,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة تعيين الكل"
           }
         }
       }
@@ -63896,7 +63896,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة تعيين إعدادات النموذج"
           }
         }
       }
@@ -63964,7 +63964,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة تعيين نظام الملفات الجذري"
           }
         }
       }
@@ -64022,7 +64022,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "هل تريد إعادة تعيين نظام الملفات الجذري؟"
           }
         }
       }
@@ -64080,7 +64080,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استعادة الإعدادات الافتراضية"
           }
         }
       }
@@ -64196,7 +64196,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "هل تريد إعادة التعيين مع إنشاء نسخة احتياطية؟"
           }
         }
       }
@@ -64314,7 +64314,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "جارٍ إعادة تعيين نظام الملفات الجذري…"
           }
         }
       }
@@ -64372,7 +64372,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تغيير حجم مربع الإدخال"
           }
         }
       }
@@ -64722,7 +64722,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استعادة النسخة الاحتياطية"
           }
         }
       }
@@ -64780,7 +64780,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استعادة الافتراضي"
           }
         }
       }
@@ -64896,7 +64896,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استعادة بيانات المستخدم"
           }
         }
       }
@@ -65014,7 +65014,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "جارٍ الاستعادة"
           }
         }
       }
@@ -65073,7 +65073,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "جارٍ استعادة بيانات المستخدم…"
           }
         }
       }
@@ -65132,7 +65132,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "مقيّد"
           }
         }
       }
@@ -65372,7 +65372,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استئناف خلال أقل من دقيقة"
           }
         }
       }
@@ -65394,7 +65394,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استئناف الترحيل"
           }
         }
       }
@@ -65452,7 +65452,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استُنفدت جميع المحاولات"
           }
         }
       }
@@ -65649,7 +65649,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إعادة محاولة الترحيل"
           }
         }
       }
@@ -66115,7 +66115,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "التراجع عن الضغط"
           }
         }
       }
@@ -66174,7 +66174,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "فشل التراجع"
           }
         }
       }
@@ -66232,7 +66232,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "هل تريد التراجع عن هذا التغيير؟"
           }
         }
       }
@@ -66290,7 +66290,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "هل تريد التراجع عن هذا الضغط؟"
           }
         }
       }
@@ -66464,7 +66464,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إلغاء الذاكرة"
           }
         }
       }
@@ -66523,7 +66523,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تم تثبيت نظام الملفات الجذري بنجاح"
           }
         }
       }
@@ -70364,7 +70364,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تفعيل الذاكرة العامة"
           }
         }
       }
@@ -71004,7 +71004,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "محادثة بالكاميرا"
           }
         }
       }
@@ -71063,7 +71063,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "محادثة جديدة"
           }
         }
       }
@@ -71122,7 +71122,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "محادثة صوتية"
           }
         }
       }
@@ -74688,7 +74688,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "جارٍ البدء…"
           }
         }
       }
@@ -79803,7 +79803,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "التفكير + مستوى الاستدلال"
           }
         }
       }
@@ -79884,7 +79884,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "شدة التفكير"
           }
         }
       }
@@ -79930,7 +79930,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "التفكير: تكيّفي"
           }
         }
       }
@@ -79953,7 +79953,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "التفكير: ميزانية الرموز"
           }
         }
       }
@@ -79999,7 +79999,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "مستوى التفكير"
           }
         }
       }
@@ -85462,7 +85462,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تحديث من ملف…"
           }
         }
       }
@@ -85520,7 +85520,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تحديث من رابط URL"
           }
         }
       }
@@ -85578,7 +85578,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "آخر تحديث"
           }
         }
       }
@@ -85636,7 +85636,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "رفع (هذا الجهاز)"
           }
         }
       }
@@ -85695,7 +85695,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "الملفات أو الوسائط المرفوعة"
           }
         }
       }
@@ -86031,7 +86031,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استخدمه على أي حال"
           }
         }
       }
@@ -86147,7 +86147,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استخدام مرآة"
           }
         }
       }
@@ -86170,7 +86170,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "استخدام رمز الدخول"
           }
         }
       }
@@ -86340,7 +86340,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "وكيل المستخدم"
           }
         }
       }
@@ -86457,7 +86457,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "رسالة المستخدم"
           }
         }
       }
@@ -87113,7 +87113,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "حُذفت منطقة V1"
           }
         }
       }
@@ -87345,7 +87345,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "منطقة مزامنة V2."
           }
         }
       }
@@ -87426,7 +87426,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "القيمة عند المستوى العالي"
           }
         }
       }
@@ -87485,7 +87485,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "متنوعة (GPL وMIT وغيرها)"
           }
         }
       }
@@ -87669,7 +87669,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إنشاء الفيديو"
           }
         }
       }
@@ -87727,7 +87727,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إدخال الفيديو"
           }
         }
       }
@@ -87785,7 +87785,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إخراج الفيديو"
           }
         }
       }
@@ -87961,7 +87961,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إدخال الصور"
           }
         }
       }
@@ -88136,7 +88136,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تم مسح بيانات تصحيح الصوت"
           }
         }
       }
@@ -88253,7 +88253,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إدخال صوتي"
           }
         }
       }
@@ -88312,7 +88312,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إدخال الصوت"
           }
         }
       }
@@ -88371,7 +88371,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "لغة الصوت"
           }
         }
       }
@@ -88430,7 +88430,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "إخراج الصوت"
           }
         }
       }
@@ -88488,7 +88488,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "خدمة الصوت"
           }
         }
       }
@@ -88546,7 +88546,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "خدمات الصوت"
           }
         }
       }
@@ -88720,7 +88720,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "انتظار النتيجة"
           }
         }
       }
@@ -88752,7 +88752,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "بانتظار التفويض…"
           }
         }
       }
@@ -88926,7 +88926,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "منفذ عرض الويب"
           }
         }
       }
@@ -89762,7 +89762,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "أثناء الاستخدام"
           }
         }
       }
@@ -90192,7 +90192,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "جارٍ العمل…"
           }
         }
       }
@@ -90420,7 +90420,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "تخطيط مساحة العمل"
           }
         }
       }
@@ -90478,7 +90478,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "كتابة ملف"
           }
         }
       }
@@ -90606,7 +90606,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "Xiaomi MiMo"
           }
         }
       }
@@ -90664,7 +90664,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "أمس"
           }
         }
       }
@@ -91423,7 +91423,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عنصر واجهة"
+            "value": "مرحبًا، هذه معاينة صوتية."
           }
         }
       }
