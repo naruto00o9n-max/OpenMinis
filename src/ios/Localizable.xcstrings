@@ -13734,7 +13734,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "المحادثة"
+            "value": "دردشة"
           }
         },
         "de": {
@@ -65306,7 +65306,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "خيار"
+            "value": "استئناف"
           }
         }
       }
@@ -91888,6 +91888,306 @@
           "stringUnit": {
             "state": "translated",
             "value": "خيار"
+          }
+        }
+      }
+    },
+    "Agent Workspace": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحة عمل الوكيل"
+          }
+        }
+      }
+    },
+    "Agent Workspaces": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحات عمل الوكيل"
+          }
+        }
+      }
+    },
+    "A multi-step task that can research, plan, build files, and test.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مهمة متعددة الخطوات يمكنها البحث والتخطيط وبناء الملفات واختبارها."
+          }
+        }
+      }
+    },
+    "A direct, quick conversation.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محادثة مباشرة وسريعة."
+          }
+        }
+      }
+    },
+    "Default model group": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مجموعة النماذج الافتراضية"
+          }
+        }
+      }
+    },
+    "Goal": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهدف"
+          }
+        }
+      }
+    },
+    "Advanced Options": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خيارات متقدمة"
+          }
+        }
+      }
+    },
+    "Allow network": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح بالشبكة"
+          }
+        }
+      }
+    },
+    "Allow shell execution": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح بتنفيذ أوامر Shell"
+          }
+        }
+      }
+    },
+    "Allow file changes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح بتعديل الملفات"
+          }
+        }
+      }
+    },
+    "Require approval for sensitive actions": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طلب الموافقة قبل الإجراءات الحساسة"
+          }
+        }
+      }
+    },
+    "Approval Policy": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سياسة الموافقة"
+          }
+        }
+      }
+    },
+    "Ask every time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسأل كل مرة"
+          }
+        }
+      }
+    },
+    "Workspace only": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داخل مساحة العمل فقط"
+          }
+        }
+      }
+    },
+    "Trusted tools": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأدوات الموثوقة"
+          }
+        }
+      }
+    },
+    "Ask Clarifying Questions": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طلب أسئلة استيضاحية"
+          }
+        }
+      }
+    },
+    "Generate Plan": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توليد الخطة"
+          }
+        }
+      }
+    },
+    "Clarification answers": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجابات الاستيضاح"
+          }
+        }
+      }
+    },
+    "Plan": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخطة"
+          }
+        }
+      }
+    },
+    "No plan yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد خطة بعد"
+          }
+        }
+      }
+    },
+    "Generate a model-backed plan before execution.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ولّد خطة من النموذج قبل التنفيذ."
+          }
+        }
+      }
+    },
+    "Approve and Start Execution": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موافقة وبدء التنفيذ"
+          }
+        }
+      }
+    },
+    "Live Execution": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التنفيذ الحي"
+          }
+        }
+      }
+    },
+    "Files and Results": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الملفات والنتائج"
+          }
+        }
+      }
+    },
+    "Open Workspace": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح مساحة العمل"
+          }
+        }
+      }
+    },
+    "Requested structured clarifications from the model.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم طلب أسئلة استيضاحية منظمة من النموذج."
+          }
+        }
+      }
+    },
+    "Requested a model-generated execution plan.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم طلب خطة تنفيذ مولّدة من النموذج."
+          }
+        }
+      }
+    },
+    "Started execution with the existing agent loop.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدأ التنفيذ باستخدام حلقة الوكيل الحالية."
+          }
+        }
+      }
+    },
+    "Agent run stopped.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إيقاف تشغيل الوكيل."
+          }
+        }
+      }
+    },
+    "Dispatched to runAgentLoop through AIChatViewModel.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم الإرسال إلى runAgentLoop عبر AIChatViewModel."
           }
         }
       }

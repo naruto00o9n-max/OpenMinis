@@ -53,10 +53,15 @@ jobs:
             exit 1
           fi
 
-          SCHEME=$(xcodebuild -project "$XCODEPROJ" -list 2>/dev/null \
-            | awk '/Schemes:/{getline; gsub(/^[[:space:]]+|[[:space:]]+$/, ""); print; exit}')
-          if [ -z "$SCHEME" ]; then
-            echo "❌ Could not determine Xcode scheme"
+          # Always archive the main app scheme. `xcodebuild -list` may print
+          # target schemes such as AgentWidgetExtension before the app scheme on
+          # GitHub-hosted runners; archiving an extension scheme produces exit 65
+          # and may not create Products/Applications/Minis.app.
+          SCHEME="$APP_NAME"
+          if ! xcodebuild -project "$XCODEPROJ" -list 2>/dev/null \
+            | awk '/Schemes:/{flag=1; next} flag && NF {gsub(/^[[:space:]]+|[[:space:]]+$/, ""); print}' \
+            | grep -Fxq "$SCHEME"; then
+            echo "❌ Required app scheme '$SCHEME' was not found"
             xcodebuild -project "$XCODEPROJ" -list
             exit 1
           fi
