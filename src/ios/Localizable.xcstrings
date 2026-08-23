@@ -17033,7 +17033,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اكتمل"
+            "value": "مكتمل"
           }
         },
         "de": {
@@ -66939,7 +66939,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "قيد التشغيل"
+            "value": "قيد التنفيذ"
           }
         },
         "de": {
@@ -91888,6 +91888,236 @@
           "stringUnit": {
             "state": "translated",
             "value": "خيار"
+          }
+        }
+      }
+    },
+    "Agent Workspace": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحة عمل الوكيل"
+          }
+        }
+      }
+    },
+    "No Agent Workspaces": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد مساحات عمل للوكيل"
+          }
+        }
+      }
+    },
+    "Create a workspace to plan a multi-step task, review its steps, and keep its files separate from chat.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنشئ مساحة عمل لتخطيط مهمة متعددة الخطوات ومراجعة خطواتها والحفاظ على ملفاتها منفصلة عن الدردشة."
+          }
+        }
+      }
+    },
+    "Recent Workspaces": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحات العمل الأخيرة"
+          }
+        }
+      }
+    },
+    "steps complete": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خطوات مكتملة"
+          }
+        }
+      }
+    },
+    "Goal": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهدف"
+          }
+        }
+      }
+    },
+    "Plan": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخطة"
+          }
+        }
+      }
+    },
+    "Safety": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأمان"
+          }
+        }
+      }
+    },
+    "New Agent Workspace": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحة عمل وكيل جديدة"
+          }
+        }
+      }
+    },
+    "What should the agent accomplish?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما الذي تريد من الوكيل إنجازه؟"
+          }
+        }
+      }
+    },
+    "Workspace name (optional)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم مساحة العمل (اختياري)"
+          }
+        }
+      }
+    },
+    "A workspace starts with a reviewable plan. Start execution only after you approve each sensitive action.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبدأ مساحة العمل بخطة قابلة للمراجعة. لا تبدأ التنفيذ إلا بعد موافقتك على كل إجراء حساس."
+          }
+        }
+      }
+    },
+    "Understand the goal": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فهم الهدف"
+          }
+        }
+      }
+    },
+    "Review requirements, constraints, and success criteria.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة المتطلبات والقيود ومعايير النجاح."
+          }
+        }
+      }
+    },
+    "Create an execution plan": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء خطة تنفيذ"
+          }
+        }
+      }
+    },
+    "Break work into reviewable, permission-aware steps.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقسيم العمل إلى خطوات قابلة للمراجعة وتراعي الأذونات."
+          }
+        }
+      }
+    },
+    "Execute after approval": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التنفيذ بعد الموافقة"
+          }
+        }
+      }
+    },
+    "Use the existing agent tools and permissions for each sensitive action.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدام أدوات الوكيل وأذوناته الحالية لكل إجراء حساس."
+          }
+        }
+      }
+    },
+    "Validate deliverables": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التحقق من المخرجات"
+          }
+        }
+      }
+    },
+    "Run relevant checks and present the resulting files.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تشغيل الفحوصات المناسبة وعرض الملفات الناتجة."
+          }
+        }
+      }
+    },
+    "Needs Approval": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتطلب موافقة"
+          }
+        }
+      }
+    },
+    "Planned": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مخطط"
+          }
+        }
+      }
+    },
+    "Blocked": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محظور"
           }
         }
       }
