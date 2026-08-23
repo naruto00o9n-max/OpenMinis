@@ -13,7 +13,7 @@ struct AgentWorkspaceView: View {
             files
         }.padding() }
         .navigationTitle("Agent Workspace")
-        .task { controller.load() }
+        .task { controller.load(); controller.load(runId: run.id) }
     }
     private var header: some View { VStack(alignment:.leading,spacing:8) {
         TextField("Title", text: $run.title).font(.title2.bold())
